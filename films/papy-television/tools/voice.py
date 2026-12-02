@@ -1,7 +1,7 @@
 """Voice post-processing: raw/<id>.wav (edge-tts) → voices/<id>.wav (48 kHz, per character) + voices/dur.json + voices/lips.json
 PAPY: light saturation + a 180 Hz bump (gravel); MALIK: a presence boost. Lip sync = RMS (open) and spectral centroid (wide) per 1/24 s.
 Technique from the style's demo voice.py, without librosa."""
-import json, os, numpy as np, soundfile as sf
+import json, os, subprocess, numpy as np, soundfile as sf
 from scipy.signal import resample_poly, lfilter, stft
 HERE = os.path.join(os.path.dirname(os.path.abspath(__file__)), '..'); SR = 48000
 L = json.load(open(os.path.join(HERE, 'lines.json'), encoding='utf-8'))
@@ -12,7 +12,15 @@ def peq(x, f, gain_db, q=1.0):
     return lfilter(np.array(b) / a[0], np.array(a) / a[0], x)
 dur, lips = {}, {}
 for l in L:
-    y, sr = sf.read(os.path.join(HERE, 'raw', l['id'] + '.wav'))
+    src = os.path.join(HERE, 'raw', l['id'] + '.wav')
+    if l['who'] == 'MALIK':
+        # Since late November 2026 Microsoft's Eloise comes back about 5 semitones lower and darker than in the earlier episodes
+        # (same text and settings: 212 Hz instead of 291 Hz). Shift pitch and formants back up (x1.36), slow a touch, lift the top:
+        # Malik sounds like in « Les lunettes », « La montre »… again.
+        fixed = os.path.join(HERE, 'raw', l['id'] + '.malik.wav')
+        subprocess.run(['ffmpeg', '-v', 'error', '-y', '-i', src, '-af', 'rubberband=pitch=1.36:tempo=0.95:formant=shifted:pitchq=quality,highshelf=f=3800:g=4', fixed], check=True)
+        src = fixed
+    y, sr = sf.read(src)
     if y.ndim > 1: y = y.mean(1)
     y = resample_poly(y, SR, sr)
     a = np.abs(y) > .01 * np.abs(y).max(); i0, i1 = np.argmax(a), len(y) - np.argmax(a[::-1])   # trim silence, keep 40 ms

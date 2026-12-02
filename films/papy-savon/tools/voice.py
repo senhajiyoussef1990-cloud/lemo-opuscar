@@ -1,7 +1,7 @@
 """Voice post-processing: raw/<id>.wav (edge-tts) → voices/<id>.wav (48 kHz, per character) + voices/dur.json + voices/lips.json
 PAPY: light saturation + a 180 Hz bump (gravel); MALIK: a presence boost. Lip sync = RMS (open) and spectral centroid (wide) per 1/24 s.
 Technique from the style's demo voice.py, without librosa."""
-import json, os, numpy as np, soundfile as sf
+import json, os, subprocess, numpy as np, soundfile as sf
 from scipy.signal import resample_poly, lfilter, stft
 HERE = os.path.join(os.path.dirname(os.path.abspath(__file__)), '..'); SR = 48000
 L = json.load(open(os.path.join(HERE, 'lines.json'), encoding='utf-8'))
@@ -10,9 +10,28 @@ def peq(x, f, gain_db, q=1.0):
     A = 10 ** (gain_db / 40); w = 2 * np.pi * f / SR; al = np.sin(w) / (2 * q)
     b = [1 + al * A, -2 * np.cos(w), 1 - al * A]; a = [1 + al / A, -2 * np.cos(w), 1 - al / A]
     return lfilter(np.array(b) / a[0], np.array(a) / a[0], x)
+def malik_fix(src):
+    """Since late November 2026 Microsoft's Eloise voice comes back about 5 semitones lower and darker than in the earlier
+    episodes (same text, same settings: ~212 Hz instead of ~291 Hz). If Malik's raw voice is low, shift pitch and formants
+    back up to ~292 Hz, slow a touch and lift the top, so he sounds like in « Les lunettes », « La montre »… Old raws are left as they are."""
+    y, sr = sf.read(src); y = y.mean(1) if y.ndim > 1 else y
+    fr = int(.04 * sr); f = []
+    for i in range(0, len(y) - fr, fr):
+        x = y[i:i + fr]
+        if np.sqrt((x ** 2).mean()) < .03 * np.abs(y).max(): continue
+        c = np.correlate(x, x, 'full')[fr - 1:]; lo, hi = int(sr / 500), int(sr / 150); k = lo + np.argmax(c[lo:hi])
+        if c[k] > .3 * c[0]: f.append(sr / k)
+    if not f or np.median(f) > 255: return src
+    r = round(min(1.45, 292 / np.median(f)), 3); out = src[:-4] + '.malik.wav'
+    for af in [f'rubberband=pitch={r}:tempo=0.95:formant=shifted:pitchq=quality,highshelf=f=3800:g=4',
+               f'asetrate={int(sr * r)},aresample={sr},atempo={round(.95 / r, 4)},highshelf=f=3800:g=4']:   # fallback if ffmpeg has no rubberband
+        if subprocess.run(['ffmpeg', '-v', 'error', '-y', '-i', src, '-af', af, out]).returncode == 0: return out
+    return src
 dur, lips = {}, {}
 for l in L:
-    y, sr = sf.read(os.path.join(HERE, 'raw', l['id'] + '.wav'))
+    src = os.path.join(HERE, 'raw', l['id'] + '.wav')
+    if l['who'] == 'MALIK': src = malik_fix(src)
+    y, sr = sf.read(src)
     if y.ndim > 1: y = y.mean(1)
     y = resample_poly(y, SR, sr)
     a = np.abs(y) > .01 * np.abs(y).max(); i0, i1 = np.argmax(a), len(y) - np.argmax(a[::-1])   # trim silence, keep 40 ms

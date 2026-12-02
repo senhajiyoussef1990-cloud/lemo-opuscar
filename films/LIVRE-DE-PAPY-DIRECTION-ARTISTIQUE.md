@@ -8,7 +8,7 @@ Accroche dès la seconde 0, un fil rouge, Malik qui agit dans chaque époque, ac
 ## Personnages
 - **Papy** : chauve, couronne de cheveux blancs derrière la tête, grosse moustache blanche, sourcils blancs arrondis, joues roses, air doux ; blouse blanche (ombres gris-bleu) avec poches pleines de crayons, pull col roulé moutarde, pantalon prune, bottines. Épaules au bord de la blouse, bras le long du corps. Pupilles toujours visibles quand il plisse les yeux.
 - **Malik** : cheveux bouclés bruns, sweat bleu roi, jean, baskets blanches ; épaules au bord du sweat, bras le long du corps, mains symétriques (pouces vers le corps). **Pas de sac** sauf si l'épisode en parle.
-- Voix : Malik = Éloïse. Papy = Fabrice. Livrer **une seule vidéo verticale 9:16 avec les deux voix**, plus le fichier `papy-texte-timeline.txt` (une réplique par ligne avec début → fin). **Pas de version sans Papy ni de vidéo 16:9** (dernière décision de l'auteur, 20 novembre 2026).
+- Voix : Malik = Éloïse (voix d'enfant vers 290 Hz ; depuis fin novembre 2026 le service la rend plus grave : `tools/voice.py` la corrige automatiquement, voir `LIVRE-DE-PAPY-POUR-CHATGPT.md`). Papy = Fabrice. Livrer **une seule vidéo verticale 9:16 avec les deux voix**, plus le fichier `papy-texte-timeline.txt` (une réplique par ligne avec début → fin). **Pas de version sans Papy ni de vidéo 16:9** (dernière décision de l'auteur, 20 novembre 2026).
 
 ## Noms des fichiers livrés — règle de classement
 

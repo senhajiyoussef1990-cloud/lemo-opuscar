@@ -7,6 +7,8 @@
 - Conserver les ateliers corrigés par Claude : deux passes, vrais doigts, bras articulés avec coude naturel, établis et matériaux détaillés, mixage sans grésillements.
 - Un ZIP par épisode : seul MP4 vertical narré, Story avec yeux ouverts, textes de publication, scénario, sources, timeline et diagnostics audio.
 
+**VOIX DE MALIK (2 décembre 2026) :** depuis fin novembre, le service Microsoft rend la voix Éloïse environ 5 demi-tons plus grave et plus sombre qu'avant (même texte, mêmes réglages : ~212 Hz au lieu de ~291 Hz). Ne pas changer de voix : `tools/voice.py` (modèle `films/papy-savon/tools/voice.py`, copié par `prepare.py`) corrige automatiquement Malik (fonction `malik_fix` : hauteur et timbre remontés vers 292 Hz, tempo ×0,95, aigus +4 dB), seulement si sa voix brute est grave. Contrôle : Malik doit être vers 290 Hz dans `voices/`.
+
 **NOUVELLES FORMULES (2 décembre 2026) :** lire `films/LIVRE-DE-PAPY-FORMULES.md` — accroche à la seconde 0, fil rouge, Malik agit dans chaque époque, 5–6 époques, 2 min à 2 min 30, cinq formules à alterner. Exemple complet : `films/papy-television/`.
 
 **NOUVELLE RÉFÉRENCE VISUELLE :** `films/LIVRE-DE-PAPY-CAHIER-VISUEL-V2.md` (bras proportionnés, doigts Papy et Malik, Malik tient l'objet, bande 128 px, contrôles des 7 époques). Document de spécification : les changements doivent être implémentés et vérifiés avant d'être qualifiés de livrés.
