@@ -12,7 +12,7 @@
   "who": "MALIK",
   "text": "Papy ! Ma télécommande est tombée dans ton livre !",
   "voice": "fr-FR-EloiseNeural",
-  "rate": "+10%",
+  "rate": "+14%",
   "pitch": "+0Hz"
  },
  {
@@ -37,7 +37,7 @@
   "who": "MALIK",
   "text": "Je le fais tourner ! … Ça découpe l'image en lignes !",
   "voice": "fr-FR-EloiseNeural",
-  "rate": "+10%",
+  "rate": "+14%",
   "pitch": "+0Hz"
  },
  {
@@ -53,7 +53,7 @@
   "who": "MALIK",
   "text": "Là ! Ma télécommande ! Elle file !",
   "voice": "fr-FR-EloiseNeural",
-  "rate": "+10%",
+  "rate": "+14%",
   "pitch": "+0Hz"
  },
  {
@@ -79,7 +79,7 @@
   "who": "MALIK",
   "text": "C'est tout flou !",
   "voice": "fr-FR-EloiseNeural",
-  "rate": "+10%",
+  "rate": "+14%",
   "pitch": "+0Hz"
  },
  {
@@ -95,7 +95,7 @@
   "who": "MALIK",
   "text": "Ma télécommande ! Elle est dans la main de la marionnette !",
   "voice": "fr-FR-EloiseNeural",
-  "rate": "+10%",
+  "rate": "+14%",
   "pitch": "+0Hz"
  },
  {
@@ -120,7 +120,7 @@
   "who": "MALIK",
   "text": "Papy ! Ma télécommande est accrochée tout en haut de l'antenne !",
   "voice": "fr-FR-EloiseNeural",
-  "rate": "+10%",
+  "rate": "+14%",
   "pitch": "+0Hz"
  },
  {
@@ -145,7 +145,7 @@
   "who": "MALIK",
   "text": "Elle est énorme ! Et il n'y a qu'une seule chaîne ?",
   "voice": "fr-FR-EloiseNeural",
-  "rate": "+10%",
+  "rate": "+14%",
   "pitch": "+0Hz"
  },
  {
@@ -162,7 +162,7 @@
   "who": "MALIK",
   "text": "Chut ! Tout le monde regarde !",
   "voice": "fr-FR-EloiseNeural",
-  "rate": "+10%",
+  "rate": "+14%",
   "pitch": "+0Hz"
  },
  {
@@ -179,7 +179,7 @@
   "who": "MALIK",
   "text": "Sans piles ? Mais comment elle marche ?",
   "voice": "fr-FR-EloiseNeural",
-  "rate": "+10%",
+  "rate": "+14%",
   "pitch": "+0Hz"
  },
  {
@@ -195,7 +195,7 @@
   "who": "MALIK",
   "text": "Hé ! Le chien a pris ma télécommande ! Reviens !",
   "voice": "fr-FR-EloiseNeural",
-  "rate": "+10%",
+  "rate": "+14%",
   "pitch": "+0Hz"
  },
  {
@@ -212,7 +212,7 @@
   "who": "MALIK",
   "text": "Je l'ai ! Ma télécommande !",
   "voice": "fr-FR-EloiseNeural",
-  "rate": "+10%",
+  "rate": "+14%",
   "pitch": "+0Hz"
  },
  {
@@ -228,7 +228,7 @@
   "who": "MALIK",
   "text": "Papy… il n'y a plus de piles.",
   "voice": "fr-FR-EloiseNeural",
-  "rate": "+10%",
+  "rate": "+14%",
   "pitch": "+0Hz"
  },
  {
@@ -245,7 +245,7 @@
   "who": "MALIK",
   "text": "On retourne la chercher ?",
   "voice": "fr-FR-EloiseNeural",
-  "rate": "+10%",
+  "rate": "+14%",
   "pitch": "+0Hz"
  },
  {

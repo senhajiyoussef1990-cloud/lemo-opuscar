@@ -11,9 +11,9 @@ def peq(x, f, gain_db, q=1.0):
     b = [1 + al * A, -2 * np.cos(w), 1 - al * A]; a = [1 + al / A, -2 * np.cos(w), 1 - al / A]
     return lfilter(np.array(b) / a[0], np.array(a) / a[0], x)
 def malik_fix(src):
-    """Since late November 2026 Microsoft's Eloise voice comes back about 5 semitones lower and darker than in the earlier
-    episodes (same text, same settings: ~212 Hz instead of ~291 Hz). If Malik's raw voice is low, shift pitch and formants
-    back up to ~292 Hz, slow a touch and lift the top, so he sounds like in « Les lunettes », « La montre »… Old raws are left as they are."""
+    """Since late November 2026 Microsoft's Eloise voice comes back lower, darker and a little faster than in the earlier
+    episodes (same text, same settings: ~214 Hz instead of ~293 Hz). Measured on the 11 lines of « Les lunettes »: pitch x1.35,
+    timbre (formants) x1.16, tempo x0.94, a brighter top. If Malik's raw voice is low, bring it back to that; old raws are left alone."""
     y, sr = sf.read(src); y = y.mean(1) if y.ndim > 1 else y
     fr = int(.04 * sr); f = []
     for i in range(0, len(y) - fr, fr):
@@ -22,9 +22,10 @@ def malik_fix(src):
         c = np.correlate(x, x, 'full')[fr - 1:]; lo, hi = int(sr / 500), int(sr / 150); k = lo + np.argmax(c[lo:hi])
         if c[k] > .3 * c[0]: f.append(sr / k)
     if not f or np.median(f) > 255: return src
-    r = round(min(1.45, 292 / np.median(f)), 3); out = src[:-4] + '.malik.wav'
-    for af in [f'rubberband=pitch={r}:tempo=0.95:formant=shifted:pitchq=quality,highshelf=f=3800:g=4',
-               f'asetrate={int(sr * r)},aresample={sr},atempo={round(.95 / r, 4)},highshelf=f=3800:g=4']:   # fallback if ffmpeg has no rubberband
+    P, Fm, T = min(1.45, 293 / np.median(f)), 1.16, .94; out = src[:-4] + '.malik.wav'
+    eq = 'equalizer=f=1500:t=q:w=0.7:g=3,highshelf=f=3000:g=7'
+    for af in [f'asetrate={int(sr * Fm)},aresample={sr},rubberband=pitch={P / Fm:.4f}:tempo={T / Fm:.4f}:formant=preserved:pitchq=quality,{eq}',
+               f'asetrate={int(sr * P)},aresample={sr},atempo={T / P:.4f},{eq}']:   # fallback if ffmpeg has no rubberband
         if subprocess.run(['ffmpeg', '-v', 'error', '-y', '-i', src, '-af', af, out]).returncode == 0: return out
     return src
 dur, lips = {}, {}

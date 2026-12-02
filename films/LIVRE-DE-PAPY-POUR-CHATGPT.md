@@ -7,7 +7,7 @@
 - Conserver les ateliers corrigés par Claude : deux passes, vrais doigts, bras articulés avec coude naturel, établis et matériaux détaillés, mixage sans grésillements.
 - Un ZIP par épisode : seul MP4 vertical narré, Story avec yeux ouverts, textes de publication, scénario, sources, timeline et diagnostics audio.
 
-**VOIX DE MALIK (2 décembre 2026) :** depuis fin novembre, le service Microsoft rend la voix Éloïse environ 5 demi-tons plus grave et plus sombre qu'avant (même texte, mêmes réglages : ~212 Hz au lieu de ~291 Hz). Ne pas changer de voix : `tools/voice.py` (modèle `films/papy-savon/tools/voice.py`, copié par `prepare.py`) corrige automatiquement Malik (fonction `malik_fix` : hauteur et timbre remontés vers 292 Hz, tempo ×0,95, aigus +4 dB), seulement si sa voix brute est grave. Contrôle : Malik doit être vers 290 Hz dans `voices/`.
+**VOIX DE MALIK (2 décembre 2026, référence choisie par l'auteur : Malik dans « Les lunettes ») :** depuis fin novembre, le service Microsoft rend la voix Éloïse plus grave, plus sombre et un peu plus rapide qu'avant (même texte, mêmes réglages : ~214 Hz au lieu de ~293 Hz). Garder Éloïse à `+14%` ; `tools/voice.py` (modèle `films/papy-savon/tools/voice.py`, copié par `prepare.py`) corrige automatiquement Malik quand sa voix brute est grave (fonction `malik_fix`, mesurée sur les 11 répliques des lunettes : hauteur ×1,35, timbre ×1,16, tempo ×0,94, aigus éclaircis). Contrôle : Malik vers 293 Hz dans `voices/`, même débit que les lunettes.
 
 **NOUVELLES FORMULES (2 décembre 2026) :** lire `films/LIVRE-DE-PAPY-FORMULES.md` — accroche à la seconde 0, fil rouge, Malik agit dans chaque époque, 5–6 époques, 2 min à 2 min 30, cinq formules à alterner. Exemple complet : `films/papy-television/`.
 
