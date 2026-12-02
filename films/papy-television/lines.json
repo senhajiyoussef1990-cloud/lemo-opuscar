@@ -1,0 +1,267 @@
+[
+ {
+  "id": "k1",
+  "who": "PAPY",
+  "text": "La première star de la télévision… était une marionnette.",
+  "voice": "fr-CH-FabriceNeural",
+  "rate": "+0%",
+  "pitch": "+0Hz"
+ },
+ {
+  "id": "h1",
+  "who": "MALIK",
+  "text": "Papy ! Ma télécommande est tombée dans ton livre !",
+  "voice": "fr-FR-EloiseNeural",
+  "rate": "+10%",
+  "pitch": "+0Hz"
+ },
+ {
+  "id": "h2",
+  "who": "PAPY",
+  "text": "Alors on la poursuit. Accroche-toi.",
+  "voice": "fr-CH-FabriceNeural",
+  "rate": "+0%",
+  "pitch": "+0Hz"
+ },
+ {
+  "id": "a1",
+  "who": "PAPY",
+  "text": "Allemagne, 1884. Un étudiant, Paul Nipkow, invente un disque percé de trous en spirale.",
+  "voice": "fr-CH-FabriceNeural",
+  "rate": "+0%",
+  "pitch": "+0Hz",
+  "say": "Allemagne, mille huit cent quatre-vingt-quatre. Un étudiant, Paul Nipkov, invente un disque percé de trous en spirale."
+ },
+ {
+  "id": "a2",
+  "who": "MALIK",
+  "text": "Je le fais tourner ! … Ça découpe l'image en lignes !",
+  "voice": "fr-FR-EloiseNeural",
+  "rate": "+10%",
+  "pitch": "+0Hz"
+ },
+ {
+  "id": "a3",
+  "who": "PAPY",
+  "text": "Exactement. Ligne par ligne, on peut envoyer une image au loin. C'est l'idée de base de la télévision.",
+  "voice": "fr-CH-FabriceNeural",
+  "rate": "+0%",
+  "pitch": "+0Hz"
+ },
+ {
+  "id": "a4",
+  "who": "MALIK",
+  "text": "Là ! Ma télécommande ! Elle file !",
+  "voice": "fr-FR-EloiseNeural",
+  "rate": "+10%",
+  "pitch": "+0Hz"
+ },
+ {
+  "id": "b1",
+  "who": "PAPY",
+  "text": "Londres, 1926. John Logie Baird montre la première télévision qui marche vraiment.",
+  "voice": "fr-CH-FabriceNeural",
+  "rate": "+0%",
+  "pitch": "+0Hz",
+  "say": "Londres, mille neuf cent vingt-six. John Logie Berd montre la première télévision qui marche vraiment."
+ },
+ {
+  "id": "b2",
+  "who": "PAPY",
+  "text": "Sa première vedette ? Une marionnette, Stooky Bill. Elle ne se plaignait jamais de la chaleur des lampes.",
+  "voice": "fr-CH-FabriceNeural",
+  "rate": "+0%",
+  "pitch": "+0Hz",
+  "say": "Sa première vedette ? Une marionnette, Stouki Bill. Elle ne se plaignait jamais de la chaleur des lampes."
+ },
+ {
+  "id": "b4",
+  "who": "MALIK",
+  "text": "C'est tout flou !",
+  "voice": "fr-FR-EloiseNeural",
+  "rate": "+10%",
+  "pitch": "+0Hz"
+ },
+ {
+  "id": "b5",
+  "who": "PAPY",
+  "text": "Trente lignes seulement. Ton téléphone en affiche plus de mille.",
+  "voice": "fr-CH-FabriceNeural",
+  "rate": "+0%",
+  "pitch": "+0Hz"
+ },
+ {
+  "id": "b3",
+  "who": "MALIK",
+  "text": "Ma télécommande ! Elle est dans la main de la marionnette !",
+  "voice": "fr-FR-EloiseNeural",
+  "rate": "+10%",
+  "pitch": "+0Hz"
+ },
+ {
+  "id": "e1",
+  "who": "PAPY",
+  "text": "Paris, 1935. La première émission officielle de la télévision française part de la tour Eiffel.",
+  "voice": "fr-CH-FabriceNeural",
+  "rate": "+0%",
+  "pitch": "+0Hz",
+  "say": "Paris, mille neuf cent trente-cinq. La première émission officielle de la télévision française part de la tour Eiffel."
+ },
+ {
+  "id": "e2",
+  "who": "PAPY",
+  "text": "Mais presque personne n'a de poste pour la regarder.",
+  "voice": "fr-CH-FabriceNeural",
+  "rate": "+0%",
+  "pitch": "+0Hz"
+ },
+ {
+  "id": "e3",
+  "who": "MALIK",
+  "text": "Papy ! Ma télécommande est accrochée tout en haut de l'antenne !",
+  "voice": "fr-FR-EloiseNeural",
+  "rate": "+10%",
+  "pitch": "+0Hz"
+ },
+ {
+  "id": "e4",
+  "who": "PAPY",
+  "text": "Alors… on prend l'ascenseur.",
+  "voice": "fr-CH-FabriceNeural",
+  "rate": "+0%",
+  "pitch": "+0Hz"
+ },
+ {
+  "id": "c1",
+  "who": "PAPY",
+  "text": "Années 1950. La télévision entre dans les salons. En noir et blanc.",
+  "voice": "fr-CH-FabriceNeural",
+  "rate": "+0%",
+  "pitch": "+0Hz",
+  "say": "Années cinquante. La télévision entre dans les salons. En noir et blanc."
+ },
+ {
+  "id": "c2",
+  "who": "MALIK",
+  "text": "Elle est énorme ! Et il n'y a qu'une seule chaîne ?",
+  "voice": "fr-FR-EloiseNeural",
+  "rate": "+10%",
+  "pitch": "+0Hz"
+ },
+ {
+  "id": "c3",
+  "who": "PAPY",
+  "text": "Et en 1950, la première télécommande… reliée par un fil.",
+  "voice": "fr-CH-FabriceNeural",
+  "rate": "+0%",
+  "pitch": "+0Hz",
+  "say": "Et en mille neuf cent cinquante, la première télécommande… reliée par un fil."
+ },
+ {
+  "id": "c4",
+  "who": "MALIK",
+  "text": "Chut ! Tout le monde regarde !",
+  "voice": "fr-FR-EloiseNeural",
+  "rate": "+10%",
+  "pitch": "+0Hz"
+ },
+ {
+  "id": "f1",
+  "who": "PAPY",
+  "text": "États-Unis, 1956. L'ingénieur Robert Adler invente une télécommande sans fil… et sans piles !",
+  "voice": "fr-CH-FabriceNeural",
+  "rate": "+0%",
+  "pitch": "+0Hz",
+  "say": "États-Unis, mille neuf cent cinquante-six. L'ingénieur Robert Adler invente une télécommande sans fil… et sans piles !"
+ },
+ {
+  "id": "f2",
+  "who": "MALIK",
+  "text": "Sans piles ? Mais comment elle marche ?",
+  "voice": "fr-FR-EloiseNeural",
+  "rate": "+10%",
+  "pitch": "+0Hz"
+ },
+ {
+  "id": "f3",
+  "who": "PAPY",
+  "text": "Quand on appuie, un petit marteau frappe une tige de métal. Clic ! Ce son, trop aigu pour nos oreilles, change la chaîne.",
+  "voice": "fr-CH-FabriceNeural",
+  "rate": "+0%",
+  "pitch": "+0Hz"
+ },
+ {
+  "id": "f4",
+  "who": "MALIK",
+  "text": "Hé ! Le chien a pris ma télécommande ! Reviens !",
+  "voice": "fr-FR-EloiseNeural",
+  "rate": "+10%",
+  "pitch": "+0Hz"
+ },
+ {
+  "id": "d1",
+  "who": "PAPY",
+  "text": "France, 1967. Le premier octobre, la deuxième chaîne passe en couleur.",
+  "voice": "fr-CH-FabriceNeural",
+  "rate": "+0%",
+  "pitch": "+0Hz",
+  "say": "France, mille neuf cent soixante-sept. Le premier octobre, la deuxième chaîne passe en couleur."
+ },
+ {
+  "id": "d2",
+  "who": "MALIK",
+  "text": "Je l'ai ! Ma télécommande !",
+  "voice": "fr-FR-EloiseNeural",
+  "rate": "+10%",
+  "pitch": "+0Hz"
+ },
+ {
+  "id": "z1",
+  "who": "PAPY",
+  "text": "Bon. Maintenant, on peut regarder la télé.",
+  "voice": "fr-CH-FabriceNeural",
+  "rate": "+0%",
+  "pitch": "+0Hz"
+ },
+ {
+  "id": "z2",
+  "who": "MALIK",
+  "text": "Papy… il n'y a plus de piles.",
+  "voice": "fr-FR-EloiseNeural",
+  "rate": "+10%",
+  "pitch": "+0Hz"
+ },
+ {
+  "id": "z3",
+  "who": "PAPY",
+  "text": "Celle de 1956, elle, n'en avait pas besoin.",
+  "voice": "fr-CH-FabriceNeural",
+  "rate": "+0%",
+  "pitch": "+0Hz",
+  "say": "Celle de mille neuf cent cinquante-six, elle, n'en avait pas besoin."
+ },
+ {
+  "id": "z4",
+  "who": "MALIK",
+  "text": "On retourne la chercher ?",
+  "voice": "fr-FR-EloiseNeural",
+  "rate": "+10%",
+  "pitch": "+0Hz"
+ },
+ {
+  "id": "z5",
+  "who": "PAPY",
+  "text": "Non. Dans mon temps, la télécommande, c'était le petit-fils.",
+  "voice": "fr-CH-FabriceNeural",
+  "rate": "+0%",
+  "pitch": "+0Hz"
+ },
+ {
+  "id": "o1",
+  "who": "PAPY",
+  "text": "C'était Le Livre de Papy. Abonne-toi, et à demain pour un nouvel objet.",
+  "voice": "fr-CH-FabriceNeural",
+  "rate": "+0%",
+  "pitch": "+0Hz"
+ }
+]

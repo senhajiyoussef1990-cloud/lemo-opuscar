@@ -31,7 +31,7 @@ function mire(x, y, w, h, t) {   // a 1967 colour test card
   const cols = ['#ffffff', '#ffe24a', '#4ae0e8', '#4ae24a', '#e84ae0', '#e8452f', '#3f5bd6', '#1d1820'];
   cols.forEach((c, i) => fillOnly(rect(x + i * w / 8, y, w / 8 + 1, h * .7), c, { boil: 0 }));
   fillOnly(rect(x, y + h * .7, w, h * .3), '#1d1820', { boil: 0 }); fillOnly(ell(x + w / 2, y + h * .42, h * .22, h * .22, 20), 'rgba(255,255,255,.85)', { boil: .2 });
-  text('1re CHAÎNE COULEUR', x + w / 2, y + h * .86, { font: `800 ${h * .1}px "Baloo 2"`, fill: '#fff' });
+  text('2e CHAÎNE · COULEUR', x + w / 2, y + h * .86, { font: `800 ${h * .1}px "Baloo 2"`, fill: '#fff' });
 }
 export function tv(x, y, s, t, kind = 'flat', on = true) {
   push(); translate(x, y); scale(s);

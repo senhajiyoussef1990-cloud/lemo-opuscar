@@ -2,6 +2,9 @@
 
 Style : sitcom de science-fiction animée (Sci-Fi Sitcom Toon), vertical 1080 × 1920. Référence : l'épisode « L'histoire de la brosse à dents » (`films/papy-brosse/`).
 
+## Formules d'épisode (nouveau, 2 décembre 2026)
+Accroche dès la seconde 0, un fil rouge, Malik qui agit dans chaque époque, action au premier plan, 5–6 époques, 2 min à 2 min 30. Alterner les cinq formules : course-poursuite, défi, panne, témoin, classement. Détail et exemple : `films/LIVRE-DE-PAPY-FORMULES.md` (référence : `films/papy-television/`).
+
 ## Personnages
 - **Papy** : chauve, couronne de cheveux blancs derrière la tête, grosse moustache blanche, sourcils blancs arrondis, joues roses, air doux ; blouse blanche (ombres gris-bleu) avec poches pleines de crayons, pull col roulé moutarde, pantalon prune, bottines. Épaules au bord de la blouse, bras le long du corps. Pupilles toujours visibles quand il plisse les yeux.
 - **Malik** : cheveux bouclés bruns, sweat bleu roi, jean, baskets blanches ; épaules au bord du sweat, bras le long du corps, mains symétriques (pouces vers le corps). **Pas de sac** sauf si l'épisode en parle.
