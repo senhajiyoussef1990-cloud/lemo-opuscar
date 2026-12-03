@@ -1,0 +1,186 @@
+[
+ {
+  "id": "k1",
+  "who": "PAPY",
+  "text": "Il y a cent ans, on se séchait les cheveux… avec un aspirateur.",
+  "voice": "fr-CH-FabriceNeural",
+  "rate": "+0%",
+  "pitch": "+0Hz"
+ },
+ {
+  "id": "h1",
+  "who": "MALIK",
+  "text": "Papy, ton sèche-cheveux est en panne ! Et j'ai les cheveux tout mouillés !",
+  "voice": "fr-FR-EloiseNeural",
+  "rate": "+14%",
+  "pitch": "+0Hz"
+ },
+ {
+  "id": "h2",
+  "who": "PAPY",
+  "text": "Moi, je n'en ai pas besoin. Mais allons voir comment il marche. Accroche-toi.",
+  "voice": "fr-CH-FabriceNeural",
+  "rate": "+0%",
+  "pitch": "+0Hz"
+ },
+ {
+  "id": "a1",
+  "who": "PAPY",
+  "text": "Paris, 1890. Un coiffeur, Alexandre Godefroy, invente un casque relié à un poêle à gaz.",
+  "voice": "fr-CH-FabriceNeural",
+  "rate": "+0%",
+  "pitch": "+0Hz"
+ },
+ {
+  "id": "a2",
+  "who": "PAPY",
+  "text": "La chaleur du poêle passe dans un tuyau, et souffle sur les cheveux.",
+  "voice": "fr-CH-FabriceNeural",
+  "rate": "+0%",
+  "pitch": "+0Hz"
+ },
+ {
+  "id": "a3",
+  "who": "MALIK",
+  "text": "Je m'assois dessous… Il fait chaud ! Mais je ne peux pas l'emporter chez moi.",
+  "voice": "fr-FR-EloiseNeural",
+  "rate": "+14%",
+  "pitch": "+0Hz"
+ },
+ {
+  "id": "a4",
+  "who": "MALIK",
+  "text": "Première pièce : de l'air chaud.",
+  "voice": "fr-FR-EloiseNeural",
+  "rate": "+14%",
+  "pitch": "+0Hz"
+ },
+ {
+  "id": "b1",
+  "who": "PAPY",
+  "text": "Vers 1910. Certains aspirateurs ont un trou qui souffle l'air au lieu de l'aspirer.",
+  "voice": "fr-CH-FabriceNeural",
+  "rate": "+0%",
+  "pitch": "+0Hz"
+ },
+ {
+  "id": "b2",
+  "who": "PAPY",
+  "text": "Les publicités conseillent même de s'en servir pour se sécher les cheveux !",
+  "voice": "fr-CH-FabriceNeural",
+  "rate": "+0%",
+  "pitch": "+0Hz"
+ },
+ {
+  "id": "b3",
+  "who": "MALIK",
+  "text": "Je souffle… Oups ! Papy, tes trois cheveux s'envolent !",
+  "voice": "fr-FR-EloiseNeural",
+  "rate": "+14%",
+  "pitch": "+0Hz"
+ },
+ {
+  "id": "b4",
+  "who": "MALIK",
+  "text": "Deuxième pièce : un ventilateur qui pousse l'air.",
+  "voice": "fr-FR-EloiseNeural",
+  "rate": "+14%",
+  "pitch": "+0Hz"
+ },
+ {
+  "id": "c1",
+  "who": "PAPY",
+  "text": "1920. Voici les premiers sèche-cheveux à main. Ils pèsent presque un kilo !",
+  "voice": "fr-CH-FabriceNeural",
+  "rate": "+0%",
+  "pitch": "+0Hz"
+ },
+ {
+  "id": "c2",
+  "who": "PAPY",
+  "text": "Dedans, un moteur fait tourner un ventilateur, et l'air passe sur un fil qui chauffe.",
+  "voice": "fr-CH-FabriceNeural",
+  "rate": "+0%",
+  "pitch": "+0Hz"
+ },
+ {
+  "id": "c3",
+  "who": "MALIK",
+  "text": "Je sèche… Ça sent le brûlé ! Il est devenu beaucoup trop chaud !",
+  "voice": "fr-FR-EloiseNeural",
+  "rate": "+14%",
+  "pitch": "+0Hz"
+ },
+ {
+  "id": "c4",
+  "who": "MALIK",
+  "text": "Troisième pièce : une sécurité, qui l'arrête quand il chauffe trop.",
+  "voice": "fr-FR-EloiseNeural",
+  "rate": "+14%",
+  "pitch": "+0Hz"
+ },
+ {
+  "id": "e1",
+  "who": "PAPY",
+  "text": "Les années 1950. À la maison, on met un bonnet en plastique, relié à un petit moteur par un tuyau.",
+  "voice": "fr-CH-FabriceNeural",
+  "rate": "+0%",
+  "pitch": "+0Hz"
+ },
+ {
+  "id": "e2",
+  "who": "MALIK",
+  "text": "Je gonfle comme un ballon ! Et regarde : le moteur avale l'air par cette grille.",
+  "voice": "fr-FR-EloiseNeural",
+  "rate": "+14%",
+  "pitch": "+0Hz"
+ },
+ {
+  "id": "e3",
+  "who": "MALIK",
+  "text": "Quatrième pièce : l'air doit pouvoir entrer par la grille.",
+  "voice": "fr-FR-EloiseNeural",
+  "rate": "+14%",
+  "pitch": "+0Hz"
+ },
+ {
+  "id": "z1",
+  "who": "MALIK",
+  "text": "La grille de ton sèche-cheveux… elle est pleine de poussière ! L'air ne rentre plus.",
+  "voice": "fr-FR-EloiseNeural",
+  "rate": "+14%",
+  "pitch": "+0Hz"
+ },
+ {
+  "id": "z2",
+  "who": "PAPY",
+  "text": "Alors il a trop chauffé, et la sécurité l'a arrêté.",
+  "voice": "fr-CH-FabriceNeural",
+  "rate": "+0%",
+  "pitch": "+0Hz"
+ },
+ {
+  "id": "z3",
+  "who": "MALIK",
+  "text": "Je nettoie la grille… et voilà ! Il remarche !",
+  "voice": "fr-FR-EloiseNeural",
+  "rate": "+14%",
+  "pitch": "+0Hz"
+ },
+ {
+  "id": "z4",
+  "who": "PAPY",
+  "text": "Bravo. Et moi, j'ai les cheveux secs depuis quarante ans.",
+  "voice": "fr-CH-FabriceNeural",
+  "rate": "+0%",
+  "pitch": "+0Hz"
+ },
+ {
+  "id": "o1",
+  "who": "PAPY",
+  "text": "C'était Le Livre de Papy. Abonne-toi, et à demain pour un nouvel objet.",
+  "voice": "fr-CH-FabriceNeural",
+  "rate": "+0%",
+  "pitch": "+0Hz"
+ }
+]
