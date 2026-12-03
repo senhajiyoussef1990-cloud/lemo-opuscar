@@ -1,0 +1,154 @@
+[
+ {
+  "id": "k1",
+  "who": "PAPY",
+  "text": "Le micro-ondes a été inventé… grâce à une barre de chocolat fondue.",
+  "voice": "fr-CH-FabriceNeural",
+  "rate": "+0%",
+  "pitch": "+0Hz"
+ },
+ {
+  "id": "h1",
+  "who": "MALIK",
+  "text": "Papy, ma barre de chocolat est toute dure. Je la mets au micro-ondes ?",
+  "voice": "fr-FR-EloiseNeural",
+  "rate": "+14%",
+  "pitch": "+0Hz"
+ },
+ {
+  "id": "h2",
+  "who": "PAPY",
+  "text": "Attends. Allons d'abord rencontrer ceux qui l'ont inventé. Accroche-toi.",
+  "voice": "fr-CH-FabriceNeural",
+  "rate": "+0%",
+  "pitch": "+0Hz"
+ },
+ {
+  "id": "a1",
+  "who": "PAPY",
+  "text": "États-Unis, 1945. Percy Spencer fabrique des radars. Ils marchent avec un tube appelé magnétron.",
+  "voice": "fr-CH-FabriceNeural",
+  "rate": "+0%",
+  "pitch": "+0Hz"
+ },
+ {
+  "id": "a2",
+  "who": "PERCY",
+  "text": "Tiens ! La barre de chocolat dans ma poche a fondu… et je n'ai rien senti !",
+  "voice": "fr-FR-HenriNeural",
+  "rate": "+4%",
+  "pitch": "+0Hz"
+ },
+ {
+  "id": "a3",
+  "who": "MALIK",
+  "text": "On essaie avec du maïs ? … Pop ! Pop ! Du pop-corn !",
+  "voice": "fr-FR-EloiseNeural",
+  "rate": "+14%",
+  "pitch": "+0Hz"
+ },
+ {
+  "id": "a4",
+  "who": "PERCY",
+  "text": "Ces ondes chauffent l'eau qui est dans les aliments. Va voir mon ami le chef, il a la suite !",
+  "voice": "fr-FR-HenriNeural",
+  "rate": "+4%",
+  "pitch": "+0Hz"
+ },
+ {
+  "id": "b1",
+  "who": "PAPY",
+  "text": "1947. Voici le premier four à micro-ondes. Il est plus grand que Papy, et lourd comme un piano !",
+  "voice": "fr-CH-FabriceNeural",
+  "rate": "+0%",
+  "pitch": "+0Hz"
+ },
+ {
+  "id": "b2",
+  "who": "CHEF",
+  "text": "Bienvenue dans ma cuisine ! Il réchauffe un plat en quelques minutes. Mais il faut de l'eau pour le refroidir.",
+  "voice": "fr-FR-RemyMultilingualNeural",
+  "rate": "+6%",
+  "pitch": "+0Hz"
+ },
+ {
+  "id": "b3",
+  "who": "MALIK",
+  "text": "Je réchauffe un œuf… Il gonfle… Il gonfle… Boum !",
+  "voice": "fr-FR-EloiseNeural",
+  "rate": "+14%",
+  "pitch": "+0Hz"
+ },
+ {
+  "id": "b4",
+  "who": "CHEF",
+  "text": "Jamais d'œuf entier là-dedans ! Allez voir ma voisine, en 1967 : elle en a un chez elle.",
+  "voice": "fr-FR-RemyMultilingualNeural",
+  "rate": "+6%",
+  "pitch": "+0Hz"
+ },
+ {
+  "id": "c1",
+  "who": "PAPY",
+  "text": "1967. Le micro-ondes devient assez petit pour la cuisine de la maison. Mais il coûte très cher.",
+  "voice": "fr-CH-FabriceNeural",
+  "rate": "+0%",
+  "pitch": "+0Hz"
+ },
+ {
+  "id": "c2",
+  "who": "VOISINE",
+  "text": "Mon café est chaud en une minute ! Mais attention : jamais de métal dedans.",
+  "voice": "fr-FR-DeniseNeural",
+  "rate": "+6%",
+  "pitch": "+0Hz"
+ },
+ {
+  "id": "c3",
+  "who": "MALIK",
+  "text": "Je mets ma barre de chocolat, avec son papier brillant… Des étincelles !",
+  "voice": "fr-FR-EloiseNeural",
+  "rate": "+14%",
+  "pitch": "+0Hz"
+ },
+ {
+  "id": "c4",
+  "who": "VOISINE",
+  "text": "Enlève le papier, mon grand. Et seulement quelques secondes !",
+  "voice": "fr-FR-DeniseNeural",
+  "rate": "+6%",
+  "pitch": "+0Hz"
+ },
+ {
+  "id": "z1",
+  "who": "PAPY",
+  "text": "Aujourd'hui, presque toutes les cuisines ont un micro-ondes. Avec un plateau qui tourne.",
+  "voice": "fr-CH-FabriceNeural",
+  "rate": "+0%",
+  "pitch": "+0Hz"
+ },
+ {
+  "id": "z2",
+  "who": "MALIK",
+  "text": "Plus besoin, Papy ! Ma barre a fondu dans ma poche… comme celle de Percy !",
+  "voice": "fr-FR-EloiseNeural",
+  "rate": "+14%",
+  "pitch": "+0Hz"
+ },
+ {
+  "id": "z3",
+  "who": "PAPY",
+  "text": "Alors c'est peut-être toi, le prochain inventeur.",
+  "voice": "fr-CH-FabriceNeural",
+  "rate": "+0%",
+  "pitch": "+0Hz"
+ },
+ {
+  "id": "o1",
+  "who": "PAPY",
+  "text": "C'était Le Livre de Papy. Abonne-toi, et à demain pour un nouvel objet.",
+  "voice": "fr-CH-FabriceNeural",
+  "rate": "+0%",
+  "pitch": "+0Hz"
+ }
+]
