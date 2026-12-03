@@ -1,0 +1,215 @@
+[
+ {
+  "id": "k1",
+  "who": "PAPY",
+  "text": "La première photo d'un être humain… montre un monsieur qui se fait cirer les chaussures.",
+  "voice": "fr-CH-FabriceNeural",
+  "rate": "+0%",
+  "pitch": "+0Hz"
+ },
+ {
+  "id": "h1",
+  "who": "MALIK",
+  "text": "Papy ! Je parie que je sais prendre une photo avec n'importe quel appareil !",
+  "voice": "fr-FR-EloiseNeural",
+  "rate": "+14%",
+  "pitch": "+0Hz"
+ },
+ {
+  "id": "h2",
+  "who": "PAPY",
+  "text": "Défi accepté. Un appareil par époque. Accroche-toi.",
+  "voice": "fr-CH-FabriceNeural",
+  "rate": "+0%",
+  "pitch": "+0Hz"
+ },
+ {
+  "id": "a1",
+  "who": "PAPY",
+  "text": "Le Caire, vers l'an 1020. Le savant Ibn al-Haytham explique la chambre noire.",
+  "voice": "fr-CH-FabriceNeural",
+  "rate": "+0%",
+  "pitch": "+0Hz",
+  "say": "Le Caire, vers l'an mille vingt. Le savant Ibn al-Haytham explique la chambre noire."
+ },
+ {
+  "id": "a2",
+  "who": "PAPY",
+  "text": "La lumière passe par un petit trou… et dessine la rue sur le mur. À l'envers !",
+  "voice": "fr-CH-FabriceNeural",
+  "rate": "+0%",
+  "pitch": "+0Hz"
+ },
+ {
+  "id": "a3",
+  "who": "MALIK",
+  "text": "Je la prends en photo ! … Oh non, elle disparaît quand on ouvre la porte !",
+  "voice": "fr-FR-EloiseNeural",
+  "rate": "+14%",
+  "pitch": "+0Hz"
+ },
+ {
+  "id": "a4",
+  "who": "PAPY",
+  "text": "Zéro sur un. On ne savait pas encore garder l'image.",
+  "voice": "fr-CH-FabriceNeural",
+  "rate": "+0%",
+  "pitch": "+0Hz"
+ },
+ {
+  "id": "b1",
+  "who": "PAPY",
+  "text": "Paris, 1838. Louis Daguerre photographie un boulevard. Il faut plusieurs minutes de pose.",
+  "voice": "fr-CH-FabriceNeural",
+  "rate": "+0%",
+  "pitch": "+0Hz",
+  "say": "Paris, mille huit cent trente-huit. Louis Daguerre photographie un boulevard. Il faut plusieurs minutes de pose."
+ },
+ {
+  "id": "b2",
+  "who": "PAPY",
+  "text": "Les passants bougent trop : ils disparaissent. Seul reste un homme qui se fait cirer les chaussures.",
+  "voice": "fr-CH-FabriceNeural",
+  "rate": "+0%",
+  "pitch": "+0Hz"
+ },
+ {
+  "id": "b3",
+  "who": "MALIK",
+  "text": "Facile, je ne bouge plus… Atchoum !",
+  "voice": "fr-FR-EloiseNeural",
+  "rate": "+14%",
+  "pitch": "+0Hz"
+ },
+ {
+  "id": "b4",
+  "who": "PAPY",
+  "text": "Photo floue. Zéro sur deux.",
+  "voice": "fr-CH-FabriceNeural",
+  "rate": "+0%",
+  "pitch": "+0Hz"
+ },
+ {
+  "id": "c1",
+  "who": "PAPY",
+  "text": "États-Unis, 1888. George Eastman invente le Kodak. Son slogan : vous appuyez sur le bouton, nous faisons le reste.",
+  "voice": "fr-CH-FabriceNeural",
+  "rate": "+0%",
+  "pitch": "+0Hz",
+  "say": "États-Unis, mille huit cent quatre-vingt-huit. George Eastman invente le Kodak. Son slogan : vous appuyez sur le bouton, nous faisons le reste."
+ },
+ {
+  "id": "c2",
+  "who": "MALIK",
+  "text": "J'appuie… clic !",
+  "voice": "fr-FR-EloiseNeural",
+  "rate": "+14%",
+  "pitch": "+0Hz"
+ },
+ {
+  "id": "c3",
+  "who": "PAPY",
+  "text": "Il contient cent photos, toutes rondes. Quand c'est fini, on renvoie l'appareil entier à l'usine.",
+  "voice": "fr-CH-FabriceNeural",
+  "rate": "+0%",
+  "pitch": "+0Hz"
+ },
+ {
+  "id": "c5",
+  "voice": "fr-CH-FabriceNeural",
+  "rate": "+0%",
+  "pitch": "+0Hz",
+  "who": "PAPY",
+  "text": "Et pour photographier dans le noir, on enflammait de la poudre éclair…"
+ },
+ {
+  "id": "c4",
+  "voice": "fr-FR-EloiseNeural",
+  "rate": "+14%",
+  "pitch": "+0Hz",
+  "who": "MALIK",
+  "text": "Papy, ta moustache fume ! Mais un sur trois !"
+ },
+ {
+  "id": "e1",
+  "who": "PAPY",
+  "text": "1975. L'ingénieur Steven Sasson fabrique le premier appareil photo numérique. Il pèse trois kilos et demi !",
+  "voice": "fr-CH-FabriceNeural",
+  "rate": "+0%",
+  "pitch": "+0Hz",
+  "say": "Mille neuf cent soixante-quinze. L'ingénieur Steven Sasson fabrique le premier appareil photo numérique. Il pèse trois kilos et demi !"
+ },
+ {
+  "id": "e2",
+  "who": "MALIK",
+  "text": "Clic ! … Pourquoi il ne se passe rien ?",
+  "voice": "fr-FR-EloiseNeural",
+  "rate": "+14%",
+  "pitch": "+0Hz"
+ },
+ {
+  "id": "e3",
+  "who": "PAPY",
+  "text": "Il lui faut vingt-trois secondes pour enregistrer la photo… sur une cassette.",
+  "voice": "fr-CH-FabriceNeural",
+  "rate": "+0%",
+  "pitch": "+0Hz"
+ },
+ {
+  "id": "e4",
+  "voice": "fr-FR-EloiseNeural",
+  "rate": "+14%",
+  "pitch": "+0Hz",
+  "who": "MALIK",
+  "text": "Elle est toute en petits carrés ! Mais deux sur quatre !"
+ },
+ {
+  "id": "z1",
+  "who": "MALIK",
+  "text": "Dernier défi : un selfie avec toi, Papy !",
+  "voice": "fr-FR-EloiseNeural",
+  "rate": "+14%",
+  "pitch": "+0Hz"
+ },
+ {
+  "id": "z2",
+  "who": "MALIK",
+  "text": "Papy… tu peux bouger, c'est déjà pris !",
+  "voice": "fr-FR-EloiseNeural",
+  "rate": "+14%",
+  "pitch": "+0Hz"
+ },
+ {
+  "id": "z3",
+  "who": "PAPY",
+  "text": "Je sais. Mais en 1838, il fallait tenir plusieurs minutes.",
+  "voice": "fr-CH-FabriceNeural",
+  "rate": "+0%",
+  "pitch": "+0Hz",
+  "say": "Je sais. Mais en mille huit cent trente-huit, il fallait tenir plusieurs minutes."
+ },
+ {
+  "id": "z5",
+  "voice": "fr-FR-EloiseNeural",
+  "rate": "+14%",
+  "pitch": "+0Hz",
+  "who": "MALIK",
+  "text": "Et regarde mon album : le boulevard flou, la photo ronde, les petits carrés…"
+ },
+ {
+  "id": "z4",
+  "voice": "fr-CH-FabriceNeural",
+  "rate": "+0%",
+  "pitch": "+0Hz",
+  "who": "PAPY",
+  "text": "Trois sur cinq. Pas mal, pour un voyageur du temps."
+ },
+ {
+  "id": "o1",
+  "who": "PAPY",
+  "text": "C'était Le Livre de Papy. Abonne-toi, et à demain pour un nouvel objet.",
+  "voice": "fr-CH-FabriceNeural",
+  "rate": "+0%",
+  "pitch": "+0Hz"
+ }
+]
