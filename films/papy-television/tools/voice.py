@@ -12,8 +12,8 @@ def peq(x, f, gain_db, q=1.0):
     return lfilter(np.array(b) / a[0], np.array(a) / a[0], x)
 def malik_fix(src):
     """Since late November 2026 Microsoft's Eloise voice comes back lower, darker and a little faster than in the earlier
-    episodes (same text, same settings: ~214 Hz instead of ~293 Hz). Measured on the 11 lines of « Les lunettes »: pitch x1.35,
-    timbre (formants) x1.16, tempo x0.94, a brighter top. If Malik's raw voice is low, bring it back to that; old raws are left alone."""
+    episodes (same text, same settings: ~214 Hz instead of ~293 Hz). Measured on the 11 lines of « Les lunettes »: pitch x1.35
+    and tempo x0.94, timbre left as it is (shifting it or brightening the top made him too shrill). If Malik's raw voice is low, bring it back to that; old raws are left alone."""
     y, sr = sf.read(src); y = y.mean(1) if y.ndim > 1 else y
     fr = int(.04 * sr); f = []
     for i in range(0, len(y) - fr, fr):
@@ -22,10 +22,9 @@ def malik_fix(src):
         c = np.correlate(x, x, 'full')[fr - 1:]; lo, hi = int(sr / 500), int(sr / 150); k = lo + np.argmax(c[lo:hi])
         if c[k] > .3 * c[0]: f.append(sr / k)
     if not f or np.median(f) > 255: return src
-    P, Fm, T = min(1.45, 293 / np.median(f)), 1.16, .94; out = src[:-4] + '.malik.wav'
-    eq = 'equalizer=f=1500:t=q:w=0.7:g=3,highshelf=f=3000:g=7'
-    for af in [f'asetrate={int(sr * Fm)},aresample={sr},rubberband=pitch={P / Fm:.4f}:tempo={T / Fm:.4f}:formant=preserved:pitchq=quality,{eq}',
-               f'asetrate={int(sr * P)},aresample={sr},atempo={T / P:.4f},{eq}']:   # fallback if ffmpeg has no rubberband
+    P, T = min(1.45, 293 / np.median(f)), .94; out = src[:-4] + '.malik.wav'   # no formant shift, no EQ: the author found those too shrill
+    for af in [f'rubberband=pitch={P:.4f}:tempo={T}:formant=preserved:pitchq=quality',
+               f'asetrate={int(sr * P)},aresample={sr},atempo={T / P:.4f}']:   # fallback if ffmpeg has no rubberband   # fallback if ffmpeg has no rubberband
         if subprocess.run(['ffmpeg', '-v', 'error', '-y', '-i', src, '-af', af, out]).returncode == 0: return out
     return src
 dur, lips = {}, {}
