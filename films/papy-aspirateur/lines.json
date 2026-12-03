@@ -1,0 +1,166 @@
+[
+ {
+  "id": "k1",
+  "who": "PAPY",
+  "text": "En 1901, à Londres, l'aspirateur était si gros… qu'il fallait un cheval pour le tirer.",
+  "voice": "fr-CH-FabriceNeural",
+  "rate": "+0%",
+  "pitch": "+0Hz",
+  "say": "En dix-neuf cent un, à Londres, l'aspirateur était si gros… qu'il fallait un cheval pour le tirer."
+ },
+ {
+  "id": "h1",
+  "who": "MALIK",
+  "text": "Papy ! Le robot aspirateur a avalé ma chaussette ! Et il saute dans ton livre !",
+  "voice": "fr-FR-EloiseNeural",
+  "rate": "+14%",
+  "pitch": "+0Hz"
+ },
+ {
+  "id": "h2",
+  "who": "PAPY",
+  "text": "Alors on le suit. Accroche-toi !",
+  "voice": "fr-CH-FabriceNeural",
+  "rate": "+0%",
+  "pitch": "+0Hz"
+ },
+ {
+  "id": "a1",
+  "who": "PAPY",
+  "text": "Chicago, 1869. Ives McGaffey invente un aspirateur à main : on tourne une manivelle.",
+  "voice": "fr-CH-FabriceNeural",
+  "rate": "+0%",
+  "pitch": "+0Hz",
+  "say": "Chicago, dix-huit cent soixante-neuf. Ives McGaffey invente un aspirateur à main : on tourne une manivelle."
+ },
+ {
+  "id": "a2",
+  "who": "PAPY",
+  "text": "La manivelle fait tourner un ventilateur, qui aspire l'air… et la poussière.",
+  "voice": "fr-CH-FabriceNeural",
+  "rate": "+0%",
+  "pitch": "+0Hz"
+ },
+ {
+  "id": "a3",
+  "who": "MALIK",
+  "text": "Je tourne, je tourne… Elle ressort par derrière ! Ma chaussette !",
+  "voice": "fr-FR-EloiseNeural",
+  "rate": "+14%",
+  "pitch": "+0Hz"
+ },
+ {
+  "id": "a4",
+  "who": "PAPY",
+  "text": "Le robot l'attrape et repart. Vite !",
+  "voice": "fr-CH-FabriceNeural",
+  "rate": "+0%",
+  "pitch": "+0Hz"
+ },
+ {
+  "id": "b1",
+  "who": "PAPY",
+  "text": "Londres, 1901. Hubert Booth gare son énorme machine dans la rue. Elle marche à l'essence.",
+  "voice": "fr-CH-FabriceNeural",
+  "rate": "+0%",
+  "pitch": "+0Hz",
+  "say": "Londres, dix-neuf cent un. Hubert Booth gare son énorme machine dans la rue. Elle marche à l'essence."
+ },
+ {
+  "id": "b2",
+  "who": "PAPY",
+  "text": "De longs tuyaux passent par les fenêtres, pour aspirer les tapis des maisons.",
+  "voice": "fr-CH-FabriceNeural",
+  "rate": "+0%",
+  "pitch": "+0Hz"
+ },
+ {
+  "id": "b3",
+  "who": "MALIK",
+  "text": "Je suis le tuyau… Papy ! Le cheval a peur du bruit !",
+  "voice": "fr-FR-EloiseNeural",
+  "rate": "+14%",
+  "pitch": "+0Hz"
+ },
+ {
+  "id": "b4",
+  "who": "PAPY",
+  "text": "Pour tester son idée, Booth avait aspiré un fauteuil… avec la bouche, à travers un mouchoir.",
+  "voice": "fr-CH-FabriceNeural",
+  "rate": "+0%",
+  "pitch": "+0Hz"
+ },
+ {
+  "id": "c1",
+  "who": "PAPY",
+  "text": "Ohio, 1908. James Spangler, un concierge, fabrique un aspirateur léger, avec un manche à balai.",
+  "voice": "fr-CH-FabriceNeural",
+  "rate": "+0%",
+  "pitch": "+0Hz",
+  "say": "Ohio, dix-neuf cent huit. James Spangler, un concierge, fabrique un aspirateur léger, avec un manche à balai."
+ },
+ {
+  "id": "c2",
+  "who": "PAPY",
+  "text": "Et le sac à poussière ? Une vieille taie d'oreiller.",
+  "voice": "fr-CH-FabriceNeural",
+  "rate": "+0%",
+  "pitch": "+0Hz"
+ },
+ {
+  "id": "c3",
+  "who": "MALIK",
+  "text": "Ma chaussette est dans le sac ! J'ouvre… Pouah !",
+  "voice": "fr-FR-EloiseNeural",
+  "rate": "+14%",
+  "pitch": "+0Hz"
+ },
+ {
+  "id": "c4",
+  "who": "PAPY",
+  "text": "Spangler vend son idée à William Hoover, et l'aspirateur entre dans les maisons.",
+  "voice": "fr-CH-FabriceNeural",
+  "rate": "+0%",
+  "pitch": "+0Hz"
+ },
+ {
+  "id": "z1",
+  "who": "PAPY",
+  "text": "Et voilà le robot d'aujourd'hui : il fait le ménage tout seul.",
+  "voice": "fr-CH-FabriceNeural",
+  "rate": "+0%",
+  "pitch": "+0Hz"
+ },
+ {
+  "id": "z2",
+  "who": "MALIK",
+  "text": "J'ai ma chaussette ! Je la pose là, et…",
+  "voice": "fr-FR-EloiseNeural",
+  "rate": "+14%",
+  "pitch": "+0Hz"
+ },
+ {
+  "id": "z3",
+  "who": "MALIK",
+  "text": "Non ! Il l'aspire encore !",
+  "voice": "fr-FR-EloiseNeural",
+  "rate": "+14%",
+  "pitch": "+0Hz"
+ },
+ {
+  "id": "z4",
+  "who": "PAPY",
+  "text": "Il n'aspire que ce qui traîne par terre, Malik.",
+  "voice": "fr-CH-FabriceNeural",
+  "rate": "+0%",
+  "pitch": "+0Hz"
+ },
+ {
+  "id": "o1",
+  "who": "PAPY",
+  "text": "C'était Le Livre de Papy. Abonne-toi, et à demain pour un nouvel objet.",
+  "voice": "fr-CH-FabriceNeural",
+  "rate": "+0%",
+  "pitch": "+0Hz"
+ }
+]
