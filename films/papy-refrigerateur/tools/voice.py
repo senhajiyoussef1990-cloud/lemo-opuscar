@@ -10,6 +10,16 @@ def peq(x, f, gain_db, q=1.0):
     A = 10 ** (gain_db / 40); w = 2 * np.pi * f / SR; al = np.sin(w) / (2 * q)
     b = [1 + al * A, -2 * np.cos(w), 1 - al * A]; a = [1 + al / A, -2 * np.cos(w), 1 - al / A]
     return lfilter(np.array(b) / a[0], np.array(a) / a[0], x)
+# The new Eloise is also duller than the old one: averaged over 73 old and 52 new Malik lines, it has ~5 dB too much at 160–400 Hz
+# and ~4.5 dB too little at 1–2.5 kHz. This third-octave curve (old minus new) brings the timbre back to the old episodes.
+EQ_F = [63, 80, 100, 125, 160, 200, 250, 315, 400, 500, 630, 800, 1000, 1250, 1600, 2000, 2500, 3150, 4000, 5000, 6300, 8000, 10000, 12500, 16000, 20000]
+EQ_G = [-2.4, -6.1, -4.6, -3.0, -2.6, -5.7, -7.6, -4.7, -0.8, -0.1, 1.1, 0.2, 3.3, 4.0, 6.1, 4.4, 2.4, -2.5, 3.2, 0.8, 0.3, 2.2, 3.5, 1.7, 1.4, 1.0]
+def timbre(path):
+    from scipy.signal import firwin2, fftconvolve
+    y, sr = sf.read(path); fr = np.linspace(0, 1, 512); hz = fr * sr / 2
+    g = 10 ** (np.interp(np.log(np.maximum(hz, 20)), np.log(EQ_F), EQ_G) / 20); g[0] = g[1]
+    z = fftconvolve(y, firwin2(2047, fr, g), 'same'); z *= np.abs(y).max() / max(1e-9, np.abs(z).max())
+    sf.write(path, z, sr); return path
 def malik_fix(src):
     """Since late November 2026 Microsoft's Eloise voice comes back lower, darker and a little faster than in the earlier
     episodes (same text, same settings: ~214 Hz instead of ~293 Hz). Measured on the 11 lines of « Les lunettes »: pitch x1.35
@@ -25,7 +35,7 @@ def malik_fix(src):
     P, T = min(1.45, 293 / np.median(f)), .94; out = src[:-4] + '.malik.wav'   # no formant shift, no EQ: the author found those too shrill
     for af in [f'rubberband=pitch={P:.4f}:tempo={T}:formant=preserved:pitchq=quality',
                f'asetrate={int(sr * P)},aresample={sr},atempo={T / P:.4f}']:   # fallback if ffmpeg has no rubberband   # fallback if ffmpeg has no rubberband
-        if subprocess.run(['ffmpeg', '-v', 'error', '-y', '-i', src, '-af', af, out]).returncode == 0: return out
+        if subprocess.run(['ffmpeg', '-v', 'error', '-y', '-i', src, '-af', af, out]).returncode == 0: return timbre(out)
     return src
 dur, lips = {}, {}
 for l in L:

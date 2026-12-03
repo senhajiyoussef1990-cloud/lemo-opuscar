@@ -2,25 +2,25 @@ LE LIVRE DE PAPY — L'HISTOIRE DU RÉFRIGÉRATEUR
 0:00.1 → 0:04.2  PAPY : Il y a deux mille quatre cents ans, en plein désert… on gardait de la glace tout l'été.
 0:04.3 → 0:07.5  MALIK : Papy ! Le frigo est en panne ! Ma glace fond !
 0:08.3 → 0:12.4  PAPY : Alors allons voir comment on gardait le froid, avant. Tiens bien ta glace.
-0:14.7 → 0:20.9  PAPY : La Perse, il y a environ deux mille quatre cents ans. L'hiver, on fait geler l'eau la nuit, dans des bassins peu profonds.
+0:14.7 → 0:20.8  PAPY : La Perse, il y a environ deux mille quatre cents ans. L'hiver, on fait geler l'eau la nuit, dans des bassins peu profonds.
 0:21.0 → 0:26.3  PAPY : Puis on range la glace sous ce grand dôme aux murs très épais. Dehors il fait chaud… dedans il fait froid.
 0:26.5 → 0:29.1  MALIK : Je pose ma glace sur la glace… Ouaaah !
-0:29.5 → 0:33.4  PAPY : Leçon numéro un : un frigo, c'est d'abord une boîte qui garde le froid.
-0:34.7 → 0:40.6  PAPY : Boston, 1806. Frederic Tudor fait découper la glace des lacs gelés… et la vend jusqu'aux Antilles.
+0:29.5 → 0:33.3  PAPY : Leçon numéro un : un frigo, c'est d'abord une boîte qui garde le froid.
+0:34.6 → 0:40.6  PAPY : Boston, 1806. Frederic Tudor fait découper la glace des lacs gelés… et la vend jusqu'aux Antilles.
 0:40.8 → 0:44.5  PAPY : Pour qu'elle ne fonde pas pendant le voyage en bateau, on la range dans de la sciure de bois.
 0:44.6 → 0:46.4  MALIK : Papy… ça craque !
-0:46.7 → 0:50.7  PAPY : Brrr ! Leçon numéro deux : bien isoler. Surtout les pieds.
-0:52.0 → 0:57.9  PAPY : Londres, 1834. Jacob Perkins invente une machine qui fabrique du froid… sans glace.
-0:58.0 → 1:03.7  PAPY : Un liquide s'évapore et emporte la chaleur. Une pompe le comprime, il refroidit, et ça recommence.
+0:46.7 → 0:50.6  PAPY : Brrr ! Leçon numéro deux : bien isoler. Surtout les pieds.
+0:51.9 → 0:57.8  PAPY : Londres, 1834. Jacob Perkins invente une machine qui fabrique du froid… sans glace.
+0:58.0 → 1:03.6  PAPY : Un liquide s'évapore et emporte la chaleur. Une pompe le comprime, il refroidit, et ça recommence.
 1:03.8 → 1:06.0  MALIK : Je tourne la manivelle… Pschiiit !
 1:06.5 → 1:10.4  PAPY : Leçon numéro trois : le froid, ça se fabrique… avec une pompe.
 1:11.7 → 1:17.8  PAPY : 1927. Ce frigo se vend à plus d'un million d'exemplaires. Sa pompe ronde est posée sur le dessus.
-1:17.9 → 1:20.0  MALIK : On dirait un gâteau ! J'ouvre…
-1:20.5 → 1:25.5  PAPY : Cette pompe s'appelle le compresseur. Aujourd'hui, elle est cachée en bas, derrière le frigo.
-1:25.6 → 1:29.5  MALIK : Leçon numéro quatre : si ça ronronne derrière… c'est que ça marche !
-1:30.9 → 1:34.7  PAPY : Bon. Derrière notre frigo… rien. Pas un bruit.
-1:34.9 → 1:38.8  MALIK : Euh, Papy… j'ai débranché la prise pour recharger mon téléphone.
-1:38.9 → 1:41.8  PAPY : Leçon numéro cinq : toujours vérifier la prise.
-1:42.2 → 1:44.8  MALIK : Et ma glace ? Je l'ai gardée dans ma poche…
-1:45.2 → 1:49.7  PAPY : Glace de Perse, sciure de Boston, givre de Londres… Mets tout ça au frigo.
-1:50.3 → 1:54.4  PAPY : C'était Le Livre de Papy. Abonne-toi, et à demain pour un nouvel objet.
+1:17.9 → 1:20.1  MALIK : On dirait un gâteau ! J'ouvre…
+1:20.6 → 1:25.5  PAPY : Cette pompe s'appelle le compresseur. Aujourd'hui, elle est cachée en bas, derrière le frigo.
+1:25.7 → 1:29.6  MALIK : Leçon numéro quatre : si ça ronronne derrière… c'est que ça marche !
+1:30.9 → 1:34.8  PAPY : Bon. Derrière notre frigo… rien. Pas un bruit.
+1:35.0 → 1:38.8  MALIK : Euh, Papy… j'ai débranché la prise pour recharger mon téléphone.
+1:39.0 → 1:41.9  PAPY : Leçon numéro cinq : toujours vérifier la prise.
+1:42.3 → 1:44.9  MALIK : Et ma glace ? Je l'ai gardée dans ma poche…
+1:45.3 → 1:49.8  PAPY : Glace de Perse, sciure de Boston, givre de Londres… Mets tout ça au frigo.
+1:50.4 → 1:54.5  PAPY : C'était Le Livre de Papy. Abonne-toi, et à demain pour un nouvel objet.
