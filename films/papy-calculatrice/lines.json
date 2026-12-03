@@ -1,0 +1,194 @@
+[
+ {
+  "id": "k1",
+  "who": "PAPY",
+  "text": "Le mot calcul vient du latin calculus : un petit caillou. Les Romains comptaient avec des cailloux !",
+  "voice": "fr-CH-FabriceNeural",
+  "rate": "+0%",
+  "pitch": "+0Hz"
+ },
+ {
+  "id": "h1",
+  "who": "MALIK",
+  "text": "Papy, ma calculatrice est morte ! Et j'ai des calculs à faire pour demain !",
+  "voice": "fr-FR-EloiseNeural",
+  "rate": "+14%",
+  "pitch": "+0Hz"
+ },
+ {
+  "id": "h2",
+  "who": "PAPY",
+  "text": "Alors, un défi : toi avec les machines d'autrefois, moi de tête. Accroche-toi !",
+  "voice": "fr-CH-FabriceNeural",
+  "rate": "+0%",
+  "pitch": "+0Hz"
+ },
+ {
+  "id": "a1",
+  "who": "PAPY",
+  "text": "Rome, il y a deux mille ans. Les marchands posent des cailloux sur une table à compter : l'abaque.",
+  "voice": "fr-CH-FabriceNeural",
+  "rate": "+0%",
+  "pitch": "+0Hz"
+ },
+ {
+  "id": "a2",
+  "who": "PAPY",
+  "text": "Premier défi : douze plus neuf !",
+  "voice": "fr-CH-FabriceNeural",
+  "rate": "+0%",
+  "pitch": "+0Hz"
+ },
+ {
+  "id": "a3",
+  "who": "MALIK",
+  "text": "Douze cailloux… et neuf de plus… Hé ! Le pigeon m'en a volé un !",
+  "voice": "fr-FR-EloiseNeural",
+  "rate": "+14%",
+  "pitch": "+0Hz"
+ },
+ {
+  "id": "a4",
+  "who": "MALIK",
+  "text": "Je recompte : vingt et un ! Un point pour moi !",
+  "voice": "fr-FR-EloiseNeural",
+  "rate": "+14%",
+  "pitch": "+0Hz"
+ },
+ {
+  "id": "b1",
+  "who": "PAPY",
+  "text": "Chine, il y a cinq cents ans. Les marchands calculent très vite avec un boulier.",
+  "voice": "fr-CH-FabriceNeural",
+  "rate": "+0%",
+  "pitch": "+0Hz"
+ },
+ {
+  "id": "b2",
+  "who": "PAPY",
+  "text": "Deuxième défi : trente-cinq plus quarante-sept !",
+  "voice": "fr-CH-FabriceNeural",
+  "rate": "+0%",
+  "pitch": "+0Hz"
+ },
+ {
+  "id": "b3",
+  "who": "MALIK",
+  "text": "Clac, clac, clac… Oups ! Toutes les boules s'envolent !",
+  "voice": "fr-FR-EloiseNeural",
+  "rate": "+14%",
+  "pitch": "+0Hz"
+ },
+ {
+  "id": "b4",
+  "who": "MALIK",
+  "text": "Je les remets… quatre-vingt-deux ! Deux à zéro !",
+  "voice": "fr-FR-EloiseNeural",
+  "rate": "+14%",
+  "pitch": "+0Hz"
+ },
+ {
+  "id": "c1",
+  "who": "PAPY",
+  "text": "France, 1642. Blaise Pascal a dix-neuf ans. Il invente une machine à roues pour aider son père à compter les impôts.",
+  "voice": "fr-CH-FabriceNeural",
+  "rate": "+0%",
+  "pitch": "+0Hz"
+ },
+ {
+  "id": "c2",
+  "who": "PAPY",
+  "text": "La pascaline. Troisième défi : cent vingt-cinq plus deux cent cinquante !",
+  "voice": "fr-CH-FabriceNeural",
+  "rate": "+0%",
+  "pitch": "+0Hz"
+ },
+ {
+  "id": "c3",
+  "who": "MALIK",
+  "text": "Je tourne les roues… ding, ding… trois cent soixante-quinze !",
+  "voice": "fr-FR-EloiseNeural",
+  "rate": "+14%",
+  "pitch": "+0Hz"
+ },
+ {
+  "id": "c4",
+  "who": "MALIK",
+  "text": "Et toi, Papy ? Trois cent cinquante-sept ? Perdu !",
+  "voice": "fr-FR-EloiseNeural",
+  "rate": "+14%",
+  "pitch": "+0Hz"
+ },
+ {
+  "id": "e1",
+  "who": "PAPY",
+  "text": "Japon, 1971. Les premières calculatrices de poche arrivent dans les magasins.",
+  "voice": "fr-CH-FabriceNeural",
+  "rate": "+0%",
+  "pitch": "+0Hz"
+ },
+ {
+  "id": "e2",
+  "who": "PAPY",
+  "text": "Dernier défi : vingt-sept fois quatre !",
+  "voice": "fr-CH-FabriceNeural",
+  "rate": "+0%",
+  "pitch": "+0Hz"
+ },
+ {
+  "id": "e3",
+  "who": "MALIK",
+  "text": "Cent huit ! … Quoi ? Papy, tu as trouvé avant moi ?",
+  "voice": "fr-FR-EloiseNeural",
+  "rate": "+14%",
+  "pitch": "+0Hz"
+ },
+ {
+  "id": "e4",
+  "who": "PAPY",
+  "text": "Cent huit. Enfin un point pour moi !",
+  "voice": "fr-CH-FabriceNeural",
+  "rate": "+0%",
+  "pitch": "+0Hz"
+ },
+ {
+  "id": "z1",
+  "who": "MALIK",
+  "text": "Trois à un, j'ai gagné ! Mais ma calculatrice est toujours morte…",
+  "voice": "fr-FR-EloiseNeural",
+  "rate": "+14%",
+  "pitch": "+0Hz"
+ },
+ {
+  "id": "z2",
+  "who": "PAPY",
+  "text": "Elle n'est pas morte : elle est solaire. Mets-la près de la fenêtre.",
+  "voice": "fr-CH-FabriceNeural",
+  "rate": "+0%",
+  "pitch": "+0Hz"
+ },
+ {
+  "id": "z3",
+  "who": "MALIK",
+  "text": "Elle marche ! Et toi, Papy, ta tête fume encore !",
+  "voice": "fr-FR-EloiseNeural",
+  "rate": "+14%",
+  "pitch": "+0Hz"
+ },
+ {
+  "id": "z4",
+  "who": "PAPY",
+  "text": "C'est normal. Aujourd'hui, j'ai calculé plus vite qu'une machine.",
+  "voice": "fr-CH-FabriceNeural",
+  "rate": "+0%",
+  "pitch": "+0Hz"
+ },
+ {
+  "id": "o1",
+  "who": "PAPY",
+  "text": "C'était Le Livre de Papy. Abonne-toi, et à demain pour un nouvel objet.",
+  "voice": "fr-CH-FabriceNeural",
+  "rate": "+0%",
+  "pitch": "+0Hz"
+ }
+]
