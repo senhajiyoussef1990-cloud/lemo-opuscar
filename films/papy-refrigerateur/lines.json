@@ -1,0 +1,205 @@
+[
+ {
+  "id": "k1",
+  "who": "PAPY",
+  "text": "Il y a deux mille quatre cents ans, en plein désert… on gardait de la glace tout l'été.",
+  "voice": "fr-CH-FabriceNeural",
+  "rate": "+0%",
+  "pitch": "+0Hz"
+ },
+ {
+  "id": "h1",
+  "who": "MALIK",
+  "text": "Papy ! Le frigo est en panne ! Ma glace fond !",
+  "voice": "fr-FR-EloiseNeural",
+  "rate": "+14%",
+  "pitch": "+0Hz"
+ },
+ {
+  "id": "h2",
+  "who": "PAPY",
+  "text": "Alors allons voir comment on gardait le froid, avant. Tiens bien ta glace.",
+  "voice": "fr-CH-FabriceNeural",
+  "rate": "+0%",
+  "pitch": "+0Hz"
+ },
+ {
+  "id": "a1",
+  "who": "PAPY",
+  "text": "La Perse, il y a environ deux mille quatre cents ans. L'hiver, on fait geler l'eau la nuit, dans des bassins peu profonds.",
+  "voice": "fr-CH-FabriceNeural",
+  "rate": "+0%",
+  "pitch": "+0Hz"
+ },
+ {
+  "id": "a2",
+  "who": "PAPY",
+  "text": "Puis on range la glace sous ce grand dôme aux murs très épais. Dehors il fait chaud… dedans il fait froid.",
+  "voice": "fr-CH-FabriceNeural",
+  "rate": "+0%",
+  "pitch": "+0Hz"
+ },
+ {
+  "id": "a3",
+  "who": "MALIK",
+  "text": "Je pose ma glace sur la glace… Ouaaah !",
+  "voice": "fr-FR-EloiseNeural",
+  "rate": "+14%",
+  "pitch": "+0Hz"
+ },
+ {
+  "id": "a4",
+  "who": "PAPY",
+  "text": "Leçon numéro un : un frigo, c'est d'abord une boîte qui garde le froid.",
+  "voice": "fr-CH-FabriceNeural",
+  "rate": "+0%",
+  "pitch": "+0Hz"
+ },
+ {
+  "id": "b1",
+  "who": "PAPY",
+  "text": "Boston, 1806. Frederic Tudor fait découper la glace des lacs gelés… et la vend jusqu'aux Antilles.",
+  "voice": "fr-CH-FabriceNeural",
+  "rate": "+0%",
+  "pitch": "+0Hz",
+  "say": "Boston, dix-huit cent six. Frederic Tudor fait découper la glace des lacs gelés… et la vend jusqu'aux Antilles."
+ },
+ {
+  "id": "b2",
+  "who": "PAPY",
+  "text": "Pour qu'elle ne fonde pas pendant le voyage en bateau, on la range dans de la sciure de bois.",
+  "voice": "fr-CH-FabriceNeural",
+  "rate": "+0%",
+  "pitch": "+0Hz"
+ },
+ {
+  "id": "b3",
+  "who": "MALIK",
+  "text": "Papy… ça craque !",
+  "voice": "fr-FR-EloiseNeural",
+  "rate": "+14%",
+  "pitch": "+0Hz"
+ },
+ {
+  "id": "b4",
+  "who": "PAPY",
+  "text": "Brrr ! Leçon numéro deux : bien isoler. Surtout les pieds.",
+  "voice": "fr-CH-FabriceNeural",
+  "rate": "+0%",
+  "pitch": "+0Hz"
+ },
+ {
+  "id": "c1",
+  "who": "PAPY",
+  "text": "Londres, 1834. Jacob Perkins invente une machine qui fabrique du froid… sans glace.",
+  "voice": "fr-CH-FabriceNeural",
+  "rate": "+0%",
+  "pitch": "+0Hz",
+  "say": "Londres, dix-huit cent trente-quatre. Jacob Perkins invente une machine qui fabrique du froid… sans glace."
+ },
+ {
+  "id": "c2",
+  "who": "PAPY",
+  "text": "Un liquide s'évapore et emporte la chaleur. Une pompe le comprime, il refroidit, et ça recommence.",
+  "voice": "fr-CH-FabriceNeural",
+  "rate": "+0%",
+  "pitch": "+0Hz"
+ },
+ {
+  "id": "c3",
+  "who": "MALIK",
+  "text": "Je tourne la manivelle… Pschiiit !",
+  "voice": "fr-FR-EloiseNeural",
+  "rate": "+14%",
+  "pitch": "+0Hz"
+ },
+ {
+  "id": "c4",
+  "who": "PAPY",
+  "text": "Leçon numéro trois : le froid, ça se fabrique… avec une pompe.",
+  "voice": "fr-CH-FabriceNeural",
+  "rate": "+0%",
+  "pitch": "+0Hz"
+ },
+ {
+  "id": "e1",
+  "who": "PAPY",
+  "text": "1927. Ce frigo se vend à plus d'un million d'exemplaires. Sa pompe ronde est posée sur le dessus.",
+  "voice": "fr-CH-FabriceNeural",
+  "rate": "+0%",
+  "pitch": "+0Hz",
+  "say": "Dix-neuf cent vingt-sept. Ce frigo se vend à plus d'un million d'exemplaires. Sa pompe ronde est posée sur le dessus."
+ },
+ {
+  "id": "e2",
+  "who": "MALIK",
+  "text": "On dirait un gâteau ! J'ouvre…",
+  "voice": "fr-FR-EloiseNeural",
+  "rate": "+14%",
+  "pitch": "+0Hz"
+ },
+ {
+  "id": "e3",
+  "who": "PAPY",
+  "text": "Cette pompe s'appelle le compresseur. Aujourd'hui, elle est cachée en bas, derrière le frigo.",
+  "voice": "fr-CH-FabriceNeural",
+  "rate": "+0%",
+  "pitch": "+0Hz"
+ },
+ {
+  "id": "e4",
+  "who": "MALIK",
+  "text": "Leçon numéro quatre : si ça ronronne derrière… c'est que ça marche !",
+  "voice": "fr-FR-EloiseNeural",
+  "rate": "+14%",
+  "pitch": "+0Hz"
+ },
+ {
+  "id": "z1",
+  "who": "PAPY",
+  "text": "Bon. Derrière notre frigo… rien. Pas un bruit.",
+  "voice": "fr-CH-FabriceNeural",
+  "rate": "+0%",
+  "pitch": "+0Hz"
+ },
+ {
+  "id": "z2",
+  "who": "MALIK",
+  "text": "Euh, Papy… j'ai débranché la prise pour recharger mon téléphone.",
+  "voice": "fr-FR-EloiseNeural",
+  "rate": "+14%",
+  "pitch": "+0Hz"
+ },
+ {
+  "id": "z3",
+  "who": "PAPY",
+  "text": "Leçon numéro cinq : toujours vérifier la prise.",
+  "voice": "fr-CH-FabriceNeural",
+  "rate": "+0%",
+  "pitch": "+0Hz"
+ },
+ {
+  "id": "z4",
+  "who": "MALIK",
+  "text": "Et ma glace ? Je l'ai gardée dans ma poche…",
+  "voice": "fr-FR-EloiseNeural",
+  "rate": "+14%",
+  "pitch": "+0Hz"
+ },
+ {
+  "id": "z5",
+  "who": "PAPY",
+  "text": "Glace de Perse, sciure de Boston, givre de Londres… Mets tout ça au frigo.",
+  "voice": "fr-CH-FabriceNeural",
+  "rate": "+0%",
+  "pitch": "+0Hz"
+ },
+ {
+  "id": "o1",
+  "who": "PAPY",
+  "text": "C'était Le Livre de Papy. Abonne-toi, et à demain pour un nouvel objet.",
+  "voice": "fr-CH-FabriceNeural",
+  "rate": "+0%",
+  "pitch": "+0Hz"
+ }
+]
