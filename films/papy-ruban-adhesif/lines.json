@@ -1,0 +1,162 @@
+[
+ {
+  "id": "k1",
+  "who": "PAPY",
+  "text": "Le gros ruban gris qu'on met partout… a été inventé grâce à une maman, pendant la guerre.",
+  "voice": "fr-CH-FabriceNeural",
+  "rate": "+0%",
+  "pitch": "+0Hz"
+ },
+ {
+  "id": "h1",
+  "who": "MALIK",
+  "text": "Papy… j'ai déchiré une page de ton livre. Tu as du ruban adhésif ?",
+  "voice": "fr-FR-EloiseNeural",
+  "rate": "+14%",
+  "pitch": "+0Hz"
+ },
+ {
+  "id": "h2",
+  "who": "PAPY",
+  "text": "Allons voir qui l'a inventé. Accroche-toi !",
+  "voice": "fr-CH-FabriceNeural",
+  "rate": "+0%",
+  "pitch": "+0Hz"
+ },
+ {
+  "id": "a1",
+  "who": "PAPY",
+  "text": "États-Unis, 1845. Un médecin, Horace Day, étale de la colle de caoutchouc sur des bandes de tissu.",
+  "voice": "fr-CH-FabriceNeural",
+  "rate": "+0%",
+  "pitch": "+0Hz"
+ },
+ {
+  "id": "a2",
+  "who": "DOCTEUR",
+  "text": "Avec ce sparadrap, je tiens les pansements de mes malades.",
+  "voice": "fr-FR-HenriNeural",
+  "rate": "+4%",
+  "pitch": "+0Hz"
+ },
+ {
+  "id": "a3",
+  "who": "MALIK",
+  "text": "Je vous aide ! Je déroule, je déroule… Oups ! Votre malade est emballé comme une momie !",
+  "voice": "fr-FR-EloiseNeural",
+  "rate": "+14%",
+  "pitch": "+0Hz"
+ },
+ {
+  "id": "a4",
+  "who": "DOCTEUR",
+  "text": "Hum. Allez plutôt voir le jeune Richard Drew. Lui, il colle sans arracher.",
+  "voice": "fr-FR-HenriNeural",
+  "rate": "+4%",
+  "pitch": "+0Hz"
+ },
+ {
+  "id": "b1",
+  "who": "PAPY",
+  "text": "Minnesota, 1925. Les voitures à deux couleurs sont à la mode. Mais quand les peintres retirent leur ruban, la peinture s'arrache.",
+  "voice": "fr-CH-FabriceNeural",
+  "rate": "+0%",
+  "pitch": "+0Hz"
+ },
+ {
+  "id": "b2",
+  "who": "R. DREW",
+  "text": "Alors j'ai inventé un ruban de papier, qui colle juste assez. Et en 1930, j'en ferai un transparent !",
+  "voice": "fr-FR-RemyMultilingualNeural",
+  "rate": "+6%",
+  "pitch": "+0Hz"
+ },
+ {
+  "id": "b3",
+  "who": "MALIK",
+  "text": "Je peins la voiture… Oups ! Papy, tu as une bande blanche sur le visage !",
+  "voice": "fr-FR-EloiseNeural",
+  "rate": "+14%",
+  "pitch": "+0Hz"
+ },
+ {
+  "id": "b4",
+  "who": "R. DREW",
+  "text": "Là où il y avait du ruban, la peinture n'est pas passée. Pour la suite, allez voir Vesta Stoudt.",
+  "voice": "fr-FR-RemyMultilingualNeural",
+  "rate": "+6%",
+  "pitch": "+0Hz"
+ },
+ {
+  "id": "c1",
+  "who": "PAPY",
+  "text": "États-Unis, 1943. Vesta Stoudt travaille dans une usine. Ses deux fils sont marins.",
+  "voice": "fr-CH-FabriceNeural",
+  "rate": "+0%",
+  "pitch": "+0Hz"
+ },
+ {
+  "id": "c2",
+  "who": "VESTA",
+  "text": "Ces boîtes prennent l'eau et s'ouvrent mal. Il faut un ruban de tissu, solide et imperméable. J'ai écrit au président !",
+  "voice": "fr-FR-DeniseNeural",
+  "rate": "+6%",
+  "pitch": "+0Hz"
+ },
+ {
+  "id": "c3",
+  "who": "MALIK",
+  "text": "On teste avec de l'eau… Oups ! Pardon Papy, tu es trempé ! Mais la boîte est sèche.",
+  "voice": "fr-FR-EloiseNeural",
+  "rate": "+14%",
+  "pitch": "+0Hz"
+ },
+ {
+  "id": "c4",
+  "who": "VESTA",
+  "text": "Ce ruban gris, on va le mettre partout. Même sur les tuyaux !",
+  "voice": "fr-FR-DeniseNeural",
+  "rate": "+6%",
+  "pitch": "+0Hz"
+ },
+ {
+  "id": "z1",
+  "who": "MALIK",
+  "text": "J'ai gardé un bout de chaque ruban : le sparadrap, le ruban de papier, le ruban gris… et le transparent !",
+  "voice": "fr-FR-EloiseNeural",
+  "rate": "+14%",
+  "pitch": "+0Hz"
+ },
+ {
+  "id": "z2",
+  "who": "MALIK",
+  "text": "Je répare ta page… Voilà ! Elle tient.",
+  "voice": "fr-FR-EloiseNeural",
+  "rate": "+14%",
+  "pitch": "+0Hz"
+ },
+ {
+  "id": "z3",
+  "who": "MALIK",
+  "text": "Mais toi, Papy, tu as encore une bande blanche sur le visage !",
+  "voice": "fr-FR-EloiseNeural",
+  "rate": "+14%",
+  "pitch": "+0Hz"
+ },
+ {
+  "id": "z4",
+  "who": "PAPY",
+  "text": "Laisse-la. Avec ça, j'ai l'air d'un pilote de course.",
+  "voice": "fr-CH-FabriceNeural",
+  "rate": "+0%",
+  "pitch": "+0Hz"
+ },
+ {
+  "id": "o1",
+  "who": "PAPY",
+  "text": "C'était Le Livre de Papy. Abonne-toi, et à demain pour un nouvel objet.",
+  "voice": "fr-CH-FabriceNeural",
+  "rate": "+0%",
+  "pitch": "+0Hz"
+ }
+]

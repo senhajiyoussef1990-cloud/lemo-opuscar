@@ -1,0 +1,7 @@
+# Sources et faits — « L'histoire du ruban adhésif » (épisode complet, formule Témoin)
+- 1845 : aux États-Unis, le docteur Horace Day étale une colle à base de caoutchouc sur des bandes de tissu : c'est un ruban adhésif chirurgical, l'ancêtre du sparadrap, pour tenir les pansements.
+- Années 1920 : les voitures peintes en deux couleurs sont à la mode aux États-Unis. Les carrossiers protègent une partie de la carrosserie avec des rubans ou du papier collé, qui arrachent la peinture fraîche quand on les retire.
+- 1925 : Richard Drew, jeune chercheur dans une entreprise du Minnesota, met au point un ruban de masquage en papier, à la colle légère, qui se retire sans arracher la peinture. En 1930, il invente un ruban adhésif transparent en cellophane.
+- 1943 : Vesta Stoudt, ouvrière dans une usine de munitions de l'Illinois et mère de deux marins de la Navy, remarque que les boîtes de cartouches, scellées avec du papier ciré, s'ouvrent mal et prennent l'eau. Elle propose un ruban de tissu solide et imperméable et écrit au président Franklin Roosevelt ; son idée est adoptée. Ce ruban gris (« duck tape », puis « duct tape ») servira ensuite partout, y compris sur les conduits de chauffage.
+- Le malade en momie, la peinture sur le visage de Papy et le seau d'eau sont des gags de fiction.
+- Aucun logo ni marque moderne n'est dessiné à l'écran ; aucune arme n'est montrée (les boîtes sont des caisses vertes fermées).
