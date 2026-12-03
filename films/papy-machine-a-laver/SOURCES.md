@@ -1,0 +1,6 @@
+# Sources et faits — « L'histoire de la machine à laver » (épisode complet, formule Classement)
+- Rome antique : les vêtements (toges, tuniques) sont nettoyés chez le foulon (fullonica). Les ouvriers piétinent le linge dans des bassins remplis d'eau et d'urine, récoltée dans des jarres posées dans les rues : l'ammoniaque qu'elle contient dégraisse. L'empereur Vespasien a même taxé la collecte de l'urine (« l'argent n'a pas d'odeur »).
+- France, XIXe siècle : on lave au lavoir, au bord de la rivière ; les lavandières frottent le linge puis le battent avec un battoir. Avant, dans beaucoup de maisons, la « grande lessive » (la buée) n'avait lieu que deux fois par an, au printemps et à l'automne : le linge passait plusieurs jours dans un grand cuvier, arrosé d'eau bouillante filtrée à travers de la cendre de bois (le mot « lessive » vient de là).
+- 1908 : à Chicago, la Hurley Machine Company commercialise la « Thor », l'une des premières machines à laver électriques vendues au public : un moteur fait tourner le tambour, et une essoreuse à deux rouleaux (posée sur le dessus) presse le linge. Ces rouleaux étaient dangereux pour les doigts.
+- Aujourd'hui : la machine lave, rince et essore toute seule. Une chaussette rouge lavée avec du blanc peut déteindre et le rendre rose.
+- Aucun logo ni marque n'est dessiné à l'écran.
