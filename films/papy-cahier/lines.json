@@ -1,0 +1,170 @@
+[
+ {
+  "id": "k1",
+  "who": "PAPY",
+  "text": "Il y a deux mille ans, les écoliers écrivaient… sur de la cire.",
+  "voice": "fr-CH-FabriceNeural",
+  "rate": "+0%",
+  "pitch": "+0Hz"
+ },
+ {
+  "id": "h1",
+  "who": "MALIK",
+  "text": "Papy, mon cahier est fini, il n'y a plus une seule page ! Je fais comment pour mes devoirs ?",
+  "voice": "fr-FR-EloiseNeural",
+  "rate": "+14%",
+  "pitch": "+0Hz"
+ },
+ {
+  "id": "h2",
+  "who": "PAPY",
+  "text": "Allons demander à ceux qui écrivaient avant toi. Accroche-toi !",
+  "voice": "fr-CH-FabriceNeural",
+  "rate": "+0%",
+  "pitch": "+0Hz"
+ },
+ {
+  "id": "a1",
+  "who": "PAPY",
+  "text": "Rome, il y a deux mille ans. Voici un maître d'école.",
+  "voice": "fr-CH-FabriceNeural",
+  "rate": "+0%",
+  "pitch": "+0Hz"
+ },
+ {
+  "id": "a2",
+  "who": "MAÎTRE",
+  "text": "Salve ! Mes élèves écrivent sur une tablette de bois couverte de cire, avec un stylet pointu.",
+  "voice": "fr-FR-HenriNeural",
+  "rate": "+4%",
+  "pitch": "+0Hz"
+ },
+ {
+  "id": "a3",
+  "who": "MAÎTRE",
+  "text": "Une faute ? On retourne le stylet, et le bout plat lisse la cire. Tout s'efface !",
+  "voice": "fr-FR-HenriNeural",
+  "rate": "+4%",
+  "pitch": "+0Hz"
+ },
+ {
+  "id": "a4",
+  "who": "MALIK",
+  "text": "Comme une ardoise magique ! … Oh non, la cire fond au soleil !",
+  "voice": "fr-FR-EloiseNeural",
+  "rate": "+14%",
+  "pitch": "+0Hz"
+ },
+ {
+  "id": "a5",
+  "who": "MAÎTRE",
+  "text": "Pour écrire sur du papier, va voir une institutrice, en France, en 1882.",
+  "voice": "fr-FR-HenriNeural",
+  "rate": "+4%",
+  "pitch": "+0Hz"
+ },
+ {
+  "id": "b1",
+  "who": "PAPY",
+  "text": "France, 1882. L'école est maintenant gratuite et obligatoire pour tous les enfants.",
+  "voice": "fr-CH-FabriceNeural",
+  "rate": "+0%",
+  "pitch": "+0Hz"
+ },
+ {
+  "id": "b2",
+  "who": "INSTITUTRICE",
+  "text": "Chaque élève a son cahier en papier, et une plume qu'il trempe dans l'encrier. Le papier coûte bien moins cher qu'autrefois.",
+  "voice": "fr-FR-DeniseNeural",
+  "rate": "+6%",
+  "pitch": "+0Hz"
+ },
+ {
+  "id": "b3",
+  "who": "MALIK",
+  "text": "J'écris bien droit… Mais ma phrase descend toute seule ! Et une tache !",
+  "voice": "fr-FR-EloiseNeural",
+  "rate": "+14%",
+  "pitch": "+0Hz"
+ },
+ {
+  "id": "b4",
+  "who": "INSTITUTRICE",
+  "text": "Il te faut des lignes, mon petit. Va voir monsieur Seyès, papetier à Paris.",
+  "voice": "fr-FR-DeniseNeural",
+  "rate": "+6%",
+  "pitch": "+0Hz"
+ },
+ {
+  "id": "c1",
+  "who": "PAPY",
+  "text": "Paris, 1892. Jean-Alexandre Seyès vend des fournitures pour les écoles.",
+  "voice": "fr-CH-FabriceNeural",
+  "rate": "+0%",
+  "pitch": "+0Hz"
+ },
+ {
+  "id": "c2",
+  "who": "SEYÈS",
+  "text": "J'ai inventé une réglure : de grandes lignes, de petites lignes entre elles pour guider chaque lettre, et une marge.",
+  "voice": "fr-FR-RemyMultilingualNeural",
+  "rate": "+6%",
+  "pitch": "+0Hz"
+ },
+ {
+  "id": "c3",
+  "who": "MALIK",
+  "text": "Les grands carreaux ! Comme dans mon cahier !",
+  "voice": "fr-FR-EloiseNeural",
+  "rate": "+14%",
+  "pitch": "+0Hz"
+ },
+ {
+  "id": "c4",
+  "who": "SEYÈS",
+  "text": "Tiens, petit : un cahier tout neuf. Et bon courage pour tes devoirs.",
+  "voice": "fr-FR-RemyMultilingualNeural",
+  "rate": "+6%",
+  "pitch": "+0Hz"
+ },
+ {
+  "id": "z1",
+  "who": "MALIK",
+  "text": "Un cahier neuf ! Je n'ai plus d'excuse…",
+  "voice": "fr-FR-EloiseNeural",
+  "rate": "+14%",
+  "pitch": "+0Hz"
+ },
+ {
+  "id": "z2",
+  "who": "PAPY",
+  "text": "Tu sais, à Rome, les devoirs pouvaient fondre au soleil.",
+  "voice": "fr-CH-FabriceNeural",
+  "rate": "+0%",
+  "pitch": "+0Hz"
+ },
+ {
+  "id": "z3",
+  "who": "MALIK",
+  "text": "Alors demain, j'écris sur de la cire… et je la pose sur le radiateur !",
+  "voice": "fr-FR-EloiseNeural",
+  "rate": "+14%",
+  "pitch": "+0Hz"
+ },
+ {
+  "id": "z4",
+  "who": "PAPY",
+  "text": "Bien essayé. Le cahier, Malik.",
+  "voice": "fr-CH-FabriceNeural",
+  "rate": "+0%",
+  "pitch": "+0Hz"
+ },
+ {
+  "id": "o1",
+  "who": "PAPY",
+  "text": "C'était Le Livre de Papy. Abonne-toi, et à demain pour un nouvel objet.",
+  "voice": "fr-CH-FabriceNeural",
+  "rate": "+0%",
+  "pitch": "+0Hz"
+ }
+]
