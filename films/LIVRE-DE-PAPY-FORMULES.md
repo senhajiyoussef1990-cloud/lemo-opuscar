@@ -7,10 +7,16 @@ Le pilote court (`films/papy-television-pilote/`, 70 s) a servi d'essai ; l'aute
 1. **Accroche à la seconde 0** : une phrase surprenante de Papy, sur une image forte de l'époque la plus étonnante (pas de « Papy, c'est quoi ? » en ouverture). Exemple : « La première star de la télévision… était une marionnette. »
 2. **Un fil rouge** qui traverse toutes les époques (on cherche, on gagne, on répare…) : il donne envie de voir la suite.
 3. **Malik agit dans chaque époque** (plan `act`) : il tourne, tend la main, saute, court, désigne… L'action se passe **au premier plan**, jamais cachée derrière Papy et Malik. Vérifier sur la planche d'images que l'objet n'est pas masqué.
-4. **5 à 6 époques** (pas 7), 3 à 5 répliques chacune, plans variés : `wide` (panoramique), `ins` (gros plan objet, personne devant), `act`, `cuP`/`cuM`.
+4. **3 à 5 époques** (jamais 7), 3 à 5 répliques chacune, plans variés : `wide` (panoramique), `ins` (gros plan objet, personne devant), `act`, `cuP`/`cuM`.
 5. **Rythme** : voix Papy `+0%`, Malik `+10%` ; pauses par défaut 0,15 s avant et 0,25 s après chaque réplique ; arrivée dans une époque 0,7 s. Pas de temps mort.
 6. **Chute finale** au salon : un rappel d'une époque (ex. « celle de 1956 n'avait pas besoin de piles ») puis une blague de Papy, puis l'outro.
 7. Tout le reste de la direction artistique s'applique (`LIVRE-DE-PAPY-DIRECTION-ARTISTIQUE.md`, `LIVRE-DE-PAPY-CAHIER-VISUEL-V2.md`) : bande des époques 128 px collée en haut, deux voix, sans grésillements, faits vérifiés dans `SOURCES.md`.
+
+## Dans chaque épisode (demande de l'auteur, 3 décembre 2026)
+- **Un événement par époque** : quelque chose casse, tombe, prend feu, s'envole ou surprend. Il se passe vraiment quelque chose.
+- **Des plans différents selon l'époque**, pas le même enchaînement partout : marche dans une rue (travelling), intérieur sombre, vue du dessus, gros plan sur les mains, plan large en extérieur…
+- **Un gag récurrent qui évolue** : par exemple Malik garde un souvenir de chaque époque dans sa poche, et ils ressortent tous à la fin ; ou un score qui monte ; ou Papy qui perd son chapeau à chaque époque.
+- **Des transitions qui varient** : pas toujours le portail. Une page qui se tourne, une chute par le haut, une porte qui s'ouvre, un zoom dans l'objet.
 
 ## Les cinq formules (alterner : jamais deux fois la même d'affilée)
 | Formule | Fil rouge | Ce que fait Malik dans chaque époque | Exemple |
@@ -27,3 +33,44 @@ Le pilote court (`films/papy-television-pilote/`, 70 s) a servi d'essai ; l'aute
 - Le fichier des décors (`tv.js` dans l'exemple) exporte `w1`…`w6` et `ACT = { id, u }` : les accessoires bougent avec la réplique en cours (le disque tourne quand Malik parle, la télécommande s'envole…).
 - `main.js` : `ACTCAM` (cadre du plan d'action par époque) et `act()` (pose de Malik). `hasRemote()` dit quand Malik tient son objet.
 - Contrôler une planche d'images par époque (début, action, fin) avant le rendu final.
+
+## Formule choisie pour chaque épisode (calendrier à partir du 4 décembre 2026)
+Choisie selon l'objet ; jamais deux fois la même d'affilée.
+| Date | Objet | Formule | Idée |
+|---|---|---|---|
+| 4 déc. | appareil photo | Défi | une photo par époque, score qui monte, les photos dans la poche de Malik |
+| 5 déc. | réfrigérateur | Panne | le frigo de Papy tombe en panne, la glace fond : comment on gardait le froid avant |
+| 6 déc. | machine à laver | Classement | Malik note chaque façon de laver le linge, de la rivière à la machine |
+| 7 déc. | aspirateur | Course-poursuite | l'aspirateur aspire la chaussette de Malik, qui file d'époque en époque |
+| 8 déc. | fer à repasser | Défi | repasser la chemise de Papy sans la brûler |
+| 9 déc. | télécommande | Classement | les télécommandes notées, du fil au téléphone |
+| 10 déc. | micro-ondes | Témoin | Percy Spencer et sa barre chocolatée fondue |
+| 11 déc. | sèche-cheveux | Panne | |
+| 12 déc. | stylo | Course-poursuite | |
+| 13 déc. | gomme | Défi | |
+| 14 déc. | cahier | Témoin | |
+| 15 déc. | règle | Classement | |
+| 16 déc. | taille-crayon | Panne | |
+| 17 déc. | agrafeuse | Défi | |
+| 18 déc. | trombone | Course-poursuite | |
+| 19 déc. | ruban adhésif | Témoin | |
+| 20 déc. | colle | Classement | |
+| 21 déc. | calculatrice | Défi | |
+| 22 déc. | cuillère | Classement | |
+| 23 déc. | papier | Témoin | |
+| 24 déc. | montre | Panne | |
+| 25 déc. | crayon | Défi | |
+| 26 déc. | savon | Course-poursuite | |
+| 27 déc. | lunettes | Classement | |
+| 28 déc. | brosse à dents | Défi | |
+| 29 déc. | ampoule | Panne | |
+| 30 déc. | radio | Témoin | |
+| 31 déc. | ordinateur | Course-poursuite | |
+| 1er janv. | clavier | Défi | |
+| 2 janv. | souris | Classement | |
+| 3 janv. | microphone | Témoin | |
+| 4 janv. | ventilateur | Panne | |
+| 5 janv. | grille-pain | Défi | |
+| 6 janv. | bouilloire | Classement | |
+| 7 janv. | robinet | Panne | |
+| 8 janv. | balai | Course-poursuite | |
