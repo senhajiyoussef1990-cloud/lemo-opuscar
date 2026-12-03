@@ -1,0 +1,186 @@
+[
+ {
+  "id": "k1",
+  "who": "PAPY",
+  "text": "Avant la gomme, on effaçait ses fautes… avec de la mie de pain.",
+  "voice": "fr-CH-FabriceNeural",
+  "rate": "+0%",
+  "pitch": "+0Hz"
+ },
+ {
+  "id": "h1",
+  "who": "MALIK",
+  "text": "Papy, regarde ton portrait ! Mais je t'ai fait trop de cheveux… et j'ai perdu ma gomme.",
+  "voice": "fr-FR-EloiseNeural",
+  "rate": "+14%",
+  "pitch": "+0Hz"
+ },
+ {
+  "id": "h2",
+  "who": "PAPY",
+  "text": "Je parie que tu ne sauras pas effacer comme autrefois. Quatre époques, quatre essais. Accroche-toi !",
+  "voice": "fr-CH-FabriceNeural",
+  "rate": "+0%",
+  "pitch": "+0Hz"
+ },
+ {
+  "id": "a1",
+  "who": "PAPY",
+  "text": "Angleterre, vers 1760. Pour effacer le crayon, les dessinateurs frottent avec une boulette de mie de pain.",
+  "voice": "fr-CH-FabriceNeural",
+  "rate": "+0%",
+  "pitch": "+0Hz"
+ },
+ {
+  "id": "a2",
+  "who": "PAPY",
+  "text": "La mie, un peu humide, attrape la poudre noire du crayon.",
+  "voice": "fr-CH-FabriceNeural",
+  "rate": "+0%",
+  "pitch": "+0Hz"
+ },
+ {
+  "id": "a3",
+  "who": "MALIK",
+  "text": "Je frotte… ça marche, une mèche en moins ! … Hé ! Le chien a mangé ma gomme !",
+  "voice": "fr-FR-EloiseNeural",
+  "rate": "+14%",
+  "pitch": "+0Hz"
+ },
+ {
+  "id": "a4",
+  "who": "PAPY",
+  "text": "Un point. Mais une gomme qu'on peut manger, ça ne dure pas.",
+  "voice": "fr-CH-FabriceNeural",
+  "rate": "+0%",
+  "pitch": "+0Hz"
+ },
+ {
+  "id": "b1",
+  "who": "PAPY",
+  "text": "Londres, 1770. Edward Nairne fabrique des instruments de science. Il vend aussi de petits cubes de caoutchouc, pour effacer.",
+  "voice": "fr-CH-FabriceNeural",
+  "rate": "+0%",
+  "pitch": "+0Hz"
+ },
+ {
+  "id": "b2",
+  "who": "PAPY",
+  "text": "On raconte qu'il a pris un jour du caoutchouc au lieu de son pain, par erreur. Et ça effaçait encore mieux !",
+  "voice": "fr-CH-FabriceNeural",
+  "rate": "+0%",
+  "pitch": "+0Hz"
+ },
+ {
+  "id": "b3",
+  "who": "MALIK",
+  "text": "Je frotte… Deux mèches d'un coup ! … Oh, elle rebondit partout !",
+  "voice": "fr-FR-EloiseNeural",
+  "rate": "+14%",
+  "pitch": "+0Hz"
+ },
+ {
+  "id": "b4",
+  "who": "PAPY",
+  "text": "Deux points. Mais attends un peu l'été…",
+  "voice": "fr-CH-FabriceNeural",
+  "rate": "+0%",
+  "pitch": "+0Hz"
+ },
+ {
+  "id": "c1",
+  "who": "PAPY",
+  "text": "États-Unis, 1839. Le caoutchouc a un gros défaut : quand il fait chaud, il fond et il colle. Quand il fait froid, il casse.",
+  "voice": "fr-CH-FabriceNeural",
+  "rate": "+0%",
+  "pitch": "+0Hz"
+ },
+ {
+  "id": "c2",
+  "who": "PAPY",
+  "text": "Charles Goodyear le mélange avec du soufre. Un jour, il en fait tomber sur un poêle brûlant… et le caoutchouc devient solide pour de bon.",
+  "voice": "fr-CH-FabriceNeural",
+  "rate": "+0%",
+  "pitch": "+0Hz"
+ },
+ {
+  "id": "c3",
+  "who": "MALIK",
+  "text": "Beurk, celle qui n'est pas cuite me colle aux doigts ! … La cuite est parfaite. Encore une mèche !",
+  "voice": "fr-FR-EloiseNeural",
+  "rate": "+14%",
+  "pitch": "+0Hz"
+ },
+ {
+  "id": "c4",
+  "who": "PAPY",
+  "text": "Trois points. Ça devient sérieux.",
+  "voice": "fr-CH-FabriceNeural",
+  "rate": "+0%",
+  "pitch": "+0Hz"
+ },
+ {
+  "id": "e1",
+  "who": "PAPY",
+  "text": "Philadelphie, 1858. Hymen Lipman a une idée toute simple : fixer la gomme au bout du crayon.",
+  "voice": "fr-CH-FabriceNeural",
+  "rate": "+0%",
+  "pitch": "+0Hz"
+ },
+ {
+  "id": "e2",
+  "who": "MALIK",
+  "text": "Comme ça, on ne la perd plus ! Je retourne le crayon, je frotte… la dernière mèche !",
+  "voice": "fr-FR-EloiseNeural",
+  "rate": "+14%",
+  "pitch": "+0Hz"
+ },
+ {
+  "id": "e3",
+  "who": "PAPY",
+  "text": "Quatre sur quatre. Tu as gagné.",
+  "voice": "fr-CH-FabriceNeural",
+  "rate": "+0%",
+  "pitch": "+0Hz"
+ },
+ {
+  "id": "z1",
+  "who": "MALIK",
+  "text": "Regarde : ton portrait est parfait. Tout chauve !",
+  "voice": "fr-FR-EloiseNeural",
+  "rate": "+14%",
+  "pitch": "+0Hz"
+ },
+ {
+  "id": "z2",
+  "who": "PAPY",
+  "text": "Enfin ressemblant. Mais attention : une gomme n'efface pas tout.",
+  "voice": "fr-CH-FabriceNeural",
+  "rate": "+0%",
+  "pitch": "+0Hz"
+ },
+ {
+  "id": "z3",
+  "who": "MALIK",
+  "text": "Même le stylo, je vais l'effacer ! … Oups. Un trou.",
+  "voice": "fr-FR-EloiseNeural",
+  "rate": "+14%",
+  "pitch": "+0Hz"
+ },
+ {
+  "id": "z4",
+  "who": "PAPY",
+  "text": "Le stylo, Malik, ça ne s'efface pas. Ça se barre.",
+  "voice": "fr-CH-FabriceNeural",
+  "rate": "+0%",
+  "pitch": "+0Hz"
+ },
+ {
+  "id": "o1",
+  "who": "PAPY",
+  "text": "C'était Le Livre de Papy. Abonne-toi, et à demain pour un nouvel objet.",
+  "voice": "fr-CH-FabriceNeural",
+  "rate": "+0%",
+  "pitch": "+0Hz"
+ }
+]
