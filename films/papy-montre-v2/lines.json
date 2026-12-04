@@ -1,0 +1,170 @@
+[
+ {
+  "id": "k1",
+  "who": "PAPY",
+  "text": "Pendant des milliers d'années, pour savoir l'heure, on regardait… le soleil !",
+  "voice": "fr-CH-FabriceNeural",
+  "rate": "+0%",
+  "pitch": "+0Hz"
+ },
+ {
+  "id": "h1",
+  "who": "MALIK",
+  "text": "Papy, ma montre est en panne ! Mon match commence à cinq heures, et je ne sais pas quelle heure il est !",
+  "voice": "fr-FR-EloiseNeural",
+  "rate": "+14%",
+  "pitch": "+0Hz"
+ },
+ {
+  "id": "h2",
+  "who": "PAPY",
+  "text": "Alors allons voir comment on lisait l'heure autrefois. Accroche-toi !",
+  "voice": "fr-CH-FabriceNeural",
+  "rate": "+0%",
+  "pitch": "+0Hz"
+ },
+ {
+  "id": "a1",
+  "who": "PAPY",
+  "text": "Égypte, il y a trois mille cinq cents ans. L'ombre de ce bâton donne l'heure.",
+  "voice": "fr-CH-FabriceNeural",
+  "rate": "+0%",
+  "pitch": "+0Hz"
+ },
+ {
+  "id": "a2",
+  "who": "MALIK",
+  "text": "Il est… midi, à peu près ? Oh non, un nuage ! Plus d'ombre, plus d'heure !",
+  "voice": "fr-FR-EloiseNeural",
+  "rate": "+14%",
+  "pitch": "+0Hz"
+ },
+ {
+  "id": "a3",
+  "who": "PAPY",
+  "text": "Un nuage, en Égypte… C'est bien notre chance.",
+  "voice": "fr-CH-FabriceNeural",
+  "rate": "+0%",
+  "pitch": "+0Hz"
+ },
+ {
+  "id": "b1",
+  "who": "PAPY",
+  "text": "Athènes, il y a deux mille quatre cents ans. Au tribunal, on mesure le temps de parole avec une horloge à eau : la clepsydre.",
+  "voice": "fr-CH-FabriceNeural",
+  "rate": "+0%",
+  "pitch": "+0Hz"
+ },
+ {
+  "id": "b2",
+  "who": "MALIK",
+  "text": "Quand l'eau est vidée, l'orateur doit se taire ! Et si je bouche le trou avec mon doigt…",
+  "voice": "fr-FR-EloiseNeural",
+  "rate": "+14%",
+  "pitch": "+0Hz"
+ },
+ {
+  "id": "b3",
+  "who": "ORATEUR",
+  "text": "…et je n'ai pas fini ! Je n'ai pas fini ! Je n'ai toujours pas fini !",
+  "voice": "fr-FR-HenriNeural",
+  "rate": "+6%",
+  "pitch": "+0Hz"
+ },
+ {
+  "id": "b4",
+  "who": "PAPY",
+  "text": "Malik, enlève ton doigt !",
+  "voice": "fr-CH-FabriceNeural",
+  "rate": "+0%",
+  "pitch": "+0Hz"
+ },
+ {
+  "id": "c1",
+  "who": "PAPY",
+  "text": "Moyen Âge, vers l'an mille trois cents. Voici les premières horloges mécaniques, avec des poids et une cloche.",
+  "voice": "fr-CH-FabriceNeural",
+  "rate": "+0%",
+  "pitch": "+0Hz"
+ },
+ {
+  "id": "c2",
+  "who": "MALIK",
+  "text": "Elle n'a qu'une seule aiguille ! Il est… une heure ?",
+  "voice": "fr-FR-EloiseNeural",
+  "rate": "+14%",
+  "pitch": "+0Hz"
+ },
+ {
+  "id": "c3",
+  "who": "PAPY",
+  "text": "Ouille, mes oreilles ! Elle sonne fort, celle-là !",
+  "voice": "fr-CH-FabriceNeural",
+  "rate": "+0%",
+  "pitch": "+0Hz"
+ },
+ {
+  "id": "e1",
+  "who": "PAPY",
+  "text": "Nuremberg, vers mille cinq cent dix. Peter Henlein fabrique des horloges si petites qu'elles tiennent dans la poche, grâce à un ressort.",
+  "voice": "fr-CH-FabriceNeural",
+  "rate": "+0%",
+  "pitch": "+0Hz"
+ },
+ {
+  "id": "e2",
+  "who": "MALIK",
+  "text": "Une montre de poche ! Il est vers quatre heures… Oups, elle roule !",
+  "voice": "fr-FR-EloiseNeural",
+  "rate": "+14%",
+  "pitch": "+0Hz"
+ },
+ {
+  "id": "e3",
+  "who": "PAPY",
+  "text": "Rattrape-la ! Elle coûte une fortune !",
+  "voice": "fr-CH-FabriceNeural",
+  "rate": "+0%",
+  "pitch": "+0Hz"
+ },
+ {
+  "id": "z1",
+  "who": "PAPY",
+  "text": "En mille neuf cent soixante-neuf, au Japon, arrive la montre à quartz, avec une pile. Ta montre a juste besoin… d'une pile neuve.",
+  "voice": "fr-CH-FabriceNeural",
+  "rate": "+0%",
+  "pitch": "+0Hz"
+ },
+ {
+  "id": "z2",
+  "who": "MALIK",
+  "text": "Elle marche ! Il est seize heures cinquante-neuf… Mon match ! J'y vais !",
+  "voice": "fr-FR-EloiseNeural",
+  "rate": "+14%",
+  "pitch": "+0Hz"
+ },
+ {
+  "id": "z3",
+  "who": "PAPY",
+  "text": "Et moi, comment je fais pour savoir l'heure ?",
+  "voice": "fr-CH-FabriceNeural",
+  "rate": "+0%",
+  "pitch": "+0Hz"
+ },
+ {
+  "id": "z4",
+  "who": "MALIK",
+  "text": "Regarde le soleil, Papy !",
+  "voice": "fr-FR-EloiseNeural",
+  "rate": "+14%",
+  "pitch": "+0Hz"
+ },
+ {
+  "id": "o1",
+  "who": "PAPY",
+  "text": "C'était Le Livre de Papy. Abonne-toi, et à demain pour un nouvel objet.",
+  "voice": "fr-CH-FabriceNeural",
+  "rate": "+0%",
+  "pitch": "+0Hz"
+ }
+]
