@@ -1,0 +1,8 @@
+# Sources et faits — « L'histoire de la radio » (épisode complet, formule Témoin)
+- 1886–1888, Karlsruhe (Allemagne) : Heinrich Hertz produit des étincelles avec un oscillateur et détecte, à distance et sans fil, une petite étincelle dans un anneau de fil ouvert ; il prouve l'existence des ondes électromagnétiques prévues par Maxwell. Il aurait dit ne pas voir d'usage pratique à sa découverte.
+- 12 décembre 1901, Signal Hill (Saint-Jean, Terre-Neuve — alors colonie britannique) : Guglielmo Marconi, avec une antenne soulevée par un cerf-volant, dit avoir entendu dans un écouteur la lettre S en morse (trois points), envoyée depuis Poldhu, en Cornouailles (Angleterre).
+- 24 décembre 1906 : selon le récit de Reginald Fessenden, une émission depuis Brant Rock (Massachusetts) aurait diffusé de la musique (« Ô nuit de paix » au violon) et une lecture, entendue par des opérateurs radio sur des navires. Cette émission est racontée par Fessenden lui-même ; certains historiens la discutent, d'où « l'une des premières fois » dans le texte.
+- Années 1920 : la radiodiffusion se développe en France (émissions depuis la tour Eiffel à partir de 1921–1922, premières radios privées) ; le « poste de TSF » (télégraphie sans fil) entre dans les foyers, d'abord avec casque, puis avec haut-parleur à pavillon.
+- 1954 : la première radio à transistors commercialisée apparaît aux États-Unis ; petite et à piles, elle tient dans la poche.
+- Papy qui chante à chaque époque (et à qui tout le monde dit « chut ») est le gag de l'épisode. Les dialogues des témoins sont imaginés.
+- Aucun logo ni marque n'est dessiné ni nommé.

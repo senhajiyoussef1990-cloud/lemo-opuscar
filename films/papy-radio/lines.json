@@ -1,0 +1,194 @@
+[
+ {
+  "id": "k1",
+  "who": "PAPY",
+  "text": "La nuit de Noël 1906, des marins entendent dans leur casque quelque chose d'incroyable : une voix, et un violon !",
+  "voice": "fr-CH-FabriceNeural",
+  "rate": "+0%",
+  "pitch": "+0Hz"
+ },
+ {
+  "id": "h1",
+  "who": "MALIK",
+  "text": "Papy, ma radio ne fait que « crrr »… Elle a perdu sa voix ?",
+  "voice": "fr-FR-EloiseNeural",
+  "rate": "+14%",
+  "pitch": "+0Hz"
+ },
+ {
+  "id": "h2",
+  "who": "PAPY",
+  "text": "Allons demander à ceux qui ont inventé la radio. Accroche-toi !",
+  "voice": "fr-CH-FabriceNeural",
+  "rate": "+0%",
+  "pitch": "+0Hz"
+ },
+ {
+  "id": "a1",
+  "who": "PAPY",
+  "text": "L'Allemagne, en mille huit cent quatre-vingt-sept. Le savant Heinrich Hertz fait jaillir des étincelles.",
+  "voice": "fr-CH-FabriceNeural",
+  "rate": "+0%",
+  "pitch": "+0Hz"
+ },
+ {
+  "id": "a2",
+  "who": "HERTZ",
+  "text": "Une étincelle ici… et une autre saute là-bas, sans aucun fil ! Ce sont des ondes invisibles.",
+  "voice": "fr-FR-HenriNeural",
+  "rate": "+4%",
+  "pitch": "+0Hz"
+ },
+ {
+  "id": "a3",
+  "who": "MALIK",
+  "text": "Et ça sert à quoi ?",
+  "voice": "fr-FR-EloiseNeural",
+  "rate": "+14%",
+  "pitch": "+0Hz"
+ },
+ {
+  "id": "a4",
+  "who": "HERTZ",
+  "text": "À rien, je crois ! … Mais pourquoi votre grand-père chante-t-il ?",
+  "voice": "fr-FR-HenriNeural",
+  "rate": "+4%",
+  "pitch": "+0Hz"
+ },
+ {
+  "id": "a5",
+  "who": "PAPY",
+  "text": "Je teste les ondes ! La la laaa !",
+  "voice": "fr-CH-FabriceNeural",
+  "rate": "+0%",
+  "pitch": "+0Hz"
+ },
+ {
+  "id": "b1",
+  "who": "PAPY",
+  "text": "Mille neuf cent un, à Terre-Neuve, au bord de l'Atlantique. Guglielmo Marconi attend un message venu d'Angleterre.",
+  "voice": "fr-CH-FabriceNeural",
+  "rate": "+0%",
+  "pitch": "+0Hz"
+ },
+ {
+  "id": "b2",
+  "who": "MARCONI",
+  "text": "Bip, bip, bip… Trois petits bips : la lettre S en morse ! Elle a traversé l'océan !",
+  "voice": "fr-FR-RemyMultilingualNeural",
+  "rate": "+6%",
+  "pitch": "+0Hz"
+ },
+ {
+  "id": "b3",
+  "who": "MALIK",
+  "text": "Trois bips ? C'est tout ?",
+  "voice": "fr-FR-EloiseNeural",
+  "rate": "+14%",
+  "pitch": "+0Hz"
+ },
+ {
+  "id": "b4",
+  "who": "MARCONI",
+  "text": "C'est énorme ! … Mais votre grand-père chante encore, là.",
+  "voice": "fr-FR-RemyMultilingualNeural",
+  "rate": "+6%",
+  "pitch": "+0Hz"
+ },
+ {
+  "id": "c1",
+  "who": "PAPY",
+  "text": "Mille neuf cent six, la nuit de Noël, sur un bateau. Un opérateur radio écoute son casque.",
+  "voice": "fr-CH-FabriceNeural",
+  "rate": "+0%",
+  "pitch": "+0Hz"
+ },
+ {
+  "id": "c2",
+  "who": "OPÉRATEUR",
+  "text": "D'habitude, je n'entends que des bips. Et là… un violon ! Et une voix qui parle !",
+  "voice": "fr-BE-GerardNeural",
+  "rate": "+6%",
+  "pitch": "+0Hz"
+ },
+ {
+  "id": "c3",
+  "who": "PAPY",
+  "text": "C'est Reginald Fessenden : l'une des premières fois qu'on envoie de la musique par radio.",
+  "voice": "fr-CH-FabriceNeural",
+  "rate": "+0%",
+  "pitch": "+0Hz"
+ },
+ {
+  "id": "c4",
+  "who": "OPÉRATEUR",
+  "text": "Chut ! … Ah non, ça, c'est vous qui chantez.",
+  "voice": "fr-BE-GerardNeural",
+  "rate": "+6%",
+  "pitch": "+0Hz"
+ },
+ {
+  "id": "e1",
+  "who": "PAPY",
+  "text": "La France, en mille neuf cent vingt-cinq. Le soir, toute la famille se réunit autour du poste.",
+  "voice": "fr-CH-FabriceNeural",
+  "rate": "+0%",
+  "pitch": "+0Hz"
+ },
+ {
+  "id": "e2",
+  "who": "LE PÈRE",
+  "text": "Les nouvelles, la musique, la météo… La radio entre dans toutes les maisons !",
+  "voice": "fr-CA-AntoineNeural",
+  "rate": "+4%",
+  "pitch": "+0Hz"
+ },
+ {
+  "id": "e3",
+  "who": "MALIK",
+  "text": "Chut, Papy ! Ne chante pas par-dessus !",
+  "voice": "fr-FR-EloiseNeural",
+  "rate": "+14%",
+  "pitch": "+0Hz"
+ },
+ {
+  "id": "z1",
+  "who": "PAPY",
+  "text": "En mille neuf cent cinquante-quatre arrive la radio à transistors : elle tient dans la poche.",
+  "voice": "fr-CH-FabriceNeural",
+  "rate": "+0%",
+  "pitch": "+0Hz"
+ },
+ {
+  "id": "z2",
+  "who": "MALIK",
+  "text": "Ça y est, j'ai retrouvé la station ! De la musique !",
+  "voice": "fr-FR-EloiseNeural",
+  "rate": "+14%",
+  "pitch": "+0Hz"
+ },
+ {
+  "id": "z3",
+  "who": "PAPY",
+  "text": "Ah, ma chanson préférée ! La la laaa !",
+  "voice": "fr-CH-FabriceNeural",
+  "rate": "+0%",
+  "pitch": "+0Hz"
+ },
+ {
+  "id": "z4",
+  "who": "MALIK",
+  "text": "Je monte le son… beaucoup !",
+  "voice": "fr-FR-EloiseNeural",
+  "rate": "+14%",
+  "pitch": "+0Hz"
+ },
+ {
+  "id": "o1",
+  "who": "PAPY",
+  "text": "C'était Le Livre de Papy. Abonne-toi, et à demain pour un nouvel objet.",
+  "voice": "fr-CH-FabriceNeural",
+  "rate": "+0%",
+  "pitch": "+0Hz"
+ }
+]
