@@ -1,0 +1,194 @@
+[
+ {
+  "id": "k1",
+  "who": "PAPY",
+  "text": "Le mot crayon vient de craie ! Avant les crayons, on dessinait avec de la craie… et du charbon.",
+  "voice": "fr-CH-FabriceNeural",
+  "rate": "+0%",
+  "pitch": "+0Hz"
+ },
+ {
+  "id": "h1",
+  "who": "MALIK",
+  "text": "Papy, mon crayon est tout usé ! Il est plus petit que mon doigt !",
+  "voice": "fr-FR-EloiseNeural",
+  "rate": "+14%",
+  "pitch": "+0Hz"
+ },
+ {
+  "id": "h2",
+  "who": "PAPY",
+  "text": "Alors, un défi de dessin avec les crayons d'autrefois. Que le meilleur gagne ! Accroche-toi !",
+  "voice": "fr-CH-FabriceNeural",
+  "rate": "+0%",
+  "pitch": "+0Hz"
+ },
+ {
+  "id": "a1",
+  "who": "PAPY",
+  "text": "Il y a dix-sept mille ans, dans la grotte de Lascaux. On dessine avec du charbon de bois et de l'ocre, une terre colorée.",
+  "voice": "fr-CH-FabriceNeural",
+  "rate": "+0%",
+  "pitch": "+0Hz"
+ },
+ {
+  "id": "a2",
+  "who": "PAPY",
+  "text": "Premier défi : un cheval !",
+  "voice": "fr-CH-FabriceNeural",
+  "rate": "+0%",
+  "pitch": "+0Hz"
+ },
+ {
+  "id": "a3",
+  "who": "MALIK",
+  "text": "Voilà mon cheval ! Et le tien, Papy… on dirait une patate !",
+  "voice": "fr-FR-EloiseNeural",
+  "rate": "+14%",
+  "pitch": "+0Hz"
+ },
+ {
+  "id": "a4",
+  "who": "PAPY",
+  "text": "Un point pour toi. Mais c'est une patate très artistique.",
+  "voice": "fr-CH-FabriceNeural",
+  "rate": "+0%",
+  "pitch": "+0Hz"
+ },
+ {
+  "id": "b1",
+  "who": "PAPY",
+  "text": "Rome, il y a deux mille ans. Les écoliers écrivent avec un stylet sur une tablette de cire.",
+  "voice": "fr-CH-FabriceNeural",
+  "rate": "+0%",
+  "pitch": "+0Hz"
+ },
+ {
+  "id": "b2",
+  "who": "PAPY",
+  "text": "Deuxième défi : écris ton prénom !",
+  "voice": "fr-CH-FabriceNeural",
+  "rate": "+0%",
+  "pitch": "+0Hz"
+ },
+ {
+  "id": "b3",
+  "who": "MALIK",
+  "text": "M… A… Oh non, la cire fond au soleil ! Mon prénom coule !",
+  "voice": "fr-FR-EloiseNeural",
+  "rate": "+14%",
+  "pitch": "+0Hz"
+ },
+ {
+  "id": "b4",
+  "who": "PAPY",
+  "text": "Le Romain retourne son stylet : avec le bout plat, il efface. Un point pour moi !",
+  "voice": "fr-CH-FabriceNeural",
+  "rate": "+0%",
+  "pitch": "+0Hz"
+ },
+ {
+  "id": "c1",
+  "who": "PAPY",
+  "text": "Angleterre, vers mille cinq cent soixante. À Borrowdale, on trouve du graphite, une pierre noire qui écrit. Les bergers marquent leurs moutons avec.",
+  "voice": "fr-CH-FabriceNeural",
+  "rate": "+0%",
+  "pitch": "+0Hz"
+ },
+ {
+  "id": "c2",
+  "who": "PAPY",
+  "text": "Troisième défi : marquer un mouton !",
+  "voice": "fr-CH-FabriceNeural",
+  "rate": "+0%",
+  "pitch": "+0Hz"
+ },
+ {
+  "id": "c3",
+  "who": "MALIK",
+  "text": "Je le marque… Il se sauve ! Papy, attention, il fonce sur toi !",
+  "voice": "fr-FR-EloiseNeural",
+  "rate": "+14%",
+  "pitch": "+0Hz"
+ },
+ {
+  "id": "c4",
+  "who": "MALIK",
+  "text": "Il t'a frotté partout, tu es tout noir ! Deux à un pour moi !",
+  "voice": "fr-FR-EloiseNeural",
+  "rate": "+14%",
+  "pitch": "+0Hz"
+ },
+ {
+  "id": "e1",
+  "who": "PAPY",
+  "text": "Paris, mille sept cent quatre-vingt-quinze. Nicolas-Jacques Conté mélange le graphite avec de l'argile et le fait cuire. Voilà la mine de nos crayons !",
+  "voice": "fr-CH-FabriceNeural",
+  "rate": "+0%",
+  "pitch": "+0Hz"
+ },
+ {
+  "id": "e2",
+  "who": "PAPY",
+  "text": "Dernier défi : un portrait. Dessine-moi !",
+  "voice": "fr-CH-FabriceNeural",
+  "rate": "+0%",
+  "pitch": "+0Hz"
+ },
+ {
+  "id": "e3",
+  "who": "MALIK",
+  "text": "Voilà ton portrait ! Et toi, Papy, pourquoi tu as dessiné une patate ?",
+  "voice": "fr-FR-EloiseNeural",
+  "rate": "+14%",
+  "pitch": "+0Hz"
+ },
+ {
+  "id": "e4",
+  "who": "PAPY",
+  "text": "Ce n'est pas une patate, c'est toi ! … Bon. Trois à un.",
+  "voice": "fr-CH-FabriceNeural",
+  "rate": "+0%",
+  "pitch": "+0Hz"
+ },
+ {
+  "id": "z1",
+  "who": "PAPY",
+  "text": "Et en mille huit cent cinquante-huit, en Amérique, on colle une gomme au bout du crayon.",
+  "voice": "fr-CH-FabriceNeural",
+  "rate": "+0%",
+  "pitch": "+0Hz"
+ },
+ {
+  "id": "z2",
+  "who": "MALIK",
+  "text": "J'ai gagné ! Et avec la gomme, j'efface ta patate.",
+  "voice": "fr-FR-EloiseNeural",
+  "rate": "+14%",
+  "pitch": "+0Hz"
+ },
+ {
+  "id": "z3",
+  "who": "PAPY",
+  "text": "Hé ! Ma patate, c'était de l'art !",
+  "voice": "fr-CH-FabriceNeural",
+  "rate": "+0%",
+  "pitch": "+0Hz"
+ },
+ {
+  "id": "z4",
+  "who": "MALIK",
+  "text": "Tiens, Papy, je te prête mon crayon neuf. Pour t'entraîner !",
+  "voice": "fr-FR-EloiseNeural",
+  "rate": "+14%",
+  "pitch": "+0Hz"
+ },
+ {
+  "id": "o1",
+  "who": "PAPY",
+  "text": "C'était Le Livre de Papy. Abonne-toi, et à demain pour un nouvel objet.",
+  "voice": "fr-CH-FabriceNeural",
+  "rate": "+0%",
+  "pitch": "+0Hz"
+ }
+]
