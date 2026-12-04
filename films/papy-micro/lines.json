@@ -1,0 +1,202 @@
+[
+ {
+  "id": "k1",
+  "who": "PAPY",
+  "text": "En 1878, un savant pose une mouche sur sa machine… et on l'entend marcher comme un cheval ! Hic !",
+  "voice": "fr-CH-FabriceNeural",
+  "rate": "+0%",
+  "pitch": "+0Hz"
+ },
+ {
+  "id": "h1",
+  "who": "MALIK",
+  "text": "Papy, mon micro ne marche plus ! Je voulais enregistrer un message… Et pourquoi tu fais « hic » ?",
+  "voice": "fr-FR-EloiseNeural",
+  "rate": "+14%",
+  "pitch": "+0Hz"
+ },
+ {
+  "id": "h2",
+  "who": "PAPY",
+  "text": "J'ai le hoquet ! Hic ! Allons voir ceux qui ont inventé le micro. Accroche-toi !",
+  "voice": "fr-CH-FabriceNeural",
+  "rate": "+0%",
+  "pitch": "+0Hz"
+ },
+ {
+  "id": "a1",
+  "who": "PAPY",
+  "text": "Londres, mille huit cent soixante-dix-huit. David Hughes fabrique un micro avec des clous et un bâton de charbon.",
+  "voice": "fr-CH-FabriceNeural",
+  "rate": "+0%",
+  "pitch": "+0Hz"
+ },
+ {
+  "id": "a2",
+  "who": "HUGHES",
+  "text": "Écoutez dans le casque : je pose une mouche dessus… On entend ses pattes, comme des sabots !",
+  "voice": "fr-FR-HenriNeural",
+  "rate": "+4%",
+  "pitch": "+0Hz"
+ },
+ {
+  "id": "a3",
+  "who": "MALIK",
+  "text": "Clop, clop, clop ! C'est vrai !",
+  "voice": "fr-FR-EloiseNeural",
+  "rate": "+14%",
+  "pitch": "+0Hz"
+ },
+ {
+  "id": "a4",
+  "who": "PAPY",
+  "text": "Hic !",
+  "voice": "fr-CH-FabriceNeural",
+  "rate": "+0%",
+  "pitch": "+0Hz"
+ },
+ {
+  "id": "a5",
+  "who": "HUGHES",
+  "text": "Bon sang ! Qui a lâché un éléphant dans mon laboratoire ?",
+  "voice": "fr-FR-HenriNeural",
+  "rate": "+4%",
+  "pitch": "+0Hz"
+ },
+ {
+  "id": "b1",
+  "who": "PAPY",
+  "text": "Paris, mille huit cent quatre-vingt-un. Clément Ader pose des micros sur la scène de l'Opéra ; plus loin, à l'Exposition, on écoute le spectacle avec des écouteurs.",
+  "voice": "fr-CH-FabriceNeural",
+  "rate": "+0%",
+  "pitch": "+0Hz"
+ },
+ {
+  "id": "b2",
+  "who": "LA SPECTATRICE",
+  "text": "Un écouteur sur chaque oreille : on entend les chanteurs à gauche et à droite, comme si on y était !",
+  "voice": "fr-FR-DeniseNeural",
+  "rate": "+6%",
+  "pitch": "+0Hz"
+ },
+ {
+  "id": "b3",
+  "who": "MALIK",
+  "text": "Chut, Papy, surtout pas de bruit…",
+  "voice": "fr-FR-EloiseNeural",
+  "rate": "+14%",
+  "pitch": "+0Hz"
+ },
+ {
+  "id": "b4",
+  "who": "PAPY",
+  "text": "Hic !",
+  "voice": "fr-CH-FabriceNeural",
+  "rate": "+0%",
+  "pitch": "+0Hz"
+ },
+ {
+  "id": "c1",
+  "who": "PAPY",
+  "text": "Mille neuf cent trente-cinq, un studio de radio. Les micros sont devenus si fins qu'ils captent un murmure.",
+  "voice": "fr-CH-FabriceNeural",
+  "rate": "+0%",
+  "pitch": "+0Hz"
+ },
+ {
+  "id": "c2",
+  "who": "L’ANIMATEUR",
+  "text": "Silence, nous sommes en direct ! Bonsoir, chers auditeurs…",
+  "voice": "fr-BE-GerardNeural",
+  "rate": "+6%",
+  "pitch": "+0Hz"
+ },
+ {
+  "id": "c3",
+  "who": "PAPY",
+  "text": "Hic !",
+  "voice": "fr-CH-FabriceNeural",
+  "rate": "+0%",
+  "pitch": "+0Hz"
+ },
+ {
+  "id": "c4",
+  "who": "L’ANIMATEUR",
+  "text": "… Et ce « hic » vous était offert par le monsieur au fond du studio !",
+  "voice": "fr-BE-GerardNeural",
+  "rate": "+6%",
+  "pitch": "+0Hz"
+ },
+ {
+  "id": "e1",
+  "who": "PAPY",
+  "text": "Mille neuf cent soixante-cinq, un concert. Micros et haut-parleurs font entendre les musiciens à des milliers de spectateurs.",
+  "voice": "fr-CH-FabriceNeural",
+  "rate": "+0%",
+  "pitch": "+0Hz"
+ },
+ {
+  "id": "e2",
+  "who": "L’INGÉNIEUR",
+  "text": "Attention : ne mettez pas le micro devant le haut-parleur, sinon… ça siffle !",
+  "voice": "fr-CA-AntoineNeural",
+  "rate": "+6%",
+  "pitch": "+0Hz"
+ },
+ {
+  "id": "e3",
+  "who": "MALIK",
+  "text": "Papy, recule ! … Trop tard !",
+  "voice": "fr-FR-EloiseNeural",
+  "rate": "+14%",
+  "pitch": "+0Hz"
+ },
+ {
+  "id": "e4",
+  "who": "PAPY",
+  "text": "HIC !",
+  "voice": "fr-CH-FabriceNeural",
+  "rate": "+0%",
+  "pitch": "+0Hz"
+ },
+ {
+  "id": "z1",
+  "who": "PAPY",
+  "text": "Aujourd'hui, chaque téléphone cache un micro minuscule, à peine plus gros qu'un grain de riz.",
+  "voice": "fr-CH-FabriceNeural",
+  "rate": "+0%",
+  "pitch": "+0Hz"
+ },
+ {
+  "id": "z2",
+  "who": "MALIK",
+  "text": "Mon micro remarche ! J'enregistre… Coucou les copains !",
+  "voice": "fr-FR-EloiseNeural",
+  "rate": "+14%",
+  "pitch": "+0Hz"
+ },
+ {
+  "id": "z3",
+  "who": "PAPY",
+  "text": "Hic !",
+  "voice": "fr-CH-FabriceNeural",
+  "rate": "+0%",
+  "pitch": "+0Hz"
+ },
+ {
+  "id": "z4",
+  "who": "MALIK",
+  "text": "Papy ! Tout le monde va entendre ton hoquet !",
+  "voice": "fr-FR-EloiseNeural",
+  "rate": "+14%",
+  "pitch": "+0Hz"
+ },
+ {
+  "id": "o1",
+  "who": "PAPY",
+  "text": "C'était Le Livre de Papy. Abonne-toi, et à demain pour un nouvel objet.",
+  "voice": "fr-CH-FabriceNeural",
+  "rate": "+0%",
+  "pitch": "+0Hz"
+ }
+]
