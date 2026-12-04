@@ -1,0 +1,194 @@
+[
+ {
+  "id": "k1",
+  "who": "PAPY",
+  "text": "Le mot balai vient du breton : c'était le nom d'une plante, le genêt. Les premiers balais, c'étaient des branches !",
+  "voice": "fr-CH-FabriceNeural",
+  "rate": "+0%",
+  "pitch": "+0Hz"
+ },
+ {
+  "id": "h1",
+  "who": "MALIK",
+  "text": "Papy, je balaie, et un mouton de poussière m'échappe ! Il est vivant, ou quoi ?",
+  "voice": "fr-FR-EloiseNeural",
+  "rate": "+14%",
+  "pitch": "+0Hz"
+ },
+ {
+  "id": "h2",
+  "who": "PAPY",
+  "text": "Atchoum ! Oh non… il saute dans le livre ! Vite, rattrapons-le !",
+  "voice": "fr-CH-FabriceNeural",
+  "rate": "+0%",
+  "pitch": "+0Hz"
+ },
+ {
+  "id": "a1",
+  "who": "PAPY",
+  "text": "La Bretagne, il y a très longtemps. On balaie avec des branches de genêt attachées ensemble.",
+  "voice": "fr-CH-FabriceNeural",
+  "rate": "+0%",
+  "pitch": "+0Hz"
+ },
+ {
+  "id": "a2",
+  "who": "LA FERMIÈRE",
+  "text": "Le genêt pousse partout, et il balaie très bien. Voilà, un balai !",
+  "voice": "fr-FR-DeniseNeural",
+  "rate": "+6%",
+  "pitch": "+0Hz"
+ },
+ {
+  "id": "a3",
+  "who": "MALIK",
+  "text": "Le voilà ! Je le coince avec le genêt… Raté, il file entre les branches !",
+  "voice": "fr-FR-EloiseNeural",
+  "rate": "+14%",
+  "pitch": "+0Hz"
+ },
+ {
+  "id": "a4",
+  "who": "PAPY",
+  "text": "Atchoum !",
+  "voice": "fr-CH-FabriceNeural",
+  "rate": "+0%",
+  "pitch": "+0Hz"
+ },
+ {
+  "id": "b1",
+  "who": "PAPY",
+  "text": "Massachusetts, mille sept cent quatre-vingt-dix-sept. Le fermier Levi Dickenson fabrique pour sa femme un balai en sorgho, une plante aux brins très solides.",
+  "voice": "fr-CH-FabriceNeural",
+  "rate": "+0%",
+  "pitch": "+0Hz"
+ },
+ {
+  "id": "b2",
+  "who": "LEVI DICKENSON",
+  "text": "Il balaie si bien que tous les voisins en veulent un. Je vais en fabriquer des milliers !",
+  "voice": "fr-FR-HenriNeural",
+  "rate": "+5%",
+  "pitch": "+0Hz"
+ },
+ {
+  "id": "b3",
+  "who": "MALIK",
+  "text": "Avec celui-là, je l'ai ! … Non ! Il saute par-dessus !",
+  "voice": "fr-FR-EloiseNeural",
+  "rate": "+14%",
+  "pitch": "+0Hz"
+ },
+ {
+  "id": "b4",
+  "who": "PAPY",
+  "text": "Aaah… Atchoum !",
+  "voice": "fr-CH-FabriceNeural",
+  "rate": "+0%",
+  "pitch": "+0Hz"
+ },
+ {
+  "id": "c1",
+  "who": "PAPY",
+  "text": "Mille huit cent soixante-seize. Un marchand allergique à la poussière invente le balai mécanique : on le pousse, et une brosse tourne dessous.",
+  "voice": "fr-CH-FabriceNeural",
+  "rate": "+0%",
+  "pitch": "+0Hz"
+ },
+ {
+  "id": "c2",
+  "who": "LE MARCHAND",
+  "text": "Plus de nuage de poussière : la brosse l'avale dans la boîte. Atchoum ! Pardon.",
+  "voice": "fr-CA-AntoineNeural",
+  "rate": "+5%",
+  "pitch": "+0Hz"
+ },
+ {
+  "id": "c3",
+  "who": "MALIK",
+  "text": "Je pousse, la brosse tourne… Il est dedans ! … Il ressort par-derrière !",
+  "voice": "fr-FR-EloiseNeural",
+  "rate": "+14%",
+  "pitch": "+0Hz"
+ },
+ {
+  "id": "c4",
+  "who": "PAPY",
+  "text": "Aaaah… ATCHOUM !",
+  "voice": "fr-CH-FabriceNeural",
+  "rate": "+0%",
+  "pitch": "+0Hz"
+ },
+ {
+  "id": "e1",
+  "who": "PAPY",
+  "text": "Londres, mille neuf cent un. Hubert Booth invente une machine à aspirer géante : elle reste dans la rue, et un long tuyau entre par la fenêtre !",
+  "voice": "fr-CH-FabriceNeural",
+  "rate": "+0%",
+  "pitch": "+0Hz"
+ },
+ {
+  "id": "e2",
+  "who": "L’OUVRIER",
+  "text": "On nettoie les tapis sans les sortir de la maison ! Attention au tuyau !",
+  "voice": "fr-BE-GerardNeural",
+  "rate": "+4%",
+  "pitch": "+0Hz"
+ },
+ {
+  "id": "e3",
+  "who": "MALIK",
+  "text": "Le tuyau va l'aspirer… Ça y est ! … Oh non, il est ressorti !",
+  "voice": "fr-FR-EloiseNeural",
+  "rate": "+14%",
+  "pitch": "+0Hz"
+ },
+ {
+  "id": "e4",
+  "who": "PAPY",
+  "text": "AAAAAH… ATCHOUM !",
+  "voice": "fr-CH-FabriceNeural",
+  "rate": "+0%",
+  "pitch": "+0Hz"
+ },
+ {
+  "id": "z1",
+  "who": "PAPY",
+  "text": "Aujourd'hui, on a des aspirateurs partout… mais le bon vieux balai n'a jamais disparu.",
+  "voice": "fr-CH-FabriceNeural",
+  "rate": "+0%",
+  "pitch": "+0Hz"
+ },
+ {
+  "id": "z2",
+  "who": "MALIK",
+  "text": "Le revoilà ! Une pelle, une balayette… et hop ! Attrapé !",
+  "voice": "fr-FR-EloiseNeural",
+  "rate": "+14%",
+  "pitch": "+0Hz"
+ },
+ {
+  "id": "z3",
+  "who": "PAPY",
+  "text": "Bravo, Malik ! Le plus simple, c'est parfois le meilleur.",
+  "voice": "fr-CH-FabriceNeural",
+  "rate": "+0%",
+  "pitch": "+0Hz"
+ },
+ {
+  "id": "z4",
+  "who": "PAPY",
+  "text": "Aaah… ATCHOUM ! … Oups. Il avait des petits frères.",
+  "voice": "fr-CH-FabriceNeural",
+  "rate": "+0%",
+  "pitch": "+0Hz"
+ },
+ {
+  "id": "o1",
+  "who": "PAPY",
+  "text": "C'était Le Livre de Papy. Abonne-toi, et à demain pour un nouvel objet.",
+  "voice": "fr-CH-FabriceNeural",
+  "rate": "+0%",
+  "pitch": "+0Hz"
+ }
+]
