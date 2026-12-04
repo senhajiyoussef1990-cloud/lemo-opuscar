@@ -1,0 +1,8 @@
+# Sources et faits — « L'histoire du papier » (épisode complet, formule Témoin)
+- Avant le papier, on écrivait sur la pierre, des tablettes d'argile (Mésopotamie, écriture cunéiforme) et des os (os oraculaires de la Chine des Shang).
+- Égypte : le papyrus est fabriqué depuis au moins 3000 av. J.-C. (il y a environ 5 000 ans). La tige de la plante (*Cyperus papyrus*) est coupée en fines lamelles posées en deux couches croisées, pressées puis séchées ; la sève sert de colle. Le mot « papier » vient de « papyrus ».
+- Chine, an 105 : selon le *Livre des Han postérieurs*, Cai Lun, fonctionnaire de la cour impériale, présente à l'empereur He un papier fait d'écorce d'arbre, de chanvre, de vieux chiffons et de filets de pêche réduits en pâte et égouttés sur un tamis. Des papiers plus anciens existent, mais Cai Lun est resté son inventeur dans la tradition. La technique reste longtemps chinoise avant de passer par le monde arabe (Samarcande, Bagdad) au VIIIe siècle.
+- Fabriano (Italie), XIIIe siècle : les papetiers de Fabriano perfectionnent le papier de chiffon (pilons hydrauliques, encollage à la gélatine) et inventent le filigrane, un petit dessin en fil de métal cousu sur le tamis, visible par transparence. Les plus anciens filigranes connus datent des années 1280.
+- Saxe (Allemagne), 1844 : Friedrich Gottlob Keller, inspiré par les nids de guêpes faits de fibres de bois mâchées, met au point le défibrage du bois sur une meule pour faire de la pâte à papier. Le papier devient bon marché (journaux, livres).
+- Aujourd'hui : le papier se recycle ; les fibres du vieux papier sont remises en pâte pour fabriquer du papier neuf.
+- Aucun logo ni marque n'est dessiné.

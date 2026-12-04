@@ -1,0 +1,178 @@
+[
+ {
+  "id": "k1",
+  "who": "PAPY",
+  "text": "Avant le papier, on écrivait sur de la pierre, de l'argile… et même sur des os !",
+  "voice": "fr-CH-FabriceNeural",
+  "rate": "+0%",
+  "pitch": "+0Hz"
+ },
+ {
+  "id": "h1",
+  "who": "MALIK",
+  "text": "Papy, je n'ai plus une seule feuille pour faire mon avion en papier !",
+  "voice": "fr-FR-EloiseNeural",
+  "rate": "+14%",
+  "pitch": "+0Hz"
+ },
+ {
+  "id": "h2",
+  "who": "PAPY",
+  "text": "Alors allons demander à ceux qui ont fabriqué le papier. Accroche-toi !",
+  "voice": "fr-CH-FabriceNeural",
+  "rate": "+0%",
+  "pitch": "+0Hz"
+ },
+ {
+  "id": "a1",
+  "who": "PAPY",
+  "text": "Égypte, il y a cinq mille ans. Voici un scribe.",
+  "voice": "fr-CH-FabriceNeural",
+  "rate": "+0%",
+  "pitch": "+0Hz"
+ },
+ {
+  "id": "a2",
+  "who": "SCRIBE",
+  "text": "On coupe la tige du papyrus en fines lamelles. On les croise, on les presse, et on les sèche au soleil.",
+  "voice": "fr-FR-HenriNeural",
+  "rate": "+4%",
+  "pitch": "+0Hz"
+ },
+ {
+  "id": "a3",
+  "who": "MALIK",
+  "text": "Je fais mon avion… Oh, il est tout raide ! Il tombe comme une pierre !",
+  "voice": "fr-FR-EloiseNeural",
+  "rate": "+14%",
+  "pitch": "+0Hz"
+ },
+ {
+  "id": "a4",
+  "who": "SCRIBE",
+  "text": "Le papyrus, c'est pour écrire, petit. Pas pour voler !",
+  "voice": "fr-FR-HenriNeural",
+  "rate": "+4%",
+  "pitch": "+0Hz"
+ },
+ {
+  "id": "b1",
+  "who": "PAPY",
+  "text": "Chine, en l'an 105. Voici Cai Lun, un serviteur de l'empereur.",
+  "voice": "fr-CH-FabriceNeural",
+  "rate": "+0%",
+  "pitch": "+0Hz"
+ },
+ {
+  "id": "b2",
+  "who": "CAI LUN",
+  "text": "J'ai écrasé de l'écorce, des vieux chiffons et des filets de pêche dans l'eau. Puis j'ai filtré cette pâte sur un tamis.",
+  "voice": "fr-FR-RemyMultilingualNeural",
+  "rate": "+6%",
+  "pitch": "+0Hz"
+ },
+ {
+  "id": "b3",
+  "who": "MALIK",
+  "text": "Ton papier est léger ! Mon avion vole… droit dans le chapeau d'un garde !",
+  "voice": "fr-FR-EloiseNeural",
+  "rate": "+14%",
+  "pitch": "+0Hz"
+ },
+ {
+  "id": "b4",
+  "who": "CAI LUN",
+  "text": "Pendant des siècles, la Chine a gardé ce secret.",
+  "voice": "fr-FR-RemyMultilingualNeural",
+  "rate": "+6%",
+  "pitch": "+0Hz"
+ },
+ {
+  "id": "c1",
+  "who": "PAPY",
+  "text": "Italie, vers 1280. Dans la ville de Fabriano, les papetiers ont une idée.",
+  "voice": "fr-CH-FabriceNeural",
+  "rate": "+0%",
+  "pitch": "+0Hz"
+ },
+ {
+  "id": "c2",
+  "who": "PAPETIER",
+  "text": "Je couds un petit dessin en fil de métal sur mon tamis. Regarde la feuille devant la lumière : c'est le filigrane !",
+  "voice": "fr-BE-GerardNeural",
+  "rate": "+6%",
+  "pitch": "+0Hz"
+ },
+ {
+  "id": "c3",
+  "who": "MALIK",
+  "text": "Je vois un dessin caché ! Et mon avion vole jusqu'au bout de l'atelier !",
+  "voice": "fr-FR-EloiseNeural",
+  "rate": "+14%",
+  "pitch": "+0Hz"
+ },
+ {
+  "id": "e1",
+  "who": "PAPY",
+  "text": "Allemagne, 1844. Friedrich Keller cherche un papier moins cher que celui fait avec des chiffons.",
+  "voice": "fr-CH-FabriceNeural",
+  "rate": "+0%",
+  "pitch": "+0Hz"
+ },
+ {
+  "id": "e2",
+  "who": "KELLER",
+  "text": "Les guêpes mâchent du bois pour faire leur nid en papier. Alors moi, je râpe du bois pour faire la pâte !",
+  "voice": "fr-CA-AntoineNeural",
+  "rate": "+4%",
+  "pitch": "+0Hz"
+ },
+ {
+  "id": "e3",
+  "who": "MALIK",
+  "text": "Aïe, une guêpe ! … Mais mon avion vole plus loin que jamais !",
+  "voice": "fr-FR-EloiseNeural",
+  "rate": "+14%",
+  "pitch": "+0Hz"
+ },
+ {
+  "id": "z1",
+  "who": "PAPY",
+  "text": "Et aujourd'hui, on recycle le vieux papier pour en refaire du neuf.",
+  "voice": "fr-CH-FabriceNeural",
+  "rate": "+0%",
+  "pitch": "+0Hz"
+ },
+ {
+  "id": "z2",
+  "who": "MALIK",
+  "text": "Alors je prends le journal d'hier pour mon avion !",
+  "voice": "fr-FR-EloiseNeural",
+  "rate": "+14%",
+  "pitch": "+0Hz"
+ },
+ {
+  "id": "z3",
+  "who": "PAPY",
+  "text": "Hé ! Je ne l'ai pas encore lu !",
+  "voice": "fr-CH-FabriceNeural",
+  "rate": "+0%",
+  "pitch": "+0Hz"
+ },
+ {
+  "id": "z4",
+  "who": "MALIK",
+  "text": "Trop tard ! Il vole jusqu'à la cuisine !",
+  "voice": "fr-FR-EloiseNeural",
+  "rate": "+14%",
+  "pitch": "+0Hz"
+ },
+ {
+  "id": "o1",
+  "who": "PAPY",
+  "text": "C'était Le Livre de Papy. Abonne-toi, et à demain pour un nouvel objet.",
+  "voice": "fr-CH-FabriceNeural",
+  "rate": "+0%",
+  "pitch": "+0Hz"
+ }
+]
