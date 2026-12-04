@@ -1,0 +1,194 @@
+[
+ {
+  "id": "k1",
+  "who": "PAPY",
+  "text": "En 1891, la première bouilloire électrique mettait douze minutes à chauffer l'eau… Douze !",
+  "voice": "fr-CH-FabriceNeural",
+  "rate": "+0%",
+  "pitch": "+0Hz"
+ },
+ {
+  "id": "h1",
+  "who": "MALIK",
+  "text": "Papy, ta bouilloire ne marche plus ! Elle s'allume… et elle s'éteint tout de suite.",
+  "voice": "fr-FR-EloiseNeural",
+  "rate": "+14%",
+  "pitch": "+0Hz"
+ },
+ {
+  "id": "h2",
+  "who": "PAPY",
+  "text": "Mon thé ! Allons classer ses ancêtres, de la pire à la meilleure. Accroche-toi !",
+  "voice": "fr-CH-FabriceNeural",
+  "rate": "+0%",
+  "pitch": "+0Hz"
+ },
+ {
+  "id": "a1",
+  "who": "PAPY",
+  "text": "Le Moyen Âge. Pour chauffer l'eau, on accroche un chaudron au-dessus du feu.",
+  "voice": "fr-CH-FabriceNeural",
+  "rate": "+0%",
+  "pitch": "+0Hz"
+ },
+ {
+  "id": "a2",
+  "who": "LE CUISINIER",
+  "text": "Il faut du bois, beaucoup de bois… et de la patience !",
+  "voice": "fr-BE-GerardNeural",
+  "rate": "+4%",
+  "pitch": "+0Hz"
+ },
+ {
+  "id": "a3",
+  "who": "MALIK",
+  "text": "Ça fume, ça noircit tout, et c'est super long. Une étoile !",
+  "voice": "fr-FR-EloiseNeural",
+  "rate": "+14%",
+  "pitch": "+0Hz"
+ },
+ {
+  "id": "a4",
+  "who": "PAPY",
+  "text": "J'attends mon thé… J'attends… Zzz…",
+  "voice": "fr-CH-FabriceNeural",
+  "rate": "+0%",
+  "pitch": "+0Hz"
+ },
+ {
+  "id": "b1",
+  "who": "PAPY",
+  "text": "Chicago, mille huit cent quatre-vingt-onze. Voici une des toutes premières bouilloires électriques. Plus besoin de feu !",
+  "voice": "fr-CH-FabriceNeural",
+  "rate": "+0%",
+  "pitch": "+0Hz"
+ },
+ {
+  "id": "b2",
+  "who": "L’ÉLECTRICIEN",
+  "text": "Branchez, attendez… douze petites minutes, et l'eau est chaude !",
+  "voice": "fr-FR-HenriNeural",
+  "rate": "+5%",
+  "pitch": "+0Hz"
+ },
+ {
+  "id": "b3",
+  "who": "MALIK",
+  "text": "Douze minutes ? C'est électrique, mais c'est lent. Deux étoiles !",
+  "voice": "fr-FR-EloiseNeural",
+  "rate": "+14%",
+  "pitch": "+0Hz"
+ },
+ {
+  "id": "b4",
+  "who": "PAPY",
+  "text": "Douze minutes… Ma moustache a eu le temps de pousser !",
+  "voice": "fr-CH-FabriceNeural",
+  "rate": "+0%",
+  "pitch": "+0Hz"
+ },
+ {
+  "id": "c1",
+  "who": "PAPY",
+  "text": "Années mille neuf cent vingt. La bouilloire à sifflet se répand : quand l'eau bout, la vapeur la fait siffler.",
+  "voice": "fr-CH-FabriceNeural",
+  "rate": "+0%",
+  "pitch": "+0Hz"
+ },
+ {
+  "id": "c2",
+  "who": "LA VOISINE",
+  "text": "Comme ça, plus de casserole oubliée sur le feu : elle vous prévient !",
+  "voice": "fr-FR-DeniseNeural",
+  "rate": "+6%",
+  "pitch": "+0Hz"
+ },
+ {
+  "id": "c3",
+  "who": "MALIK",
+  "text": "Elle prévient toute seule ! Quatre étoiles !",
+  "voice": "fr-FR-EloiseNeural",
+  "rate": "+14%",
+  "pitch": "+0Hz"
+ },
+ {
+  "id": "c4",
+  "who": "PAPY",
+  "text": "Aaah ! Elle m'a fait peur ! Mon thé est par terre !",
+  "voice": "fr-CH-FabriceNeural",
+  "rate": "+0%",
+  "pitch": "+0Hz"
+ },
+ {
+  "id": "e1",
+  "who": "PAPY",
+  "text": "Angleterre, mille neuf cent cinquante-cinq. Cette bouilloire électrique s'arrête toute seule quand l'eau bout.",
+  "voice": "fr-CH-FabriceNeural",
+  "rate": "+0%",
+  "pitch": "+0Hz"
+ },
+ {
+  "id": "e2",
+  "who": "L’INVENTEUR",
+  "text": "La vapeur chauffe une petite lame de métal, elle se tord… et clic, ça coupe !",
+  "voice": "fr-CA-AntoineNeural",
+  "rate": "+4%",
+  "pitch": "+0Hz"
+ },
+ {
+  "id": "e3",
+  "who": "MALIK",
+  "text": "Rapide, électrique, et elle s'arrête toute seule. Cinq étoiles !",
+  "voice": "fr-FR-EloiseNeural",
+  "rate": "+14%",
+  "pitch": "+0Hz"
+ },
+ {
+  "id": "e4",
+  "who": "PAPY",
+  "text": "Et elle ne siffle pas. Enfin, un peu de calme !",
+  "voice": "fr-CH-FabriceNeural",
+  "rate": "+0%",
+  "pitch": "+0Hz"
+ },
+ {
+  "id": "z1",
+  "who": "MALIK",
+  "text": "Numéro un : la bouilloire qui s'arrête toute seule. Toutes les nôtres viennent d'elle !",
+  "voice": "fr-FR-EloiseNeural",
+  "rate": "+14%",
+  "pitch": "+0Hz"
+ },
+ {
+  "id": "z2",
+  "who": "MALIK",
+  "text": "Et ta bouilloire n'est pas cassée, Papy : elle est vide ! Elle s'arrête pour ne pas brûler.",
+  "voice": "fr-FR-EloiseNeural",
+  "rate": "+14%",
+  "pitch": "+0Hz"
+ },
+ {
+  "id": "z3",
+  "who": "PAPY",
+  "text": "Ah… Bon. Je la remplis… Clic ! Enfin, mon thé !",
+  "voice": "fr-CH-FabriceNeural",
+  "rate": "+0%",
+  "pitch": "+0Hz"
+ },
+ {
+  "id": "z4",
+  "who": "PAPY",
+  "text": "On a tellement parlé… qu'il est déjà froid !",
+  "voice": "fr-CH-FabriceNeural",
+  "rate": "+0%",
+  "pitch": "+0Hz"
+ },
+ {
+  "id": "o1",
+  "who": "PAPY",
+  "text": "C'était Le Livre de Papy. Abonne-toi, et à demain pour un nouvel objet.",
+  "voice": "fr-CH-FabriceNeural",
+  "rate": "+0%",
+  "pitch": "+0Hz"
+ }
+]
