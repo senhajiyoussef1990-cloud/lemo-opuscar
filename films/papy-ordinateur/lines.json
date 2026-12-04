@@ -1,0 +1,194 @@
+[
+ {
+  "id": "k1",
+  "who": "PAPY",
+  "text": "En 1947, des ingénieurs trouvent un papillon de nuit coincé dans leur ordinateur. Ils notent : « premier vrai bug » !",
+  "voice": "fr-CH-FabriceNeural",
+  "rate": "+0%",
+  "pitch": "+0Hz"
+ },
+ {
+  "id": "h1",
+  "who": "MALIK",
+  "text": "Papy ! L'ordinateur est bloqué… et il y a un papillon qui sort du clavier !",
+  "voice": "fr-FR-EloiseNeural",
+  "rate": "+14%",
+  "pitch": "+0Hz"
+ },
+ {
+  "id": "h2",
+  "who": "PAPY",
+  "text": "Un bug ! Attrape-le… Trop tard, il file dans le livre ! Accroche-toi !",
+  "voice": "fr-CH-FabriceNeural",
+  "rate": "+0%",
+  "pitch": "+0Hz"
+ },
+ {
+  "id": "a1",
+  "who": "PAPY",
+  "text": "La Grèce antique, il y a plus de deux mille ans. Voici la machine d'Anticythère : des dizaines d'engrenages en bronze.",
+  "voice": "fr-CH-FabriceNeural",
+  "rate": "+0%",
+  "pitch": "+0Hz"
+ },
+ {
+  "id": "a2",
+  "who": "MALIK",
+  "text": "Elle sert à quoi ?",
+  "voice": "fr-FR-EloiseNeural",
+  "rate": "+14%",
+  "pitch": "+0Hz"
+ },
+ {
+  "id": "a3",
+  "who": "PAPY",
+  "text": "À calculer la position de la Lune et du Soleil, et à prévoir les éclipses !",
+  "voice": "fr-CH-FabriceNeural",
+  "rate": "+0%",
+  "pitch": "+0Hz"
+ },
+ {
+  "id": "a4",
+  "who": "MALIK",
+  "text": "Le papillon est dans les engrenages ! Vite, le filet !",
+  "voice": "fr-FR-EloiseNeural",
+  "rate": "+14%",
+  "pitch": "+0Hz"
+ },
+ {
+  "id": "a5",
+  "who": "PAPY",
+  "text": "Raté… j'ai attrapé un casque.",
+  "voice": "fr-CH-FabriceNeural",
+  "rate": "+0%",
+  "pitch": "+0Hz"
+ },
+ {
+  "id": "b1",
+  "who": "PAPY",
+  "text": "La France, en mille six cent quarante-deux. À dix-neuf ans, Blaise Pascal invente une machine à additionner, pour aider son père à compter les impôts.",
+  "voice": "fr-CH-FabriceNeural",
+  "rate": "+0%",
+  "pitch": "+0Hz"
+ },
+ {
+  "id": "b2",
+  "who": "MALIK",
+  "text": "Il s'est posé sur la perruque ! Papy, le filet !",
+  "voice": "fr-FR-EloiseNeural",
+  "rate": "+14%",
+  "pitch": "+0Hz"
+ },
+ {
+  "id": "b3",
+  "who": "PAPY",
+  "text": "Encore raté… mais quelle belle perruque !",
+  "voice": "fr-CH-FabriceNeural",
+  "rate": "+0%",
+  "pitch": "+0Hz"
+ },
+ {
+  "id": "c1",
+  "who": "PAPY",
+  "text": "Londres, mille huit cent quarante-trois. Ada Lovelace écrit le tout premier programme, pour la machine de Charles Babbage.",
+  "voice": "fr-CH-FabriceNeural",
+  "rate": "+0%",
+  "pitch": "+0Hz"
+ },
+ {
+  "id": "c2",
+  "who": "MALIK",
+  "text": "Un programme, avant même les ordinateurs ?",
+  "voice": "fr-FR-EloiseNeural",
+  "rate": "+14%",
+  "pitch": "+0Hz"
+ },
+ {
+  "id": "c3",
+  "who": "PAPY",
+  "text": "Oui ! Elle imaginait déjà des machines capables de composer de la musique.",
+  "voice": "fr-CH-FabriceNeural",
+  "rate": "+0%",
+  "pitch": "+0Hz"
+ },
+ {
+  "id": "c4",
+  "who": "MALIK",
+  "text": "Le papillon, sur la théière ! Attention, Papy !",
+  "voice": "fr-FR-EloiseNeural",
+  "rate": "+14%",
+  "pitch": "+0Hz"
+ },
+ {
+  "id": "c5",
+  "who": "PAPY",
+  "text": "Bon… j'ai attrapé le chat.",
+  "voice": "fr-CH-FabriceNeural",
+  "rate": "+0%",
+  "pitch": "+0Hz"
+ },
+ {
+  "id": "e1",
+  "who": "PAPY",
+  "text": "Les États-Unis, en mille neuf cent quarante-sept. Un ordinateur grand comme une pièce, rempli de milliers de relais qui cliquettent.",
+  "voice": "fr-CH-FabriceNeural",
+  "rate": "+0%",
+  "pitch": "+0Hz"
+ },
+ {
+  "id": "e2",
+  "who": "MALIK",
+  "text": "Il est là, dans la machine ! Il ne bouge plus !",
+  "voice": "fr-FR-EloiseNeural",
+  "rate": "+14%",
+  "pitch": "+0Hz"
+ },
+ {
+  "id": "e3",
+  "who": "PAPY",
+  "text": "Les ingénieurs le collent dans leur cahier : « premier vrai bug trouvé ». Le mot devient célèbre !",
+  "voice": "fr-CH-FabriceNeural",
+  "rate": "+0%",
+  "pitch": "+0Hz"
+ },
+ {
+  "id": "z1",
+  "who": "PAPY",
+  "text": "Aujourd'hui, le téléphone dans ta poche calcule des millions de fois plus vite que ces géants.",
+  "voice": "fr-CH-FabriceNeural",
+  "rate": "+0%",
+  "pitch": "+0Hz"
+ },
+ {
+  "id": "z2",
+  "who": "MALIK",
+  "text": "L'ordinateur remarche ! Et le papillon ?",
+  "voice": "fr-FR-EloiseNeural",
+  "rate": "+14%",
+  "pitch": "+0Hz"
+ },
+ {
+  "id": "z3",
+  "who": "PAPY",
+  "text": "Il est libre. Et moi, j'ai enfin attrapé quelque chose !",
+  "voice": "fr-CH-FabriceNeural",
+  "rate": "+0%",
+  "pitch": "+0Hz"
+ },
+ {
+  "id": "z4",
+  "who": "MALIK",
+  "text": "Papy… c'est ta propre tête !",
+  "voice": "fr-FR-EloiseNeural",
+  "rate": "+14%",
+  "pitch": "+0Hz"
+ },
+ {
+  "id": "o1",
+  "who": "PAPY",
+  "text": "C'était Le Livre de Papy. Abonne-toi, et à demain pour un nouvel objet.",
+  "voice": "fr-CH-FabriceNeural",
+  "rate": "+0%",
+  "pitch": "+0Hz"
+ }
+]
