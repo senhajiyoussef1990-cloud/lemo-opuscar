@@ -1,0 +1,170 @@
+[
+ {
+  "id": "k1",
+  "who": "PAPY",
+  "text": "En 1964, un ingénieur fabrique une boîte en bois, avec deux roues et un fil… On l'appelle « la souris » !",
+  "voice": "fr-CH-FabriceNeural",
+  "rate": "+0%",
+  "pitch": "+0Hz"
+ },
+ {
+  "id": "h1",
+  "who": "MALIK",
+  "text": "Papy, ma souris ne marche plus ! Le curseur ne bouge pas !",
+  "voice": "fr-FR-EloiseNeural",
+  "rate": "+14%",
+  "pitch": "+0Hz"
+ },
+ {
+  "id": "h2",
+  "who": "PAPY",
+  "text": "Alors classons les ancêtres de ta souris, du pire au meilleur ! Accroche-toi !",
+  "voice": "fr-CH-FabriceNeural",
+  "rate": "+0%",
+  "pitch": "+0Hz"
+ },
+ {
+  "id": "a1",
+  "who": "PAPY",
+  "text": "Le Canada, mille neuf cent cinquante-deux. Pour un ordinateur de la marine, des ingénieurs fabriquent une boule de pointage… avec une boule de bowling !",
+  "voice": "fr-CH-FabriceNeural",
+  "rate": "+0%",
+  "pitch": "+0Hz"
+ },
+ {
+  "id": "a2",
+  "who": "MALIK",
+  "text": "Je la fais rouler… Ouf, qu'elle est lourde ! Deux étoiles.",
+  "voice": "fr-FR-EloiseNeural",
+  "rate": "+14%",
+  "pitch": "+0Hz"
+ },
+ {
+  "id": "a3",
+  "who": "MALIK",
+  "text": "Papy… il y a une vraie souris sur la boule !",
+  "voice": "fr-FR-EloiseNeural",
+  "rate": "+14%",
+  "pitch": "+0Hz"
+ },
+ {
+  "id": "a4",
+  "who": "PAPY",
+  "text": "Une souris ! Vite, sur la chaise !",
+  "voice": "fr-CH-FabriceNeural",
+  "rate": "+0%",
+  "pitch": "+0Hz"
+ },
+ {
+  "id": "b1",
+  "who": "PAPY",
+  "text": "Les États-Unis, vers mille neuf cent cinquante-cinq. Avec un crayon lumineux, on touche directement l'écran.",
+  "voice": "fr-CH-FabriceNeural",
+  "rate": "+0%",
+  "pitch": "+0Hz"
+ },
+ {
+  "id": "b2",
+  "who": "MALIK",
+  "text": "C'est magique ! Mais j'ai mal au bras, à force de le tenir en l'air. Trois étoiles.",
+  "voice": "fr-FR-EloiseNeural",
+  "rate": "+14%",
+  "pitch": "+0Hz"
+ },
+ {
+  "id": "b3",
+  "who": "PAPY",
+  "text": "Et revoilà la souris ! Cette fois, c'est l'opératrice qui saute sur la table !",
+  "voice": "fr-CH-FabriceNeural",
+  "rate": "+0%",
+  "pitch": "+0Hz"
+ },
+ {
+  "id": "c1",
+  "who": "PAPY",
+  "text": "La Californie, mille neuf cent soixante-quatre. Douglas Engelbart et Bill English fabriquent une boîte en bois avec deux petites roues.",
+  "voice": "fr-CH-FabriceNeural",
+  "rate": "+0%",
+  "pitch": "+0Hz"
+ },
+ {
+  "id": "c2",
+  "who": "MALIK",
+  "text": "Le fil sort derrière, comme une queue… C'est pour ça qu'on l'appelle une souris ! Quatre étoiles.",
+  "voice": "fr-FR-EloiseNeural",
+  "rate": "+14%",
+  "pitch": "+0Hz"
+ },
+ {
+  "id": "c3",
+  "who": "ENGELBART",
+  "text": "Aaah ! Une souris ! … Enfin, deux souris !",
+  "voice": "fr-FR-HenriNeural",
+  "rate": "+4%",
+  "pitch": "+0Hz"
+ },
+ {
+  "id": "e1",
+  "who": "PAPY",
+  "text": "Mille neuf cent soixante-douze. On met une petite boule sous la souris : elle roule partout sur le bureau.",
+  "voice": "fr-CH-FabriceNeural",
+  "rate": "+0%",
+  "pitch": "+0Hz"
+ },
+ {
+  "id": "e2",
+  "who": "MALIK",
+  "text": "Elle glisse toute seule ! Cinq étoiles ! … Mais la boule est pleine de poussière.",
+  "voice": "fr-FR-EloiseNeural",
+  "rate": "+14%",
+  "pitch": "+0Hz"
+ },
+ {
+  "id": "e3",
+  "who": "PAPY",
+  "text": "Et toi, petite souris, tu veux voir aussi ? … Non, pas sur moi !",
+  "voice": "fr-CH-FabriceNeural",
+  "rate": "+0%",
+  "pitch": "+0Hz"
+ },
+ {
+  "id": "z1",
+  "who": "PAPY",
+  "text": "Aujourd'hui, ta souris n'a plus de boule : une petite lumière photographie la table des milliers de fois par seconde.",
+  "voice": "fr-CH-FabriceNeural",
+  "rate": "+0%",
+  "pitch": "+0Hz"
+ },
+ {
+  "id": "z2",
+  "who": "MALIK",
+  "text": "Je l'ai nettoyée… et elle remarche ! Numéro un !",
+  "voice": "fr-FR-EloiseNeural",
+  "rate": "+14%",
+  "pitch": "+0Hz"
+ },
+ {
+  "id": "z3",
+  "who": "PAPY",
+  "text": "Et la petite souris ? Elle nous a suivis jusqu'ici ?",
+  "voice": "fr-CH-FabriceNeural",
+  "rate": "+0%",
+  "pitch": "+0Hz"
+ },
+ {
+  "id": "z4",
+  "who": "MALIK",
+  "text": "Elle est sur ta tête, Papy !",
+  "voice": "fr-FR-EloiseNeural",
+  "rate": "+14%",
+  "pitch": "+0Hz"
+ },
+ {
+  "id": "o1",
+  "who": "PAPY",
+  "text": "C'était Le Livre de Papy. Abonne-toi, et à demain pour un nouvel objet.",
+  "voice": "fr-CH-FabriceNeural",
+  "rate": "+0%",
+  "pitch": "+0Hz"
+ }
+]
