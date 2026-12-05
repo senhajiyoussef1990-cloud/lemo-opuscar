@@ -74,3 +74,4 @@ Choisie selon l'objet ; jamais deux fois la même d'affilée.
 | 6 janv. | bouilloire | Classement | |
 | 7 janv. | robinet | Panne | |
 | 8 janv. | balai | Course-poursuite | |
+| 9 janv. | téléphone | Défi | Papy parie que Malik rate les vieux téléphones ; Mamie appelle à chaque époque |
