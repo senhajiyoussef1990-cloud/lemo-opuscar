@@ -13,7 +13,8 @@ cp specs.js ../papy-<objet>/<objet>.js        # le fichier des décors, à réé
 
 ## 2. Écrire le texte — `lines.json` + `SOURCES.md`
 - ~37 répliques, mêmes identifiants : `h1…h7` (maison), `a…g` (7 époques), `z1…z3` (retour), `o1 o2` (fin).
-- Papy : `fr-CH-FabriceNeural`, rate `+0%` ; Malik : `fr-FR-EloiseNeural`, rate `+14%`.
+- Papy : `fr-CH-FabriceNeural`, rate `+6%` ; Malik : `fr-FR-EloiseNeural`, rate `+14%`.
+- **Voix de Papy plus naturelle (choix de l'auteur, 5 décembre 2026, « version B »)** : chaque réplique de Papy a, en plus de `text` (le sous-titre), un champ `say` = le texte **tel qu'on le dit à l'oral** : tournures parlées (« Tu sais quelle a été… ? », « Allô… », « Bon, d'accord »), années en chiffres (`1876`), phrases qui s'enchaînent avec des virgules plutôt que des deux-points et des guillemets, interjections. Le sens et les faits restent ceux du sous-titre ; le sous-titre peut rester plus court. `core/tts/tts_zh.py` lit `say` à la place de `text`.
 - Les années et les noms difficiles : champ `say` écrit en toutes lettres / phonétique (le sous-titre garde `text`).
 - Une réplique sèche de Papy à la 2ᵉ époque (`b4`) : la musique s'y coupe (`tools/score.py`, chercher `VO['b4']`).
 - Faits vérifiés, notés dans `SOURCES.md`. Pas de logo de marque.

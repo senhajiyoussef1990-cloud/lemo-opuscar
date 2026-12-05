@@ -8,7 +8,7 @@ Le pilote court (`films/papy-television-pilote/`, 70 s) a servi d'essai ; l'aute
 2. **Un fil rouge** qui traverse toutes les époques (on cherche, on gagne, on répare…) : il donne envie de voir la suite.
 3. **Malik agit dans chaque époque** (plan `act`) : il tourne, tend la main, saute, court, désigne… L'action se passe **au premier plan**, jamais cachée derrière Papy et Malik. Vérifier sur la planche d'images que l'objet n'est pas masqué.
 4. **3 à 5 époques** (jamais 7), 3 à 5 répliques chacune, plans variés : `wide` (panoramique), `ins` (gros plan objet, personne devant), `act`, `cuP`/`cuM`.
-5. **Rythme** : voix Papy `+0%`, Malik `+10%` ; pauses par défaut 0,15 s avant et 0,25 s après chaque réplique ; arrivée dans une époque 0,7 s. Pas de temps mort.
+5. **Rythme** : voix Papy `+6%` avec un champ `say` à l'oral naturel (voir `LIVRE-DE-PAPY-NOUVEL-EPISODE.md`), Malik `+14%` ; pauses par défaut 0,15 s avant et 0,25 s après chaque réplique ; arrivée dans une époque 0,7 s. Pas de temps mort.
 6. **Chute finale** au salon : un rappel d'une époque (ex. « celle de 1956 n'avait pas besoin de piles ») puis une blague de Papy, puis l'outro.
 7. Tout le reste de la direction artistique s'applique (`LIVRE-DE-PAPY-DIRECTION-ARTISTIQUE.md`, `LIVRE-DE-PAPY-CAHIER-VISUEL-V2.md`) : bande des époques 128 px collée en haut, deux voix, sans grésillements, faits vérifiés dans `SOURCES.md`.
 
