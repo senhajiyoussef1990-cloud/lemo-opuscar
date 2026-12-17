@@ -1,0 +1,207 @@
+[
+ {
+  "id": "k1",
+  "who": "PAPY",
+  "text": "Il y a 4 000 ans, en Égypte, une clé pouvait être aussi longue qu'un bras !",
+  "voice": "fr-CH-FabriceNeural",
+  "rate": "+6%",
+  "pitch": "+0Hz",
+  "say": "Tu savais qu'il y a 4000 ans, en Égypte, une clé pouvait être aussi longue que ton bras ?"
+ },
+ {
+  "id": "h1",
+  "who": "PAPY",
+  "text": "Je te parie que tu ne sauras pas ouvrir les serrures d'autrefois !",
+  "voice": "fr-CH-FabriceNeural",
+  "rate": "+6%",
+  "pitch": "+0Hz",
+  "say": "Allez, je te parie que tu ne sauras pas ouvrir les serrures d'autrefois !"
+ },
+ {
+  "id": "h2",
+  "who": "MALIK",
+  "text": "Défi accepté, Papy ! Une serrure par époque !",
+  "voice": "fr-FR-EloiseNeural",
+  "rate": "+14%",
+  "pitch": "+0Hz"
+ },
+ {
+  "id": "a1",
+  "who": "PAPY",
+  "text": "Égypte, il y a 4 000 ans : une serrure en bois. Des chevilles bloquent le verrou.",
+  "voice": "fr-CH-FabriceNeural",
+  "rate": "+6%",
+  "pitch": "+0Hz",
+  "say": "L'Égypte, il y a 4000 ans ! Une serrure en bois : des petites chevilles bloquent le verrou."
+ },
+ {
+  "id": "a2",
+  "who": "LE GARDIEN",
+  "text": "La clé soulève les chevilles. Mais attention, elle est lourde !",
+  "voice": "fr-BE-GerardNeural",
+  "rate": "+4%",
+  "pitch": "+0Hz"
+ },
+ {
+  "id": "a3",
+  "who": "MALIK",
+  "text": "Je la soulève… Oh là là, elle m'écrase ! Raté !",
+  "voice": "fr-FR-EloiseNeural",
+  "rate": "+14%",
+  "pitch": "+0Hz"
+ },
+ {
+  "id": "a4",
+  "who": "PAPY",
+  "text": "Je la garde en souvenir… Elle rentrera bien dans ma poche !",
+  "voice": "fr-CH-FabriceNeural",
+  "rate": "+6%",
+  "pitch": "+0Hz",
+  "say": "Je la garde en souvenir ! Hop… elle rentrera bien dans ma poche."
+ },
+ {
+  "id": "b1",
+  "who": "PAPY",
+  "text": "Rome : les toges n'ont pas de poches. Alors la clé, on la porte au doigt !",
+  "voice": "fr-CH-FabriceNeural",
+  "rate": "+6%",
+  "pitch": "+0Hz",
+  "say": "À Rome, les toges n'ont pas de poches. Alors la clé… on la porte au doigt !"
+ },
+ {
+  "id": "b2",
+  "who": "LA PATRICIENNE",
+  "text": "Ma clé-bague ouvre mon coffret à bijoux. Essaie !",
+  "voice": "fr-FR-DeniseNeural",
+  "rate": "+5%",
+  "pitch": "+0Hz"
+ },
+ {
+  "id": "b3",
+  "who": "MALIK",
+  "text": "Je tourne la bague dans la serrure… Clic ! Réussi !",
+  "voice": "fr-FR-EloiseNeural",
+  "rate": "+14%",
+  "pitch": "+0Hz"
+ },
+ {
+  "id": "b4",
+  "who": "PAPY",
+  "text": "À moi la bague ! … Aïe, elle est coincée sur mon doigt !",
+  "voice": "fr-CH-FabriceNeural",
+  "rate": "+6%",
+  "pitch": "+0Hz",
+  "say": "À moi la bague ! … Aïe ! Elle est coincée sur mon doigt !"
+ },
+ {
+  "id": "c1",
+  "who": "PAPY",
+  "text": "Londres, 1790 : un serrurier met une serrure en vitrine. Deux cents guinées à qui l'ouvre !",
+  "voice": "fr-CH-FabriceNeural",
+  "rate": "+6%",
+  "pitch": "+0Hz",
+  "say": "Londres, 1790. Un serrurier met une serrure en vitrine : deux cents guinées à celui qui l'ouvre !"
+ },
+ {
+  "id": "c2",
+  "who": "LE SERRURIER",
+  "text": "Elle est imprenable ! Personne ne l'ouvrira sans sa clé.",
+  "voice": "fr-CA-AntoineNeural",
+  "rate": "+5%",
+  "pitch": "+0Hz"
+ },
+ {
+  "id": "c3",
+  "who": "MALIK",
+  "text": "J'essaie avec une épingle… Rien à faire ! Raté !",
+  "voice": "fr-FR-EloiseNeural",
+  "rate": "+14%",
+  "pitch": "+0Hz"
+ },
+ {
+  "id": "c4",
+  "who": "PAPY",
+  "text": "Personne n'a réussi pendant soixante et un ans ! Je prends la petite clé.",
+  "voice": "fr-CH-FabriceNeural",
+  "rate": "+6%",
+  "pitch": "+0Hz",
+  "say": "Normal : personne n'a réussi pendant soixante et un ans ! Bon, je prends la petite clé."
+ },
+ {
+  "id": "e1",
+  "who": "PAPY",
+  "text": "Norvège, 1975 : à l'hôtel, plus de clé ! Une carte, avec des petits trous.",
+  "voice": "fr-CH-FabriceNeural",
+  "rate": "+6%",
+  "pitch": "+0Hz",
+  "say": "Norvège, 1975 : à l'hôtel, plus de clé ! Une carte en plastique, avec des petits trous."
+ },
+ {
+  "id": "e2",
+  "who": "LA RÉCEPTIONNISTE",
+  "text": "Chambre douze. Glissez la carte dans la fente, et voilà !",
+  "voice": "fr-CA-SylvieNeural",
+  "rate": "+5%",
+  "pitch": "+0Hz"
+ },
+ {
+  "id": "e3",
+  "who": "MALIK",
+  "text": "Lumière rouge… Ah, dans l'autre sens ! Vert ! Réussi !",
+  "voice": "fr-FR-EloiseNeural",
+  "rate": "+14%",
+  "pitch": "+0Hz"
+ },
+ {
+  "id": "e4",
+  "who": "PAPY",
+  "text": "Et une carte de plus pour mon trousseau… Il commence à peser !",
+  "voice": "fr-CH-FabriceNeural",
+  "rate": "+6%",
+  "pitch": "+0Hz",
+  "say": "Et hop, une carte de plus dans mon trousseau… Il commence à peser lourd !"
+ },
+ {
+  "id": "z1",
+  "who": "PAPY",
+  "text": "Nos serrures marchent encore comme en Égypte : la clé soulève des petites goupilles !",
+  "voice": "fr-CH-FabriceNeural",
+  "rate": "+6%",
+  "pitch": "+0Hz",
+  "say": "Et tu sais quoi ? Nos serrures marchent encore comme en Égypte : la clé soulève des petites goupilles !"
+ },
+ {
+  "id": "z2",
+  "who": "MALIK",
+  "text": "Score : deux sur quatre ! Match nul, Papy ?",
+  "voice": "fr-FR-EloiseNeural",
+  "rate": "+14%",
+  "pitch": "+0Hz"
+ },
+ {
+  "id": "z3",
+  "who": "PAPY",
+  "text": "Match nul ! Allez, on rentre. J'ai toutes les clés qu'il faut !",
+  "voice": "fr-CH-FabriceNeural",
+  "rate": "+6%",
+  "pitch": "+0Hz",
+  "say": "Match nul ! Allez, on rentre à la maison. J'ai toutes les clés qu'il faut !"
+ },
+ {
+  "id": "z4",
+  "who": "MALIK",
+  "text": "Papy… La porte n'était même pas fermée !",
+  "voice": "fr-FR-EloiseNeural",
+  "rate": "+14%",
+  "pitch": "+0Hz"
+ },
+ {
+  "id": "o1",
+  "who": "PAPY",
+  "text": "C'était Le Livre de Papy. Abonne-toi, et à demain pour un nouvel objet.",
+  "voice": "fr-CH-FabriceNeural",
+  "rate": "+6%",
+  "pitch": "+0Hz",
+  "say": "C'était Le Livre de Papy ! Abonne-toi, et à demain pour un nouvel objet."
+ }
+]
