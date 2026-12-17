@@ -1,0 +1,207 @@
+[
+ {
+  "id": "k1",
+  "who": "PAPY",
+  "text": "En anglais, la lampe de poche s'appelle « flashlight » : les premières ne faisaient que des flashs !",
+  "voice": "fr-CH-FabriceNeural",
+  "rate": "+6%",
+  "pitch": "+0Hz",
+  "say": "Tu sais qu'en anglais, la lampe de poche s'appelle « flashlight » ? Parce que les premières… ne faisaient que des flashs !"
+ },
+ {
+  "id": "h1",
+  "who": "MALIK",
+  "text": "Papy, je vais noter toutes les lampes de l'histoire, de bof à génial !",
+  "voice": "fr-FR-EloiseNeural",
+  "rate": "+14%",
+  "pitch": "+0Hz"
+ },
+ {
+  "id": "h2",
+  "who": "PAPY",
+  "text": "D'accord ! Et moi, à chaque lampe, je fais une ombre chinoise.",
+  "voice": "fr-CH-FabriceNeural",
+  "rate": "+6%",
+  "pitch": "+0Hz",
+  "say": "D'accord ! Et moi, à chaque lampe… je te fais une ombre chinoise."
+ },
+ {
+  "id": "a1",
+  "who": "PAPY",
+  "text": "Il y a dix-sept mille ans, à Lascaux, on peint dans le noir, avec une pierre creuse pleine de graisse.",
+  "voice": "fr-CH-FabriceNeural",
+  "rate": "+6%",
+  "pitch": "+0Hz",
+  "say": "Il y a dix-sept mille ans, à Lascaux, on peint au fond de la grotte, avec une pierre creuse remplie de graisse."
+ },
+ {
+  "id": "a2",
+  "who": "LA PEINTRE",
+  "text": "Une mèche, un peu de graisse, une flamme : et je peins les chevaux sur la roche !",
+  "voice": "fr-BE-CharlineNeural",
+  "rate": "+4%",
+  "pitch": "+0Hz"
+ },
+ {
+  "id": "a3",
+  "who": "MALIK",
+  "text": "Ça fume, ça sent fort… et on n'y voit pas grand-chose. Deux étoiles.",
+  "voice": "fr-FR-EloiseNeural",
+  "rate": "+14%",
+  "pitch": "+0Hz"
+ },
+ {
+  "id": "a4",
+  "who": "PAPY",
+  "text": "Regarde sur la roche : un lapin !",
+  "voice": "fr-CH-FabriceNeural",
+  "rate": "+6%",
+  "pitch": "+0Hz",
+  "say": "Regarde, sur la roche ! Un petit lapin !"
+ },
+ {
+  "id": "b1",
+  "who": "PAPY",
+  "text": "Au Moyen Âge, la lanterne a des fenêtres en corne, toute fine : le vent n'éteint plus la flamme.",
+  "voice": "fr-CH-FabriceNeural",
+  "rate": "+6%",
+  "pitch": "+0Hz",
+  "say": "Au Moyen Âge, la lanterne a des petites fenêtres en corne, toute fine : et le vent n'éteint plus la flamme."
+ },
+ {
+  "id": "b2",
+  "who": "LE VEILLEUR DE NUIT",
+  "text": "Minuit, tout va bien ! Avec ma lanterne, je fais le tour de la ville.",
+  "voice": "fr-BE-GerardNeural",
+  "rate": "+4%",
+  "pitch": "+0Hz"
+ },
+ {
+  "id": "b3",
+  "who": "MALIK",
+  "text": "Le vent souffle… et elle tient ! Mais qu'elle est lourde ! Trois étoiles.",
+  "voice": "fr-FR-EloiseNeural",
+  "rate": "+14%",
+  "pitch": "+0Hz"
+ },
+ {
+  "id": "b4",
+  "who": "PAPY",
+  "text": "Et maintenant… un oiseau ! Cui-cui !",
+  "voice": "fr-CH-FabriceNeural",
+  "rate": "+6%",
+  "pitch": "+0Hz",
+  "say": "Et maintenant… un oiseau ! Cui-cui !"
+ },
+ {
+  "id": "c1",
+  "who": "PAPY",
+  "text": "New York, 1899 : la première lampe de poche à pile. Un tube, une petite ampoule, un bouton.",
+  "voice": "fr-CH-FabriceNeural",
+  "rate": "+6%",
+  "pitch": "+0Hz",
+  "say": "New York, 1899 : voici la première lampe de poche à pile. Un tube, une petite ampoule, et un bouton."
+ },
+ {
+  "id": "c2",
+  "who": "LE POLICIER",
+  "text": "La pile est faible : la lumière ne dure qu'un instant. Flash, et c'est fini !",
+  "voice": "fr-CA-AntoineNeural",
+  "rate": "+5%",
+  "pitch": "+0Hz"
+ },
+ {
+  "id": "c3",
+  "who": "MALIK",
+  "text": "Flash… plus rien ! Flash… plus rien ! Deux étoiles.",
+  "voice": "fr-FR-EloiseNeural",
+  "rate": "+14%",
+  "pitch": "+0Hz"
+ },
+ {
+  "id": "c4",
+  "who": "PAPY",
+  "text": "Pendant les flashs… Wouf ! Un chien !",
+  "voice": "fr-CH-FabriceNeural",
+  "rate": "+6%",
+  "pitch": "+0Hz",
+  "say": "Pendant les flashs… Wouf, wouf ! Un chien !"
+ },
+ {
+  "id": "e1",
+  "who": "PAPY",
+  "text": "1993, au Japon : Shuji Nakamura crée une LED bleue très brillante. Grâce à elle, on fait enfin des LED blanches !",
+  "voice": "fr-CH-FabriceNeural",
+  "rate": "+6%",
+  "pitch": "+0Hz",
+  "say": "1993, au Japon : Shuji Nakamura met au point une LED bleue très brillante. Et grâce à elle… on fait enfin des LED blanches !"
+ },
+ {
+  "id": "e2",
+  "who": "LA SPÉLÉOLOGUE",
+  "text": "Ma lampe frontale à LED tient des heures, même au fond des grottes !",
+  "voice": "fr-CA-SylvieNeural",
+  "rate": "+5%",
+  "pitch": "+0Hz"
+ },
+ {
+  "id": "e3",
+  "who": "MALIK",
+  "text": "C'est puissant, c'est léger, et ça ne chauffe pas ! Cinq étoiles !",
+  "voice": "fr-FR-EloiseNeural",
+  "rate": "+14%",
+  "pitch": "+0Hz"
+ },
+ {
+  "id": "e4",
+  "who": "PAPY",
+  "text": "Avec une lumière pareille… un dinosaure ! Grrr !",
+  "voice": "fr-CH-FabriceNeural",
+  "rate": "+6%",
+  "pitch": "+0Hz",
+  "say": "Avec une lumière pareille… un dinosaure ! Grrraou !"
+ },
+ {
+  "id": "z1",
+  "who": "PAPY",
+  "text": "Une LED consomme environ quatre fois moins qu'une vieille ampoule, et dure bien plus longtemps !",
+  "voice": "fr-CH-FabriceNeural",
+  "rate": "+6%",
+  "pitch": "+0Hz",
+  "say": "Et une LED consomme environ quatre fois moins qu'une vieille ampoule… et elle dure bien plus longtemps !"
+ },
+ {
+  "id": "z2",
+  "who": "MALIK",
+  "text": "Le classement est fait : la lampe LED gagne !",
+  "voice": "fr-FR-EloiseNeural",
+  "rate": "+14%",
+  "pitch": "+0Hz"
+ },
+ {
+  "id": "z3",
+  "who": "PAPY",
+  "text": "Moi, je garde un faible pour la lanterne. Elle a du charme.",
+  "voice": "fr-CH-FabriceNeural",
+  "rate": "+6%",
+  "pitch": "+0Hz",
+  "say": "Moi, je garde un faible pour la lanterne… elle a du charme."
+ },
+ {
+  "id": "z4",
+  "who": "MALIK",
+  "text": "Papy, regarde le mur ! Ta plus belle ombre… c'est un Papy géant !",
+  "voice": "fr-FR-EloiseNeural",
+  "rate": "+14%",
+  "pitch": "+0Hz"
+ },
+ {
+  "id": "o1",
+  "who": "PAPY",
+  "text": "C'était Le Livre de Papy. Abonne-toi, et à demain pour un nouvel objet.",
+  "voice": "fr-CH-FabriceNeural",
+  "rate": "+6%",
+  "pitch": "+0Hz",
+  "say": "C'était Le Livre de Papy ! Abonne-toi, et à demain pour un nouvel objet."
+ }
+]
