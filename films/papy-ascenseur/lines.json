@@ -1,0 +1,207 @@
+[
+ {
+  "id": "k1",
+  "who": "PAPY",
+  "text": "En 1854, un inventeur a coupé lui-même le câble de son ascenseur… devant tout le monde !",
+  "voice": "fr-CH-FabriceNeural",
+  "rate": "+6%",
+  "pitch": "+0Hz",
+  "say": "En 1854, un inventeur a coupé lui-même le câble de son ascenseur… devant tout le monde !"
+ },
+ {
+  "id": "h1",
+  "who": "MALIK",
+  "text": "Papy, l'ascenseur est en panne ! Il ne bouge plus !",
+  "voice": "fr-FR-EloiseNeural",
+  "rate": "+14%",
+  "pitch": "+0Hz"
+ },
+ {
+  "id": "h2",
+  "who": "PAPY",
+  "text": "Six étages à pied ? Jamais ! Allons voir comment il marchait, avant.",
+  "voice": "fr-CH-FabriceNeural",
+  "rate": "+6%",
+  "pitch": "+0Hz",
+  "say": "Six étages à pied ? Ah non, jamais ! Allons plutôt voir comment ça marchait, avant."
+ },
+ {
+  "id": "a1",
+  "who": "PAPY",
+  "text": "Rome, vers l'an 90 : sous le Colisée, des monte-charges tirés par des cordes et des treuils.",
+  "voice": "fr-CH-FabriceNeural",
+  "rate": "+6%",
+  "pitch": "+0Hz",
+  "say": "Rome, vers l'an 90. Sous le Colisée, il y a des monte-charges, tirés avec des cordes et des treuils !"
+ },
+ {
+  "id": "a2",
+  "who": "LE GLADIATEUR",
+  "text": "On tourne le treuil, et hop : le lion arrive dans l'arène !",
+  "voice": "fr-BE-GerardNeural",
+  "rate": "+4%",
+  "pitch": "+0Hz"
+ },
+ {
+  "id": "a3",
+  "who": "MALIK",
+  "text": "Je tourne le treuil… Ça monte ! Le treuil, c'est bon.",
+  "voice": "fr-FR-EloiseNeural",
+  "rate": "+14%",
+  "pitch": "+0Hz"
+ },
+ {
+  "id": "a4",
+  "who": "PAPY",
+  "text": "Euh… Malik ? Je crois que je monte avec le lion !",
+  "voice": "fr-CH-FabriceNeural",
+  "rate": "+6%",
+  "pitch": "+0Hz",
+  "say": "Euh… Malik ? Je crois bien que je monte… avec le lion !"
+ },
+ {
+  "id": "b1",
+  "who": "PAPY",
+  "text": "Versailles, 1743 : Louis XV se fait installer une chaise volante, pour monter sans escalier.",
+  "voice": "fr-CH-FabriceNeural",
+  "rate": "+6%",
+  "pitch": "+0Hz",
+  "say": "Versailles, 1743 ! Louis XV se fait installer une chaise volante, pour monter à l'étage sans prendre l'escalier."
+ },
+ {
+  "id": "b2",
+  "who": "LE VALET DU ROI",
+  "text": "Un contrepoids descend, et la chaise monte. Doucement, Sire !",
+  "voice": "fr-FR-HenriNeural",
+  "rate": "+5%",
+  "pitch": "+0Hz"
+ },
+ {
+  "id": "b3",
+  "who": "MALIK",
+  "text": "Le contrepoids équilibre la chaise. Le contrepoids, c'est bon !",
+  "voice": "fr-FR-EloiseNeural",
+  "rate": "+14%",
+  "pitch": "+0Hz"
+ },
+ {
+  "id": "b4",
+  "who": "PAPY",
+  "text": "À moi la chaise du roi ! … Hé, elle s'arrête au milieu !",
+  "voice": "fr-CH-FabriceNeural",
+  "rate": "+6%",
+  "pitch": "+0Hz",
+  "say": "À moi la chaise du roi ! … Hé ! Elle s'arrête au milieu !"
+ },
+ {
+  "id": "c1",
+  "who": "PAPY",
+  "text": "New York, 1854 : un inventeur monte dans son ascenseur, et fait couper le câble !",
+  "voice": "fr-CH-FabriceNeural",
+  "rate": "+6%",
+  "pitch": "+0Hz",
+  "say": "New York, 1854. Un inventeur monte dans son ascenseur… et fait couper le câble !"
+ },
+ {
+  "id": "c2",
+  "who": "L’INVENTEUR",
+  "text": "Tout va bien, messieurs ! Mon frein de sécurité bloque la cabine.",
+  "voice": "fr-CA-AntoineNeural",
+  "rate": "+5%",
+  "pitch": "+0Hz"
+ },
+ {
+  "id": "c3",
+  "who": "MALIK",
+  "text": "Le câble casse… et la cabine s'arrête net ! Le frein, c'est bon.",
+  "voice": "fr-FR-EloiseNeural",
+  "rate": "+14%",
+  "pitch": "+0Hz"
+ },
+ {
+  "id": "c4",
+  "who": "PAPY",
+  "text": "Bon, je monte aussi… Aaah ! … Ah, c'est bloqué. Ouf !",
+  "voice": "fr-CH-FabriceNeural",
+  "rate": "+6%",
+  "pitch": "+0Hz",
+  "say": "Bon, je monte aussi… Aaaah ! … Ah, c'est bloqué. Ouf !"
+ },
+ {
+  "id": "e1",
+  "who": "PAPY",
+  "text": "Vers 1950 : plus besoin de liftier. On appuie soi-même sur le bouton de son étage !",
+  "voice": "fr-CH-FabriceNeural",
+  "rate": "+6%",
+  "pitch": "+0Hz",
+  "say": "Vers 1950 : plus besoin de liftier ! On appuie soi-même sur le bouton de son étage."
+ },
+ {
+  "id": "e2",
+  "who": "LA LIFTIÈRE",
+  "text": "Mais attention : si la porte n'est pas bien fermée, l'ascenseur ne part pas !",
+  "voice": "fr-CA-SylvieNeural",
+  "rate": "+5%",
+  "pitch": "+0Hz"
+ },
+ {
+  "id": "e3",
+  "who": "MALIK",
+  "text": "La porte ! C'est ça, la panne ! Vite, à la maison !",
+  "voice": "fr-FR-EloiseNeural",
+  "rate": "+14%",
+  "pitch": "+0Hz"
+ },
+ {
+  "id": "e4",
+  "who": "PAPY",
+  "text": "Attends ! J'appuie sur tous les boutons… Oups.",
+  "voice": "fr-CH-FabriceNeural",
+  "rate": "+6%",
+  "pitch": "+0Hz",
+  "say": "Attends-moi ! J'appuie sur tous les boutons… Oups."
+ },
+ {
+  "id": "z1",
+  "who": "PAPY",
+  "text": "Aujourd'hui, les ascenseurs les plus rapides du monde montent à plus de 70 km/h !",
+  "voice": "fr-CH-FabriceNeural",
+  "rate": "+6%",
+  "pitch": "+0Hz",
+  "say": "Aujourd'hui, les ascenseurs les plus rapides du monde montent à plus de soixante-dix kilomètres à l'heure !"
+ },
+ {
+  "id": "z2",
+  "who": "MALIK",
+  "text": "Trouvé ! Ta canne était coincée dans la porte !",
+  "voice": "fr-FR-EloiseNeural",
+  "rate": "+14%",
+  "pitch": "+0Hz"
+ },
+ {
+  "id": "z3",
+  "who": "PAPY",
+  "text": "Ma canne ! Je la cherchais partout depuis ce matin.",
+  "voice": "fr-CH-FabriceNeural",
+  "rate": "+6%",
+  "pitch": "+0Hz",
+  "say": "Ma canne ! Mais je la cherchais partout depuis ce matin !"
+ },
+ {
+  "id": "z4",
+  "who": "MALIK",
+  "text": "Les portes se ferment… et on monte ! Sixième étage !",
+  "voice": "fr-FR-EloiseNeural",
+  "rate": "+14%",
+  "pitch": "+0Hz"
+ },
+ {
+  "id": "o1",
+  "who": "PAPY",
+  "text": "C'était Le Livre de Papy. Abonne-toi, et à demain pour un nouvel objet.",
+  "voice": "fr-CH-FabriceNeural",
+  "rate": "+6%",
+  "pitch": "+0Hz",
+  "say": "C'était Le Livre de Papy ! Abonne-toi, et à demain pour un nouvel objet."
+ }
+]
