@@ -1,0 +1,207 @@
+[
+ {
+  "id": "k1",
+  "who": "PAPY",
+  "text": "Pourquoi les tiges d'un parapluie s'appellent des baleines ? Parce qu'avant, elles étaient en fanons de baleine !",
+  "voice": "fr-CH-FabriceNeural",
+  "rate": "+6%",
+  "pitch": "+0Hz",
+  "say": "Tu sais pourquoi les tiges d'un parapluie s'appellent des baleines ? Parce qu'avant… elles étaient faites en fanons de baleine !"
+ },
+ {
+  "id": "h1",
+  "who": "MALIK",
+  "text": "Papy, il pleut ! Qui a inventé le parapluie ?",
+  "voice": "fr-FR-EloiseNeural",
+  "rate": "+14%",
+  "pitch": "+0Hz"
+ },
+ {
+  "id": "h2",
+  "who": "PAPY",
+  "text": "Allons le leur demander ! Et prends ton imperméable.",
+  "voice": "fr-CH-FabriceNeural",
+  "rate": "+6%",
+  "pitch": "+0Hz",
+  "say": "Allons le leur demander ! Et prends ton imperméable, hein."
+ },
+ {
+  "id": "a1",
+  "who": "PAPY",
+  "text": "Chine, il y a deux mille ans : on fabrique des parapluies en bambou et en papier.",
+  "voice": "fr-CH-FabriceNeural",
+  "rate": "+6%",
+  "pitch": "+0Hz",
+  "say": "En Chine, il y a deux mille ans, on fabrique des parapluies en bambou… et en papier !"
+ },
+ {
+  "id": "a2",
+  "who": "L’ARTISANE",
+  "text": "Du papier, oui, mais huilé : comme ça, la pluie glisse dessus. Tu m'aides ?",
+  "voice": "fr-BE-CharlineNeural",
+  "rate": "+4%",
+  "pitch": "+0Hz"
+ },
+ {
+  "id": "a3",
+  "who": "MALIK",
+  "text": "Je passe l'huile sur le papier… La pluie glisse ! Bien au sec !",
+  "voice": "fr-FR-EloiseNeural",
+  "rate": "+14%",
+  "pitch": "+0Hz"
+ },
+ {
+  "id": "a4",
+  "who": "PAPY",
+  "text": "Hé ! Pourquoi il pleut juste sur moi ?",
+  "voice": "fr-CH-FabriceNeural",
+  "rate": "+6%",
+  "pitch": "+0Hz",
+  "say": "Hé ! Mais pourquoi il pleut juste sur moi ?"
+ },
+ {
+  "id": "b1",
+  "who": "PAPY",
+  "text": "Paris, 1710 : Jean Marius invente un parapluie pliant, qui se range dans la poche !",
+  "voice": "fr-CH-FabriceNeural",
+  "rate": "+6%",
+  "pitch": "+0Hz",
+  "say": "Paris, 1710 : Jean Marius invente un parapluie pliant… qui se range dans la poche !"
+ },
+ {
+  "id": "b2",
+  "who": "LA MARQUISE",
+  "text": "Il se plie en un rien de temps. Plus besoin d'un valet pour le porter !",
+  "voice": "fr-FR-DeniseNeural",
+  "rate": "+5%",
+  "pitch": "+0Hz"
+ },
+ {
+  "id": "b3",
+  "who": "MALIK",
+  "text": "Je replie les baleines… et hop, dans la poche !",
+  "voice": "fr-FR-EloiseNeural",
+  "rate": "+14%",
+  "pitch": "+0Hz"
+ },
+ {
+  "id": "b4",
+  "who": "PAPY",
+  "text": "Mon petit nuage me suit… et il grossit !",
+  "voice": "fr-CH-FabriceNeural",
+  "rate": "+6%",
+  "pitch": "+0Hz",
+  "say": "Mon petit nuage me suit… et en plus, il grossit !"
+ },
+ {
+  "id": "c1",
+  "who": "PAPY",
+  "text": "Londres, vers 1750 : Jonas Hanway est le premier homme à sortir avec un parapluie. Tout le monde se moque de lui !",
+  "voice": "fr-CH-FabriceNeural",
+  "rate": "+6%",
+  "pitch": "+0Hz",
+  "say": "Londres, vers 1750 : Jonas Hanway est le premier homme à sortir dans la rue avec un parapluie. Et tout le monde se moque de lui !"
+ },
+ {
+  "id": "c2",
+  "who": "LE COCHER",
+  "text": "Un homme avec un parapluie ? Ridicule ! Montez plutôt dans mon fiacre !",
+  "voice": "fr-BE-GerardNeural",
+  "rate": "+4%",
+  "pitch": "+0Hz"
+ },
+ {
+  "id": "c3",
+  "who": "MALIK",
+  "text": "Les cochers rouspètent… mais sous le parapluie, je suis au sec !",
+  "voice": "fr-FR-EloiseNeural",
+  "rate": "+14%",
+  "pitch": "+0Hz"
+ },
+ {
+  "id": "c4",
+  "who": "PAPY",
+  "text": "Un orage, rien que pour moi ? Brrr !",
+  "voice": "fr-CH-FabriceNeural",
+  "rate": "+6%",
+  "pitch": "+0Hz",
+  "say": "Un orage… rien que pour moi ? Brrr !"
+ },
+ {
+  "id": "e1",
+  "who": "PAPY",
+  "text": "Angleterre, 1852 : les baleines en acier remplacent les fanons. Plus léger, plus solide !",
+  "voice": "fr-CH-FabriceNeural",
+  "rate": "+6%",
+  "pitch": "+0Hz",
+  "say": "Angleterre, 1852 : les baleines en acier remplacent les fanons de baleine. C'est plus léger, et plus solide !"
+ },
+ {
+  "id": "e2",
+  "who": "L’OUVRIÈRE",
+  "text": "Mes baleines en acier ne cassent pas, même dans le vent. Essaie !",
+  "voice": "fr-CA-SylvieNeural",
+  "rate": "+5%",
+  "pitch": "+0Hz"
+ },
+ {
+  "id": "e3",
+  "who": "MALIK",
+  "text": "Le vent souffle fort… et le parapluie tient bon !",
+  "voice": "fr-FR-EloiseNeural",
+  "rate": "+14%",
+  "pitch": "+0Hz"
+ },
+ {
+  "id": "e4",
+  "who": "PAPY",
+  "text": "Une tempête, sur moi tout seul ! Malik, au secours !",
+  "voice": "fr-CH-FabriceNeural",
+  "rate": "+6%",
+  "pitch": "+0Hz",
+  "say": "Une tempête… sur moi tout seul ! Malik, au secours !"
+ },
+ {
+  "id": "z1",
+  "who": "PAPY",
+  "text": "Aujourd'hui, certains parapluies ont une double toile avec une fente : le vent passe, et ils ne se retournent plus !",
+  "voice": "fr-CH-FabriceNeural",
+  "rate": "+6%",
+  "pitch": "+0Hz",
+  "say": "Aujourd'hui, certains parapluies ont une double toile, avec une fente : le vent passe… et ils ne se retournent plus !"
+ },
+ {
+  "id": "z2",
+  "who": "MALIK",
+  "text": "Quatre témoins, quatre parapluies… et un Papy tout trempé !",
+  "voice": "fr-FR-EloiseNeural",
+  "rate": "+14%",
+  "pitch": "+0Hz"
+ },
+ {
+  "id": "z3",
+  "who": "PAPY",
+  "text": "Rigole ! Mon nuage m'a suivi jusqu'à la maison.",
+  "voice": "fr-CH-FabriceNeural",
+  "rate": "+6%",
+  "pitch": "+0Hz",
+  "say": "Rigole, rigole ! Mon nuage m'a suivi jusqu'à la maison."
+ },
+ {
+  "id": "z4",
+  "who": "MALIK",
+  "text": "J'ouvre le parapluie au-dessus de toi… Ton nuage s'en va. Un arc-en-ciel !",
+  "voice": "fr-FR-EloiseNeural",
+  "rate": "+14%",
+  "pitch": "+0Hz"
+ },
+ {
+  "id": "o1",
+  "who": "PAPY",
+  "text": "C'était Le Livre de Papy. Abonne-toi, et à demain pour un nouvel objet.",
+  "voice": "fr-CH-FabriceNeural",
+  "rate": "+6%",
+  "pitch": "+0Hz",
+  "say": "C'était Le Livre de Papy ! Abonne-toi, et à demain pour un nouvel objet."
+ }
+]
