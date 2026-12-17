@@ -1,0 +1,207 @@
+[
+ {
+  "id": "k1",
+  "who": "PAPY",
+  "text": "Vers 1900, pour brancher un fer à repasser… on le vissait à la place de l'ampoule !",
+  "voice": "fr-CH-FabriceNeural",
+  "rate": "+6%",
+  "pitch": "+0Hz",
+  "say": "Tu sais que vers 1900, pour brancher un fer à repasser… on le vissait à la place de l'ampoule ?"
+ },
+ {
+  "id": "h1",
+  "who": "MALIK",
+  "text": "Papy, qui a inventé la prise ? Il y en a partout dans la maison !",
+  "voice": "fr-FR-EloiseNeural",
+  "rate": "+14%",
+  "pitch": "+0Hz"
+ },
+ {
+  "id": "h2",
+  "who": "PAPY",
+  "text": "Allons leur demander ! Et attention aux fils, hein.",
+  "voice": "fr-CH-FabriceNeural",
+  "rate": "+6%",
+  "pitch": "+0Hz",
+  "say": "Allons le leur demander ! Et attention aux fils, hein."
+ },
+ {
+  "id": "a1",
+  "who": "PAPY",
+  "text": "New York, 1882 : la première centrale électrique. Le courant arrive dans les maisons… pour la lumière.",
+  "voice": "fr-CH-FabriceNeural",
+  "rate": "+6%",
+  "pitch": "+0Hz",
+  "say": "New York, 1882 ! La première centrale électrique. Le courant arrive dans les maisons… mais juste pour la lumière."
+ },
+ {
+  "id": "a2",
+  "who": "L’OUVRIER",
+  "text": "Ici, on brûle du charbon pour faire tourner les machines. Un coup de main ?",
+  "voice": "fr-BE-GerardNeural",
+  "rate": "+4%",
+  "pitch": "+0Hz"
+ },
+ {
+  "id": "a3",
+  "who": "MALIK",
+  "text": "Une pelle de charbon… et toutes les lampes de la rue s'allument !",
+  "voice": "fr-FR-EloiseNeural",
+  "rate": "+14%",
+  "pitch": "+0Hz"
+ },
+ {
+  "id": "a4",
+  "who": "PAPY",
+  "text": "Oh ! Je me suis pris les pieds dans le gros câble !",
+  "voice": "fr-CH-FabriceNeural",
+  "rate": "+6%",
+  "pitch": "+0Hz",
+  "say": "Oh là ! Je me suis pris les pieds dans le gros câble !"
+ },
+ {
+  "id": "b1",
+  "who": "PAPY",
+  "text": "Vers 1900 : pas encore de prise ! On visse les appareils à la place de l'ampoule.",
+  "voice": "fr-CH-FabriceNeural",
+  "rate": "+6%",
+  "pitch": "+0Hz",
+  "say": "Vers 1900, pas encore de prise ! On visse les appareils… à la place de l'ampoule."
+ },
+ {
+  "id": "b2",
+  "who": "LA BLANCHISSEUSE",
+  "text": "Pour repasser, je dévisse l'ampoule et je visse mon fer. Aide-moi !",
+  "voice": "fr-FR-DeniseNeural",
+  "rate": "+5%",
+  "pitch": "+0Hz"
+ },
+ {
+  "id": "b3",
+  "who": "MALIK",
+  "text": "Je visse le fer… Il chauffe ! Mais… on n'y voit plus rien !",
+  "voice": "fr-FR-EloiseNeural",
+  "rate": "+14%",
+  "pitch": "+0Hz"
+ },
+ {
+  "id": "b4",
+  "who": "PAPY",
+  "text": "Et voilà, le fil du fer autour de mes jambes.",
+  "voice": "fr-CH-FabriceNeural",
+  "rate": "+6%",
+  "pitch": "+0Hz",
+  "say": "Et voilà… le fil du fer, tout autour de mes jambes."
+ },
+ {
+  "id": "c1",
+  "who": "PAPY",
+  "text": "États-Unis, 1904 : un inventeur crée la prise à deux broches. On branche, on débranche !",
+  "voice": "fr-CH-FabriceNeural",
+  "rate": "+6%",
+  "pitch": "+0Hz",
+  "say": "États-Unis, 1904 : un inventeur crée la prise à deux broches. On branche, on débranche, et c'est tout !"
+ },
+ {
+  "id": "c2",
+  "who": "LE CONCIERGE",
+  "text": "On raconte qu'il a vu un concierge se battre avec les fils de sa machine. C'était moi !",
+  "voice": "fr-CA-AntoineNeural",
+  "rate": "+5%",
+  "pitch": "+0Hz"
+ },
+ {
+  "id": "c3",
+  "who": "MALIK",
+  "text": "Je pousse la fiche dans la prise… Clic ! La machine démarre !",
+  "voice": "fr-FR-EloiseNeural",
+  "rate": "+14%",
+  "pitch": "+0Hz"
+ },
+ {
+  "id": "c4",
+  "who": "PAPY",
+  "text": "Hé ! Le fil de la machine m'a attrapé le bras !",
+  "voice": "fr-CH-FabriceNeural",
+  "rate": "+6%",
+  "pitch": "+0Hz",
+  "say": "Hé ! Le fil de la machine m'a attrapé le bras !"
+ },
+ {
+  "id": "e1",
+  "who": "PAPY",
+  "text": "Allemagne, 1926 : la prise avec terre. Ses languettes de métal protègent des décharges.",
+  "voice": "fr-CH-FabriceNeural",
+  "rate": "+6%",
+  "pitch": "+0Hz",
+  "say": "Allemagne, 1926 : la prise avec terre. Ses petites languettes de métal protègent des décharges."
+ },
+ {
+  "id": "e2",
+  "who": "L’INGÉNIEURE",
+  "text": "Le courant dangereux part dans la terre, pas dans vos doigts. Branchez la machine à laver !",
+  "voice": "fr-CA-SylvieNeural",
+  "rate": "+5%",
+  "pitch": "+0Hz"
+ },
+ {
+  "id": "e3",
+  "who": "MALIK",
+  "text": "Je branche… La machine à laver tourne, en toute sécurité !",
+  "voice": "fr-FR-EloiseNeural",
+  "rate": "+14%",
+  "pitch": "+0Hz"
+ },
+ {
+  "id": "e4",
+  "who": "PAPY",
+  "text": "Malik ? … Je crois que je suis complètement emmêlé.",
+  "voice": "fr-CH-FabriceNeural",
+  "rate": "+6%",
+  "pitch": "+0Hz",
+  "say": "Malik ? … Je crois bien que je suis complètement emmêlé."
+ },
+ {
+  "id": "z1",
+  "who": "PAPY",
+  "text": "Les petites trappes des prises protègent les doigts des enfants : on n'y met jamais rien !",
+  "voice": "fr-CH-FabriceNeural",
+  "rate": "+6%",
+  "pitch": "+0Hz",
+  "say": "Et les petites trappes des prises protègent les doigts des enfants. On n'y met jamais rien, hein !"
+ },
+ {
+  "id": "z2",
+  "who": "MALIK",
+  "text": "Quatre témoins, quatre inventions… et un Papy saucisson !",
+  "voice": "fr-FR-EloiseNeural",
+  "rate": "+14%",
+  "pitch": "+0Hz"
+ },
+ {
+  "id": "z3",
+  "who": "PAPY",
+  "text": "Très drôle ! Aide-moi plutôt à me débrancher.",
+  "voice": "fr-CH-FabriceNeural",
+  "rate": "+6%",
+  "pitch": "+0Hz",
+  "say": "Très drôle ! Aide-moi plutôt à me débrancher, toi."
+ },
+ {
+  "id": "z4",
+  "who": "MALIK",
+  "text": "Je tire sur le fil… Et Papy tourne comme une toupie !",
+  "voice": "fr-FR-EloiseNeural",
+  "rate": "+14%",
+  "pitch": "+0Hz"
+ },
+ {
+  "id": "o1",
+  "who": "PAPY",
+  "text": "C'était Le Livre de Papy. Abonne-toi, et à demain pour un nouvel objet.",
+  "voice": "fr-CH-FabriceNeural",
+  "rate": "+6%",
+  "pitch": "+0Hz",
+  "say": "C'était Le Livre de Papy ! Abonne-toi, et à demain pour un nouvel objet."
+ }
+]
