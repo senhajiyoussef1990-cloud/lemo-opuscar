@@ -1,0 +1,207 @@
+[
+ {
+  "id": "k1",
+  "who": "PAPY",
+  "text": "À Chambord, il y a un escalier où l'on peut monter et descendre… sans jamais se croiser !",
+  "voice": "fr-CH-FabriceNeural",
+  "rate": "+6%",
+  "pitch": "+0Hz",
+  "say": "Tu savais ? À Chambord, il y a un escalier où l'on peut monter et descendre… sans jamais se croiser !"
+ },
+ {
+  "id": "h1",
+  "who": "MALIK",
+  "text": "Oh non, mon ballon ! Il dévale l'escalier… et il saute dans le livre !",
+  "voice": "fr-FR-EloiseNeural",
+  "rate": "+14%",
+  "pitch": "+0Hz"
+ },
+ {
+  "id": "h2",
+  "who": "PAPY",
+  "text": "Vite, on le rattrape ! Et moi, je compte les marches.",
+  "voice": "fr-CH-FabriceNeural",
+  "rate": "+6%",
+  "pitch": "+0Hz",
+  "say": "Vite, vite, on le rattrape ! Et moi, je compte les marches, comme toujours."
+ },
+ {
+  "id": "a1",
+  "who": "PAPY",
+  "text": "Ur, il y a plus de 4 000 ans : la ziggourat, un temple en escalier, avec cent marches !",
+  "voice": "fr-CH-FabriceNeural",
+  "rate": "+6%",
+  "pitch": "+0Hz",
+  "say": "La ville d'Ur, il y a plus de 4000 ans ! La ziggourat : un temple en escalier, avec cent marches !"
+ },
+ {
+  "id": "a2",
+  "who": "LE PRÊTRE",
+  "text": "On monte tout en haut pour parler aux dieux. Pas pour jouer au ballon !",
+  "voice": "fr-BE-GerardNeural",
+  "rate": "+4%",
+  "pitch": "+0Hz"
+ },
+ {
+  "id": "a3",
+  "who": "MALIK",
+  "text": "Il rebondit marche après marche… Raté, il est en bas !",
+  "voice": "fr-FR-EloiseNeural",
+  "rate": "+14%",
+  "pitch": "+0Hz"
+ },
+ {
+  "id": "a4",
+  "who": "PAPY",
+  "text": "Quatre-vingt-dix-huit… quatre-vingt-dix-neuf… cent ! Ouf !",
+  "voice": "fr-CH-FabriceNeural",
+  "rate": "+6%",
+  "pitch": "+0Hz",
+  "say": "Quatre-vingt-dix-huit… quatre-vingt-dix-neuf… cent ! Ouf ! Je suis tout essoufflé."
+ },
+ {
+  "id": "b1",
+  "who": "PAPY",
+  "text": "Au Moyen Âge, les tours des châteaux ont des escaliers en colimaçon. Ça tourne, ça tourne !",
+  "voice": "fr-CH-FabriceNeural",
+  "rate": "+6%",
+  "pitch": "+0Hz",
+  "say": "Au Moyen Âge, dans les tours des châteaux, l'escalier est en colimaçon. Ça tourne, ça tourne !"
+ },
+ {
+  "id": "b2",
+  "who": "LE CHEVALIER",
+  "text": "On raconte qu'il tourne exprès, pour gêner l'épée de ceux qui montent !",
+  "voice": "fr-CA-AntoineNeural",
+  "rate": "+5%",
+  "pitch": "+0Hz"
+ },
+ {
+  "id": "b3",
+  "who": "MALIK",
+  "text": "Je tourne, je tourne… J'ai le tournis ! Raté !",
+  "voice": "fr-FR-EloiseNeural",
+  "rate": "+14%",
+  "pitch": "+0Hz"
+ },
+ {
+  "id": "b4",
+  "who": "PAPY",
+  "text": "Soixante-trois… soixante-quatre… J'ai la tête qui tourne !",
+  "voice": "fr-CH-FabriceNeural",
+  "rate": "+6%",
+  "pitch": "+0Hz",
+  "say": "Soixante-trois… soixante-quatre… Oh là là, j'ai la tête qui tourne !"
+ },
+ {
+  "id": "c1",
+  "who": "PAPY",
+  "text": "Chambord, 1519 : un escalier à double vis. Deux escaliers l'un dans l'autre !",
+  "voice": "fr-CH-FabriceNeural",
+  "rate": "+6%",
+  "pitch": "+0Hz",
+  "say": "Chambord, 1519 ! Un escalier à double vis : deux escaliers enroulés l'un dans l'autre !"
+ },
+ {
+  "id": "c2",
+  "who": "LA DAME DE LA COUR",
+  "text": "On dit que Léonard de Vinci en a eu l'idée. Personne ne se croise !",
+  "voice": "fr-FR-DeniseNeural",
+  "rate": "+5%",
+  "pitch": "+0Hz"
+ },
+ {
+  "id": "c3",
+  "who": "MALIK",
+  "text": "Je le vois en face… mais je ne peux pas le toucher ! Raté !",
+  "voice": "fr-FR-EloiseNeural",
+  "rate": "+14%",
+  "pitch": "+0Hz"
+ },
+ {
+  "id": "c4",
+  "who": "PAPY",
+  "text": "Trente… trente et un… Malik ? Tu es où ? Je te vois, mais je ne t'attrape pas !",
+  "voice": "fr-CH-FabriceNeural",
+  "rate": "+6%",
+  "pitch": "+0Hz",
+  "say": "Trente… trente et un… Malik ? Tu es où ? Je te vois… mais je ne peux pas te rejoindre !"
+ },
+ {
+  "id": "e1",
+  "who": "PAPY",
+  "text": "Paris, 1900 : à l'Exposition universelle, des escaliers qui bougent tout seuls !",
+  "voice": "fr-CH-FabriceNeural",
+  "rate": "+6%",
+  "pitch": "+0Hz",
+  "say": "Paris, 1900 ! À l'Exposition universelle, il y a des escaliers qui bougent tout seuls !"
+ },
+ {
+  "id": "e2",
+  "who": "L’EMPLOYÉ",
+  "text": "Montez, et ne bougez plus ! L'escalier roulant vous emmène.",
+  "voice": "fr-FR-HenriNeural",
+  "rate": "+6%",
+  "pitch": "+0Hz"
+ },
+ {
+  "id": "e3",
+  "who": "MALIK",
+  "text": "Le ballon descend, et moi je monte… Raté !",
+  "voice": "fr-FR-EloiseNeural",
+  "rate": "+14%",
+  "pitch": "+0Hz"
+ },
+ {
+  "id": "e4",
+  "who": "PAPY",
+  "text": "Enfin, plus besoin de compter ! … Hé, je marche, mais je n'avance pas !",
+  "voice": "fr-CH-FabriceNeural",
+  "rate": "+6%",
+  "pitch": "+0Hz",
+  "say": "Enfin, plus besoin de compter ! … Hé ! Je marche, je marche… mais je n'avance pas !"
+ },
+ {
+  "id": "z1",
+  "who": "PAPY",
+  "text": "Le plus long escalier du monde, en Suisse, compte plus de onze mille marches !",
+  "voice": "fr-CH-FabriceNeural",
+  "rate": "+6%",
+  "pitch": "+0Hz",
+  "say": "Et le plus long escalier du monde, en Suisse, compte plus de onze mille marches !"
+ },
+ {
+  "id": "z2",
+  "who": "MALIK",
+  "text": "Attrapé ! Il s'était coincé sous la dernière marche !",
+  "voice": "fr-FR-EloiseNeural",
+  "rate": "+14%",
+  "pitch": "+0Hz"
+ },
+ {
+  "id": "z3",
+  "who": "PAPY",
+  "text": "Bravo ! Et moi, j'ai compté toutes les marches de l'histoire.",
+  "voice": "fr-CH-FabriceNeural",
+  "rate": "+6%",
+  "pitch": "+0Hz",
+  "say": "Bravo, Malik ! Et moi, j'ai compté toutes les marches de l'histoire."
+ },
+ {
+  "id": "z4",
+  "who": "MALIK",
+  "text": "Papy, ta chambre est en haut… Encore quatorze marches !",
+  "voice": "fr-FR-EloiseNeural",
+  "rate": "+14%",
+  "pitch": "+0Hz"
+ },
+ {
+  "id": "o1",
+  "who": "PAPY",
+  "text": "C'était Le Livre de Papy. Abonne-toi, et à demain pour un nouvel objet.",
+  "voice": "fr-CH-FabriceNeural",
+  "rate": "+6%",
+  "pitch": "+0Hz",
+  "say": "C'était Le Livre de Papy ! Abonne-toi, et à demain pour un nouvel objet."
+ }
+]
