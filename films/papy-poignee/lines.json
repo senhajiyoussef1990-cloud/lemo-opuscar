@@ -1,0 +1,207 @@
+[
+ {
+  "id": "k1",
+  "who": "PAPY",
+  "text": "« Tire la chevillette, la bobinette cherra » : dans le Petit Chaperon rouge, c'est une poignée de porte !",
+  "voice": "fr-CH-FabriceNeural",
+  "rate": "+6%",
+  "pitch": "+0Hz",
+  "say": "Tu connais « Tire la chevillette, la bobinette cherra » ? Dans le Petit Chaperon rouge… c'est une poignée de porte !"
+ },
+ {
+  "id": "h1",
+  "who": "MALIK",
+  "text": "Papy, je vais noter toutes les poignées de porte, de bof à génial !",
+  "voice": "fr-FR-EloiseNeural",
+  "rate": "+14%",
+  "pitch": "+0Hz"
+ },
+ {
+  "id": "h2",
+  "who": "PAPY",
+  "text": "D'accord ! Et moi, je viens avec toi… les bras chargés.",
+  "voice": "fr-CH-FabriceNeural",
+  "rate": "+6%",
+  "pitch": "+0Hz",
+  "say": "Bonne idée ! Et moi, je viens avec toi… les bras chargés, comme d'habitude."
+ },
+ {
+  "id": "a1",
+  "who": "PAPY",
+  "text": "Au Moyen Âge, les grosses portes ont un anneau de fer : on le tire, et on frappe avec.",
+  "voice": "fr-CH-FabriceNeural",
+  "rate": "+6%",
+  "pitch": "+0Hz",
+  "say": "Le Moyen Âge ! Les grosses portes ont un anneau en fer : on le tire pour ouvrir, et on frappe avec."
+ },
+ {
+  "id": "a2",
+  "who": "LE FORGERON",
+  "text": "Je forge chaque anneau à la main. Solide pour cent ans !",
+  "voice": "fr-BE-GerardNeural",
+  "rate": "+4%",
+  "pitch": "+0Hz"
+ },
+ {
+  "id": "a3",
+  "who": "MALIK",
+  "text": "Je tire l'anneau… Lourde, cette porte ! Deux étoiles.",
+  "voice": "fr-FR-EloiseNeural",
+  "rate": "+14%",
+  "pitch": "+0Hz"
+ },
+ {
+  "id": "a4",
+  "who": "PAPY",
+  "text": "Je tire avec les bras pleins… Oh, mes bûches !",
+  "voice": "fr-CH-FabriceNeural",
+  "rate": "+6%",
+  "pitch": "+0Hz",
+  "say": "Bon, je tire avec les bras pleins… Oh non, mes bûches !"
+ },
+ {
+  "id": "b1",
+  "who": "PAPY",
+  "text": "1697 : Charles Perrault écrit le Petit Chaperon rouge. La chevillette soulève le loquet.",
+  "voice": "fr-CH-FabriceNeural",
+  "rate": "+6%",
+  "pitch": "+0Hz",
+  "say": "En 1697, Charles Perrault écrit le Petit Chaperon rouge. Et la chevillette, c'est elle qui soulève le loquet !"
+ },
+ {
+  "id": "b2",
+  "who": "LA GRAND-MÈRE",
+  "text": "Tire la chevillette, la bobinette cherra ! … Tu n'es pas le loup, au moins ?",
+  "voice": "fr-FR-DeniseNeural",
+  "rate": "+4%",
+  "pitch": "+0Hz"
+ },
+ {
+  "id": "b3",
+  "who": "MALIK",
+  "text": "Je tire la ficelle… Le loquet se lève ! Facile ! Trois étoiles.",
+  "voice": "fr-FR-EloiseNeural",
+  "rate": "+14%",
+  "pitch": "+0Hz"
+ },
+ {
+  "id": "b4",
+  "who": "PAPY",
+  "text": "Et moi, avec mon panier… Oups, la galette !",
+  "voice": "fr-CH-FabriceNeural",
+  "rate": "+6%",
+  "pitch": "+0Hz",
+  "say": "Et moi, avec mon panier… Oups ! Ma galette !"
+ },
+ {
+  "id": "c1",
+  "who": "PAPY",
+  "text": "Au dix-neuvième siècle, la grande mode : le bouton rond en porcelaine.",
+  "voice": "fr-CH-FabriceNeural",
+  "rate": "+6%",
+  "pitch": "+0Hz",
+  "say": "Au dix-neuvième siècle, la grande mode, c'est le bouton rond, en porcelaine."
+ },
+ {
+  "id": "c2",
+  "who": "LE QUINCAILLIER",
+  "text": "Joli, brillant, et il tourne tout doux. Essayez donc !",
+  "voice": "fr-CA-AntoineNeural",
+  "rate": "+5%",
+  "pitch": "+0Hz"
+ },
+ {
+  "id": "c3",
+  "who": "MALIK",
+  "text": "Il est joli… mais avec les mains mouillées, ça glisse ! Trois étoiles.",
+  "voice": "fr-FR-EloiseNeural",
+  "rate": "+14%",
+  "pitch": "+0Hz"
+ },
+ {
+  "id": "c4",
+  "who": "PAPY",
+  "text": "Un plateau dans les mains, et un bouton à tourner… Mes tasses !",
+  "voice": "fr-CH-FabriceNeural",
+  "rate": "+6%",
+  "pitch": "+0Hz",
+  "say": "Un plateau dans les mains… et un bouton rond à tourner ? Oh non, mes tasses !"
+ },
+ {
+  "id": "e1",
+  "who": "PAPY",
+  "text": "Vancouver, 2014 : dans les maisons neuves, fini les boutons ronds. Seulement des poignées à levier !",
+  "voice": "fr-CH-FabriceNeural",
+  "rate": "+6%",
+  "pitch": "+0Hz",
+  "say": "Vancouver, 2014 : dans les maisons neuves, fini les boutons ronds ! Seulement des poignées à levier."
+ },
+ {
+  "id": "e2",
+  "who": "L’ARCHITECTE",
+  "text": "Avec un levier, tout le monde ouvre : les enfants, les mamies, et même avec le coude !",
+  "voice": "fr-FR-HenriNeural",
+  "rate": "+5%",
+  "pitch": "+0Hz"
+ },
+ {
+  "id": "e3",
+  "who": "MALIK",
+  "text": "J'appuie avec le coude… Ça s'ouvre ! Cinq étoiles !",
+  "voice": "fr-FR-EloiseNeural",
+  "rate": "+14%",
+  "pitch": "+0Hz"
+ },
+ {
+  "id": "e4",
+  "who": "PAPY",
+  "text": "Les bras pleins, et j'ouvre quand même ! Rien n'est tombé !",
+  "voice": "fr-CH-FabriceNeural",
+  "rate": "+6%",
+  "pitch": "+0Hz",
+  "say": "Les bras pleins… et j'ouvre quand même ! Et rien n'est tombé !"
+ },
+ {
+  "id": "z1",
+  "who": "PAPY",
+  "text": "Dans certains hôpitaux, on met des poignées en cuivre : le cuivre tue beaucoup de microbes !",
+  "voice": "fr-CH-FabriceNeural",
+  "rate": "+6%",
+  "pitch": "+0Hz",
+  "say": "Et dans certains hôpitaux, on met des poignées en cuivre : le cuivre tue beaucoup de microbes !"
+ },
+ {
+  "id": "z2",
+  "who": "MALIK",
+  "text": "Le classement est fait : la poignée à levier gagne !",
+  "voice": "fr-FR-EloiseNeural",
+  "rate": "+14%",
+  "pitch": "+0Hz"
+ },
+ {
+  "id": "z3",
+  "who": "PAPY",
+  "text": "Moi, je garde un faible pour la chevillette : ça fait conte de fées.",
+  "voice": "fr-CH-FabriceNeural",
+  "rate": "+6%",
+  "pitch": "+0Hz",
+  "say": "Moi, je garde un faible pour la chevillette… ça fait conte de fées."
+ },
+ {
+  "id": "z4",
+  "who": "MALIK",
+  "text": "Papy, attention : cette porte, il faut tirer, pas pousser !",
+  "voice": "fr-FR-EloiseNeural",
+  "rate": "+14%",
+  "pitch": "+0Hz"
+ },
+ {
+  "id": "o1",
+  "who": "PAPY",
+  "text": "C'était Le Livre de Papy. Abonne-toi, et à demain pour un nouvel objet.",
+  "voice": "fr-CH-FabriceNeural",
+  "rate": "+6%",
+  "pitch": "+0Hz",
+  "say": "C'était Le Livre de Papy ! Abonne-toi, et à demain pour un nouvel objet."
+ }
+]
