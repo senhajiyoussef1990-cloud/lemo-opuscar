@@ -75,3 +75,21 @@ Choisie selon l'objet ; jamais deux fois la même d'affilée.
 | 7 janv. | robinet | Panne | |
 | 8 janv. | balai | Course-poursuite | |
 | 9 janv. | téléphone | Défi | Papy parie que Malik rate les vieux téléphones ; Mamie appelle à chaque époque |
+| 10 janv. | fenêtre | Témoin | un artisan par époque ; Papy se cogne dans la vitre à chaque époque |
+| 11 janv. | porte | Course-poursuite | |
+| 12 janv. | poignée de porte | Classement | |
+| 13 janv. | serrure | Défi | |
+| 14 janv. | escalier | Course-poursuite | |
+| 15 janv. | ascenseur | Panne | |
+| 16 janv. | interrupteur | Défi | |
+| 17 janv. | prise électrique | Témoin | |
+| 18 janv. | lampe de poche | Classement | |
+| 19 janv. | sonnette | Panne | |
+| 20 janv. | parapluie | Témoin | remake de l'ancienne version |
+| 21 janv. | clé | Course-poursuite | remake |
+| 22 janv. | fermeture éclair | Défi | remake |
+| 23 janv. | ciseaux | Classement | remake |
+| 24 janv. | fourchette | Panne | remake |
+| 25 janv. | couteau | Témoin | remake |
+| 26 janv. | assiette | Course-poursuite | remake |
+| 27 janv. | sac à dos | Défi | remake |

@@ -1,0 +1,207 @@
+[
+ {
+  "id": "k1",
+  "who": "PAPY",
+  "text": "De 1798 à 1926, en France, on payait un impôt… sur les fenêtres !",
+  "voice": "fr-CH-FabriceNeural",
+  "rate": "+6%",
+  "pitch": "+0Hz",
+  "say": "De 1798 à 1926, en France, on payait un impôt… sur les fenêtres !"
+ },
+ {
+  "id": "h1",
+  "who": "MALIK",
+  "text": "Papy, tu as encore laissé une marque de nez sur la vitre !",
+  "voice": "fr-FR-EloiseNeural",
+  "rate": "+14%",
+  "pitch": "+0Hz"
+ },
+ {
+  "id": "h2",
+  "who": "PAPY",
+  "text": "Je ne l'avais pas vue ! Viens, allons voir qui a inventé les vitres.",
+  "voice": "fr-CH-FabriceNeural",
+  "rate": "+6%",
+  "pitch": "+0Hz",
+  "say": "Bah, je ne l'avais pas vue, moi ! Allez, viens, on va voir qui a inventé les vitres."
+ },
+ {
+  "id": "a1",
+  "who": "PAPY",
+  "text": "Pompéi, premier siècle : les Romains sont parmi les premiers à mettre du verre aux fenêtres.",
+  "voice": "fr-CH-FabriceNeural",
+  "rate": "+6%",
+  "pitch": "+0Hz",
+  "say": "On est à Pompéi, au premier siècle. Et les Romains, ce sont parmi les premiers à mettre du verre aux fenêtres !"
+ },
+ {
+  "id": "a2",
+  "who": "LE VERRIER",
+  "text": "Je coule le verre chaud dans un moule plat. Aide-moi à l'étaler, petit !",
+  "voice": "fr-FR-HenriNeural",
+  "rate": "+5%",
+  "pitch": "+0Hz"
+ },
+ {
+  "id": "a3",
+  "who": "MALIK",
+  "text": "Je tire avec la palette… Voilà un carreau ! Un peu flou, mais ça marche !",
+  "voice": "fr-FR-EloiseNeural",
+  "rate": "+14%",
+  "pitch": "+0Hz"
+ },
+ {
+  "id": "a4",
+  "who": "PAPY",
+  "text": "Aïe ! Il est épais, ce carreau romain !",
+  "voice": "fr-CH-FabriceNeural",
+  "rate": "+6%",
+  "pitch": "+0Hz",
+  "say": "Aïe ! Bon sang… il est drôlement épais, ce carreau romain !"
+ },
+ {
+  "id": "b1",
+  "who": "PAPY",
+  "text": "Au Moyen Âge, les vitraux : des morceaux de verre colorés, tenus par du plomb.",
+  "voice": "fr-CH-FabriceNeural",
+  "rate": "+6%",
+  "pitch": "+0Hz",
+  "say": "Au Moyen Âge, regarde ces vitraux : des petits morceaux de verre de couleur, tenus par du plomb."
+ },
+ {
+  "id": "b2",
+  "who": "LE MAÎTRE VERRIER",
+  "text": "Chez les gens, pas de verre : trop cher ! On met du papier huilé.",
+  "voice": "fr-BE-GerardNeural",
+  "rate": "+4%",
+  "pitch": "+0Hz"
+ },
+ {
+  "id": "b3",
+  "who": "MALIK",
+  "text": "Je pose le morceau rouge… Le puzzle est fini ! La lumière est toute colorée !",
+  "voice": "fr-FR-EloiseNeural",
+  "rate": "+14%",
+  "pitch": "+0Hz"
+ },
+ {
+  "id": "b4",
+  "who": "PAPY",
+  "text": "Ouille ! Un vitrail, ça se regarde… ça ne se traverse pas.",
+  "voice": "fr-CH-FabriceNeural",
+  "rate": "+6%",
+  "pitch": "+0Hz",
+  "say": "Ouille ! Bon… un vitrail, ça se regarde, ça ne se traverse pas."
+ },
+ {
+  "id": "c1",
+  "who": "PAPY",
+  "text": "France, 1798 : l'impôt sur les portes et fenêtres. Plus on en a, plus on paie !",
+  "voice": "fr-CH-FabriceNeural",
+  "rate": "+6%",
+  "pitch": "+0Hz",
+  "say": "France, 1798 : l'impôt sur les fenêtres. Plus tu en as, plus tu paies !"
+ },
+ {
+  "id": "c2",
+  "who": "LE PERCEPTEUR",
+  "text": "Je compte les fenêtres de chaque maison. Aide-moi à compter, petit !",
+  "voice": "fr-CA-AntoineNeural",
+  "rate": "+5%",
+  "pitch": "+0Hz"
+ },
+ {
+  "id": "c3",
+  "who": "MALIK",
+  "text": "Une, deux, trois… Hé, le voisin bouche sa fenêtre avec des briques !",
+  "voice": "fr-FR-EloiseNeural",
+  "rate": "+14%",
+  "pitch": "+0Hz"
+ },
+ {
+  "id": "c4",
+  "who": "PAPY",
+  "text": "Aïe ! Il l'a bouchée pour payer moins… et c'est moi qui m'y cogne !",
+  "voice": "fr-CH-FabriceNeural",
+  "rate": "+6%",
+  "pitch": "+0Hz",
+  "say": "Aïe ! Il l'a bouchée pour payer moins d'impôt… et c'est moi qui m'y cogne !"
+ },
+ {
+  "id": "e1",
+  "who": "PAPY",
+  "text": "Angleterre, 1959 : le verre fondu flotte sur de l'étain liquide, et devient tout plat !",
+  "voice": "fr-CH-FabriceNeural",
+  "rate": "+6%",
+  "pitch": "+0Hz",
+  "say": "Angleterre, 1959 : le verre fondu flotte sur de l'étain liquide… et devient tout plat !"
+ },
+ {
+  "id": "e2",
+  "who": "L’INGÉNIEUR",
+  "text": "Sept ans d'essais ! Aide-moi à lancer le ruban de verre.",
+  "voice": "fr-FR-RemyMultilingualNeural",
+  "rate": "+4%",
+  "pitch": "+0Hz"
+ },
+ {
+  "id": "e3",
+  "who": "MALIK",
+  "text": "Je tire le levier… Le verre glisse sur l'étain ! Il est tout lisse !",
+  "voice": "fr-FR-EloiseNeural",
+  "rate": "+14%",
+  "pitch": "+0Hz"
+ },
+ {
+  "id": "e4",
+  "who": "PAPY",
+  "text": "Aïe aïe aïe ! Celui-là, il est tellement transparent que je ne l'ai pas vu !",
+  "voice": "fr-CH-FabriceNeural",
+  "rate": "+6%",
+  "pitch": "+0Hz",
+  "say": "Aïe aïe aïe ! Celui-là, il est tellement transparent… que je ne l'ai même pas vu !"
+ },
+ {
+  "id": "z1",
+  "who": "PAPY",
+  "text": "Aujourd'hui, le double vitrage : deux vitres et de l'air entre les deux, pour garder la chaleur.",
+  "voice": "fr-CH-FabriceNeural",
+  "rate": "+6%",
+  "pitch": "+0Hz",
+  "say": "Et aujourd'hui, c'est le double vitrage : deux vitres, avec de l'air entre les deux, pour garder la chaleur."
+ },
+ {
+  "id": "z2",
+  "who": "MALIK",
+  "text": "Quatre époques, quatre bosses, Papy !",
+  "voice": "fr-FR-EloiseNeural",
+  "rate": "+14%",
+  "pitch": "+0Hz"
+ },
+ {
+  "id": "z3",
+  "who": "PAPY",
+  "text": "Ne t'inquiète pas, maintenant je fais attention.",
+  "voice": "fr-CH-FabriceNeural",
+  "rate": "+6%",
+  "pitch": "+0Hz",
+  "say": "T'inquiète pas, va. Maintenant, je fais très attention."
+ },
+ {
+  "id": "z4",
+  "who": "MALIK",
+  "text": "Papy ! Attention, la porte-fenêtre !",
+  "voice": "fr-FR-EloiseNeural",
+  "rate": "+14%",
+  "pitch": "+0Hz"
+ },
+ {
+  "id": "o1",
+  "who": "PAPY",
+  "text": "C'était Le Livre de Papy. Abonne-toi, et à demain pour un nouvel objet.",
+  "voice": "fr-CH-FabriceNeural",
+  "rate": "+6%",
+  "pitch": "+0Hz",
+  "say": "C'était Le Livre de Papy ! Abonne-toi, et à demain pour un nouvel objet."
+ }
+]
