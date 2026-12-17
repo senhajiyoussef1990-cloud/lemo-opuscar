@@ -1,0 +1,207 @@
+[
+ {
+  "id": "k1",
+  "who": "PAPY",
+  "text": "Avant l'interrupteur, il fallait un homme avec une perche pour allumer chaque lampe de la rue !",
+  "voice": "fr-CH-FabriceNeural",
+  "rate": "+6%",
+  "pitch": "+0Hz",
+  "say": "Tu sais qu'avant l'interrupteur, il fallait un monsieur avec une perche pour allumer chaque lampe de la rue ?"
+ },
+ {
+  "id": "h1",
+  "who": "PAPY",
+  "text": "Je te parie que tu ne sauras pas allumer la lumière… à l'ancienne !",
+  "voice": "fr-CH-FabriceNeural",
+  "rate": "+6%",
+  "pitch": "+0Hz",
+  "say": "Allez, je te parie que tu ne sauras pas allumer la lumière… à l'ancienne !"
+ },
+ {
+  "id": "h2",
+  "who": "MALIK",
+  "text": "Pari tenu, Papy ! J'éteins, et on y va !",
+  "voice": "fr-FR-EloiseNeural",
+  "rate": "+14%",
+  "pitch": "+0Hz"
+ },
+ {
+  "id": "a1",
+  "who": "PAPY",
+  "text": "Londres, 1807 : les premiers réverbères à gaz. On les allume un par un, à la main.",
+  "voice": "fr-CH-FabriceNeural",
+  "rate": "+6%",
+  "pitch": "+0Hz",
+  "say": "Londres, 1807 ! Les premiers réverbères à gaz. On les allume un par un, à la main."
+ },
+ {
+  "id": "a2",
+  "who": "L’ALLUMEUR DE RÉVERBÈRES",
+  "text": "Chaque soir, j'ouvre le gaz et j'allume la flamme avec ma perche !",
+  "voice": "fr-BE-GerardNeural",
+  "rate": "+4%",
+  "pitch": "+0Hz"
+ },
+ {
+  "id": "a3",
+  "who": "MALIK",
+  "text": "La perche est trop lourde… Je n'y arrive pas ! Raté !",
+  "voice": "fr-FR-EloiseNeural",
+  "rate": "+14%",
+  "pitch": "+0Hz"
+ },
+ {
+  "id": "a4",
+  "who": "PAPY",
+  "text": "Ah, la lumière ! … Euh, je ne mangeais pas de gâteau, moi !",
+  "voice": "fr-CH-FabriceNeural",
+  "rate": "+6%",
+  "pitch": "+0Hz",
+  "say": "Ah, la lumière ! … Euh… non, non, je ne mangeais pas de gâteau, moi !"
+ },
+ {
+  "id": "b1",
+  "who": "PAPY",
+  "text": "Newcastle, 1884 : John Henry Holmes invente un interrupteur qui bascule d'un coup, sans étincelle !",
+  "voice": "fr-CH-FabriceNeural",
+  "rate": "+6%",
+  "pitch": "+0Hz",
+  "say": "Newcastle, 1884. John Henry Holmes invente un interrupteur qui bascule d'un coup, sans faire d'étincelle !"
+ },
+ {
+  "id": "b2",
+  "who": "L’ÉLECTRICIEN",
+  "text": "Un ressort fait claquer le levier. Clac ! C'est allumé.",
+  "voice": "fr-CA-AntoineNeural",
+  "rate": "+5%",
+  "pitch": "+0Hz"
+ },
+ {
+  "id": "b3",
+  "who": "MALIK",
+  "text": "Je pousse le levier… Clac ! La lumière ! Réussi !",
+  "voice": "fr-FR-EloiseNeural",
+  "rate": "+14%",
+  "pitch": "+0Hz"
+ },
+ {
+  "id": "b4",
+  "who": "PAPY",
+  "text": "Oh ! Malik ! … Ne regarde pas, je suis en pyjama !",
+  "voice": "fr-CH-FabriceNeural",
+  "rate": "+6%",
+  "pitch": "+0Hz",
+  "say": "Oh ! Malik ! … Ne regarde pas, je suis en pyjama !"
+ },
+ {
+  "id": "c1",
+  "who": "PAPY",
+  "text": "Vers 1900 : au-dessus du lit, une poire électrique pend au bout d'un fil.",
+  "voice": "fr-CH-FabriceNeural",
+  "rate": "+6%",
+  "pitch": "+0Hz",
+  "say": "Vers 1900, au-dessus du lit, il y a une poire électrique qui pend au bout d'un fil."
+ },
+ {
+  "id": "c2",
+  "who": "LA DAME",
+  "text": "Dans le noir, on cherche la poire à tâtons. Bonne chance !",
+  "voice": "fr-FR-DeniseNeural",
+  "rate": "+5%",
+  "pitch": "+0Hz"
+ },
+ {
+  "id": "c3",
+  "who": "MALIK",
+  "text": "À tâtons… une moustache ? Non… la poire ! Clic ! Réussi !",
+  "voice": "fr-FR-EloiseNeural",
+  "rate": "+14%",
+  "pitch": "+0Hz"
+ },
+ {
+  "id": "c4",
+  "who": "PAPY",
+  "text": "Aïe, ma moustache ! … Quoi ? Oui, je dansais un peu dans le noir.",
+  "voice": "fr-CH-FabriceNeural",
+  "rate": "+6%",
+  "pitch": "+0Hz",
+  "say": "Aïe, ma moustache ! … Quoi ? Bon, oui, je dansais un peu dans le noir."
+ },
+ {
+  "id": "e1",
+  "who": "PAPY",
+  "text": "Aujourd'hui : le détecteur de mouvement. On bouge, et la lumière s'allume toute seule !",
+  "voice": "fr-CH-FabriceNeural",
+  "rate": "+6%",
+  "pitch": "+0Hz",
+  "say": "Et aujourd'hui, le détecteur de mouvement : on bouge, et la lumière s'allume toute seule !"
+ },
+ {
+  "id": "e2",
+  "who": "LE GARDIEN",
+  "text": "Pas besoin d'interrupteur : un petit coucou, et hop !",
+  "voice": "fr-FR-HenriNeural",
+  "rate": "+5%",
+  "pitch": "+0Hz"
+ },
+ {
+  "id": "e3",
+  "who": "MALIK",
+  "text": "Je fais coucou… La lumière s'allume ! Réussi !",
+  "voice": "fr-FR-EloiseNeural",
+  "rate": "+14%",
+  "pitch": "+0Hz"
+ },
+ {
+  "id": "e4",
+  "who": "PAPY",
+  "text": "Bon, moi, je me repose un peu… Zzz…",
+  "voice": "fr-CH-FabriceNeural",
+  "rate": "+6%",
+  "pitch": "+0Hz",
+  "say": "Bon, moi, je me repose un petit peu… Zzz…"
+ },
+ {
+  "id": "z1",
+  "who": "PAPY",
+  "text": "Le « clic » de nos interrupteurs, c'est exprès : un ressort coupe le courant d'un coup !",
+  "voice": "fr-CH-FabriceNeural",
+  "rate": "+6%",
+  "pitch": "+0Hz",
+  "say": "Et le « clic » de nos interrupteurs, c'est exprès : un ressort coupe le courant d'un seul coup !"
+ },
+ {
+  "id": "z2",
+  "who": "MALIK",
+  "text": "Trois sur quatre ! J'ai gagné le pari, Papy !",
+  "voice": "fr-FR-EloiseNeural",
+  "rate": "+14%",
+  "pitch": "+0Hz"
+ },
+ {
+  "id": "z3",
+  "who": "PAPY",
+  "text": "Bravo ! Allez, rallume la lumière du salon.",
+  "voice": "fr-CH-FabriceNeural",
+  "rate": "+6%",
+  "pitch": "+0Hz",
+  "say": "Bravo, Malik ! Allez, rallume la lumière du salon."
+ },
+ {
+  "id": "z4",
+  "who": "MALIK",
+  "text": "Clic ! … Papy ? Le pyjama, le gâteau… et tu danses ?!",
+  "voice": "fr-FR-EloiseNeural",
+  "rate": "+14%",
+  "pitch": "+0Hz"
+ },
+ {
+  "id": "o1",
+  "who": "PAPY",
+  "text": "C'était Le Livre de Papy. Abonne-toi, et à demain pour un nouvel objet.",
+  "voice": "fr-CH-FabriceNeural",
+  "rate": "+6%",
+  "pitch": "+0Hz",
+  "say": "C'était Le Livre de Papy ! Abonne-toi, et à demain pour un nouvel objet."
+ }
+]
