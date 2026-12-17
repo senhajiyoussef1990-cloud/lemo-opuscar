@@ -1,0 +1,207 @@
+[
+ {
+  "id": "k1",
+  "who": "PAPY",
+  "text": "En 1831, un professeur fait sonner une cloche à plus d'un kilomètre… avec un simple fil électrique !",
+  "voice": "fr-CH-FabriceNeural",
+  "rate": "+6%",
+  "pitch": "+0Hz",
+  "say": "En 1831, un professeur a fait sonner une cloche à plus d'un kilomètre… avec un simple fil électrique !"
+ },
+ {
+  "id": "h1",
+  "who": "MALIK",
+  "text": "Papy, la sonnette est en panne ! J'appuie, et rien !",
+  "voice": "fr-FR-EloiseNeural",
+  "rate": "+14%",
+  "pitch": "+0Hz"
+ },
+ {
+  "id": "h2",
+  "who": "PAPY",
+  "text": "Une sonnette muette ? Allons voir comment on sonnait, avant !",
+  "voice": "fr-CH-FabriceNeural",
+  "rate": "+6%",
+  "pitch": "+0Hz",
+  "say": "Une sonnette muette ? Allons voir comment on sonnait, avant… on trouvera bien !"
+ },
+ {
+  "id": "a1",
+  "who": "PAPY",
+  "text": "Au Moyen Âge, pas de sonnette : sur la porte, il y a un heurtoir. On le soulève, et on frappe !",
+  "voice": "fr-CH-FabriceNeural",
+  "rate": "+6%",
+  "pitch": "+0Hz",
+  "say": "Au Moyen Âge, pas de sonnette ! Sur la porte, il y a un heurtoir : on le soulève… et on frappe !"
+ },
+ {
+  "id": "a2",
+  "who": "LE FRÈRE PORTIER",
+  "text": "J'entends, j'entends ! J'arrive avec ma grosse clé !",
+  "voice": "fr-BE-GerardNeural",
+  "rate": "+4%",
+  "pitch": "+0Hz"
+ },
+ {
+  "id": "a3",
+  "who": "MALIK",
+  "text": "Je frappe… Toc, toc ! Ça résonne ! Le heurtoir, c'est bon.",
+  "voice": "fr-FR-EloiseNeural",
+  "rate": "+14%",
+  "pitch": "+0Hz"
+ },
+ {
+  "id": "a4",
+  "who": "PAPY",
+  "text": "Ouh là ! Ce toc-toc m'a fait sursauter !",
+  "voice": "fr-CH-FabriceNeural",
+  "rate": "+6%",
+  "pitch": "+0Hz",
+  "say": "Ouh là ! Ce toc-toc m'a fait sursauter, moi !"
+ },
+ {
+  "id": "b1",
+  "who": "PAPY",
+  "text": "Londres, vers 1800 : on tire un cordon, et un long fil fait sonner une cloche à la cuisine.",
+  "voice": "fr-CH-FabriceNeural",
+  "rate": "+6%",
+  "pitch": "+0Hz",
+  "say": "Londres, vers 1800 : on tire un cordon… et un long fil fait sonner une cloche, en bas, à la cuisine."
+ },
+ {
+  "id": "b2",
+  "who": "LA CUISINIÈRE",
+  "text": "Chaque cloche a son nom : salon, chambre, porte d'entrée. J'arrive !",
+  "voice": "fr-FR-DeniseNeural",
+  "rate": "+5%",
+  "pitch": "+0Hz"
+ },
+ {
+  "id": "b3",
+  "who": "MALIK",
+  "text": "Je tire le cordon… Gling ! Le fil, c'est bon.",
+  "voice": "fr-FR-EloiseNeural",
+  "rate": "+14%",
+  "pitch": "+0Hz"
+ },
+ {
+  "id": "b4",
+  "who": "PAPY",
+  "text": "Gling ! … Oh là là, j'ai sauté encore plus haut !",
+  "voice": "fr-CH-FabriceNeural",
+  "rate": "+6%",
+  "pitch": "+0Hz",
+  "say": "Gling ! … Oh là là ! J'ai sauté encore plus haut !"
+ },
+ {
+  "id": "c1",
+  "who": "PAPY",
+  "text": "1831 : Joseph Henry fait sonner une cloche au bout d'un très long fil, grâce à un aimant électrique.",
+  "voice": "fr-CH-FabriceNeural",
+  "rate": "+6%",
+  "pitch": "+0Hz",
+  "say": "En 1831, Joseph Henry fait sonner une cloche au bout d'un très long fil… grâce à un aimant électrique !"
+ },
+ {
+  "id": "c2",
+  "who": "L’ÉTUDIANT",
+  "text": "Le courant passe, l'aimant tire le marteau, et la cloche sonne. Magique !",
+  "voice": "fr-CA-AntoineNeural",
+  "rate": "+5%",
+  "pitch": "+0Hz"
+ },
+ {
+  "id": "c3",
+  "who": "MALIK",
+  "text": "Le marteau tape la cloche : drrring ! L'aimant, c'est bon.",
+  "voice": "fr-FR-EloiseNeural",
+  "rate": "+14%",
+  "pitch": "+0Hz"
+ },
+ {
+  "id": "c4",
+  "who": "PAPY",
+  "text": "Drrring ! … Aaah ! Un mètre de haut ! Mon record !",
+  "voice": "fr-CH-FabriceNeural",
+  "rate": "+6%",
+  "pitch": "+0Hz",
+  "say": "Drrring ! … Aaaah ! Un mètre de haut ! Mon record !"
+ },
+ {
+  "id": "e1",
+  "who": "PAPY",
+  "text": "Aujourd'hui, beaucoup de sonnettes marchent sans fil, avec une pile cachée dans le bouton.",
+  "voice": "fr-CH-FabriceNeural",
+  "rate": "+6%",
+  "pitch": "+0Hz",
+  "say": "Aujourd'hui, beaucoup de sonnettes marchent sans fil… avec une petite pile, cachée dans le bouton."
+ },
+ {
+  "id": "e2",
+  "who": "LA FACTRICE",
+  "text": "Si la pile est vide, je peux appuyer cent fois : pas de ding-dong !",
+  "voice": "fr-CH-ArianeNeural",
+  "rate": "+5%",
+  "pitch": "+0Hz"
+ },
+ {
+  "id": "e3",
+  "who": "MALIK",
+  "text": "La pile ! C'est ça, la panne ! Vite, à la maison !",
+  "voice": "fr-FR-EloiseNeural",
+  "rate": "+14%",
+  "pitch": "+0Hz"
+ },
+ {
+  "id": "e4",
+  "who": "PAPY",
+  "text": "Ding-dong ? … Aaaah ! Deux mètres !",
+  "voice": "fr-CH-FabriceNeural",
+  "rate": "+6%",
+  "pitch": "+0Hz",
+  "say": "Ding-dong ? … Aaaaah ! Deux mètres !"
+ },
+ {
+  "id": "z1",
+  "who": "PAPY",
+  "text": "Le « ding-dong », c'est un petit marteau et deux barres de métal : ding quand on appuie, dong quand on lâche !",
+  "voice": "fr-CH-FabriceNeural",
+  "rate": "+6%",
+  "pitch": "+0Hz",
+  "say": "Le « ding-dong », c'est un petit marteau et deux barres de métal : ding quand on appuie… et dong quand on lâche !"
+ },
+ {
+  "id": "z2",
+  "who": "MALIK",
+  "text": "Une pile neuve dans le bouton… et voilà !",
+  "voice": "fr-FR-EloiseNeural",
+  "rate": "+14%",
+  "pitch": "+0Hz"
+ },
+ {
+  "id": "z3",
+  "who": "PAPY",
+  "text": "Cette fois, je ne sursaute pas. Je suis prêt.",
+  "voice": "fr-CH-FabriceNeural",
+  "rate": "+6%",
+  "pitch": "+0Hz",
+  "say": "Cette fois-ci, je ne sursaute pas. Je suis prêt."
+ },
+ {
+  "id": "z4",
+  "who": "MALIK",
+  "text": "Ding-dong ! … Papy ? Qu'est-ce que tu fais au plafond ?!",
+  "voice": "fr-FR-EloiseNeural",
+  "rate": "+14%",
+  "pitch": "+0Hz"
+ },
+ {
+  "id": "o1",
+  "who": "PAPY",
+  "text": "C'était Le Livre de Papy. Abonne-toi, et à demain pour un nouvel objet.",
+  "voice": "fr-CH-FabriceNeural",
+  "rate": "+6%",
+  "pitch": "+0Hz",
+  "say": "C'était Le Livre de Papy ! Abonne-toi, et à demain pour un nouvel objet."
+ }
+]
