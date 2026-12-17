@@ -1,0 +1,208 @@
+[
+ {
+  "id": "k1",
+  "who": "PAPY",
+  "text": "Dans l'Égypte ancienne, on sculptait des portes dans les tombeaux… qui ne s'ouvraient jamais !",
+  "voice": "fr-CH-FabriceNeural",
+  "rate": "+6%",
+  "pitch": "+0Hz",
+  "say": "Tu savais ? Dans l'Égypte ancienne, on sculptait des portes dans les tombeaux… qui ne s'ouvraient jamais !"
+ },
+ {
+  "id": "h1",
+  "who": "MALIK",
+  "text": "Papy, la porte était ouverte ! Moustache s'est sauvé !",
+  "voice": "fr-FR-EloiseNeural",
+  "rate": "+14%",
+  "pitch": "+0Hz"
+ },
+ {
+  "id": "h2",
+  "who": "PAPY",
+  "text": "Oh non, il saute dans le livre ! Vite, suivons-le !",
+  "voice": "fr-CH-FabriceNeural",
+  "rate": "+6%",
+  "pitch": "+0Hz",
+  "say": "Oh là là, il a sauté dans le livre ! Vite, vite, on le suit !"
+ },
+ {
+  "id": "a1",
+  "who": "PAPY",
+  "text": "Égypte, il y a plus de quatre mille ans : une fausse porte, pour l'esprit du défunt.",
+  "voice": "fr-CH-FabriceNeural",
+  "rate": "+6%",
+  "pitch": "+0Hz",
+  "say": "L'Égypte, il y a plus de quatre mille ans. Regarde : une fausse porte, pour l'esprit du défunt."
+ },
+ {
+  "id": "a2",
+  "who": "LE SCRIBE",
+  "text": "Ici, les chats sont sacrés ! Le vôtre court vers la sortie.",
+  "voice": "fr-FR-HenriNeural",
+  "rate": "+5%",
+  "pitch": "+0Hz"
+ },
+ {
+  "id": "a3",
+  "who": "MALIK",
+  "text": "Moustache ! Je l'attrape… Raté, il file par la vraie porte !",
+  "voice": "fr-FR-EloiseNeural",
+  "rate": "+14%",
+  "pitch": "+0Hz"
+ },
+ {
+  "id": "a4",
+  "who": "PAPY",
+  "text": "Toc toc ! Aïe… on ne frappe pas à une porte en pierre.",
+  "voice": "fr-CH-FabriceNeural",
+  "rate": "+6%",
+  "pitch": "+0Hz",
+  "say": "Toc, toc ! Aïe, aïe… Bon, on ne frappe pas à une porte en pierre."
+ },
+ {
+  "id": "b1",
+  "who": "PAPY",
+  "text": "Moyen Âge : la porte du château a une herse, une grille de fer qui tombe d'un coup !",
+  "voice": "fr-CH-FabriceNeural",
+  "rate": "+6%",
+  "pitch": "+0Hz",
+  "say": "Le Moyen Âge ! La porte du château a une herse : une grosse grille de fer qui tombe d'un coup."
+ },
+ {
+  "id": "b2",
+  "who": "LE GARDE",
+  "text": "Personne n'entre ! Sauf ce chat, qui vient de passer dessous.",
+  "voice": "fr-BE-GerardNeural",
+  "rate": "+4%",
+  "pitch": "+0Hz"
+ },
+ {
+  "id": "b3",
+  "who": "MALIK",
+  "text": "Je cours… La herse tombe ! Raté, il est de l'autre côté !",
+  "voice": "fr-FR-EloiseNeural",
+  "rate": "+14%",
+  "pitch": "+0Hz"
+ },
+ {
+  "id": "b4",
+  "who": "PAPY",
+  "text": "Toc toc ! … Ça résonne, ces portes de château !",
+  "voice": "fr-CH-FabriceNeural",
+  "rate": "+6%",
+  "pitch": "+0Hz",
+  "say": "Toc, toc ! Oh là… ça résonne drôlement, ces portes de château !"
+ },
+ {
+  "id": "c1",
+  "who": "PAPY",
+  "text": "Philadelphie, 1888 : la porte tambour. Elle tourne, et le vent froid ne rentre pas !",
+  "voice": "fr-CH-FabriceNeural",
+  "rate": "+6%",
+  "pitch": "+0Hz",
+  "say": "Philadelphie, 1888 ! La porte tambour : elle tourne, et le vent froid ne rentre pas."
+ },
+ {
+  "id": "c2",
+  "who": "LE PORTIER",
+  "text": "Une personne par compartiment, s'il vous plaît. Et un seul chat !",
+  "voice": "fr-CA-AntoineNeural",
+  "rate": "+5%",
+  "pitch": "+0Hz"
+ },
+ {
+  "id": "c3",
+  "who": "MALIK",
+  "text": "Je pousse, je pousse… On tourne en rond ! Raté, il est ressorti !",
+  "voice": "fr-FR-EloiseNeural",
+  "rate": "+14%",
+  "pitch": "+0Hz"
+ },
+ {
+  "id": "c4",
+  "who": "PAPY",
+  "text": "Toc toc ! Oh… ça tourne… Je ne sais plus où je suis !",
+  "voice": "fr-CH-FabriceNeural",
+  "rate": "+6%",
+  "pitch": "+0Hz",
+  "say": "Toc, toc… Oh là là, ça tourne ! Je ne sais plus du tout où je suis !"
+ },
+ {
+  "id": "e1",
+  "who": "PAPY",
+  "text": "États-Unis, 1954 : la porte automatique. Elle s'ouvre toute seule quand on s'approche !",
+  "voice": "fr-CH-FabriceNeural",
+  "rate": "+6%",
+  "pitch": "+0Hz",
+  "say": "États-Unis, 1954 : la porte automatique ! Tu t'approches… et elle s'ouvre toute seule."
+ },
+ {
+  "id": "e2",
+  "who": "LA VENDEUSE",
+  "text": "Plus besoin de pousser ! Même un chat peut l'ouvrir.",
+  "voice": "fr-FR-DeniseNeural",
+  "rate": "+6%",
+  "pitch": "+0Hz"
+ },
+ {
+  "id": "e3",
+  "who": "MALIK",
+  "text": "Je le tiens… Oh non, la porte se referme ! Raté !",
+  "voice": "fr-FR-EloiseNeural",
+  "rate": "+14%",
+  "pitch": "+0Hz"
+ },
+ {
+  "id": "e4",
+  "who": "PAPY",
+  "text": "Toc… toc ? Pas besoin de frapper, elle s'ouvre toute seule !",
+  "voice": "fr-CH-FabriceNeural",
+  "rate": "+6%",
+  "pitch": "+0Hz",
+  "say": "Toc… toc ? Ah ben… pas besoin de frapper : elle s'ouvre toute seule !"
+ },
+ {
+  "id": "z1",
+  "who": "PAPY",
+  "text": "Et la chatière ? On dit qu'Isaac Newton l'aurait inventée… mais c'est sûrement une légende !",
+  "voice": "fr-CH-FabriceNeural",
+  "rate": "+6%",
+  "pitch": "+0Hz",
+  "say": "Et la chatière ? On raconte qu'Isaac Newton l'aurait inventée… mais c'est sûrement une légende !"
+ },
+ {
+  "id": "z2",
+  "who": "MALIK",
+  "text": "Attrapé ! Il est coincé dans la chatière !",
+  "voice": "fr-FR-EloiseNeural",
+  "rate": "+14%",
+  "pitch": "+0Hz"
+ },
+ {
+  "id": "z3",
+  "who": "PAPY",
+  "text": "Bravo ! La porte la plus pratique, c'est celle des chats.",
+  "voice": "fr-CH-FabriceNeural",
+  "rate": "+6%",
+  "pitch": "+0Hz",
+  "say": "Bravo, Malik ! Finalement, la porte la plus pratique, c'est celle des chats."
+ },
+ {
+  "id": "z4",
+  "who": "PAPY",
+  "text": "Toc toc… Miaou ? Il me répond !",
+  "voice": "fr-CH-FabriceNeural",
+  "rate": "+6%",
+  "pitch": "+0Hz",
+  "say": "Toc, toc… Miaou ? Ha ! Il me répond !"
+ },
+ {
+  "id": "o1",
+  "who": "PAPY",
+  "text": "C'était Le Livre de Papy. Abonne-toi, et à demain pour un nouvel objet.",
+  "voice": "fr-CH-FabriceNeural",
+  "rate": "+6%",
+  "pitch": "+0Hz",
+  "say": "C'était Le Livre de Papy ! Abonne-toi, et à demain pour un nouvel objet."
+ }
+]
