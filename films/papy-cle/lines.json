@@ -1,0 +1,207 @@
+[
+ {
+  "id": "k1",
+  "who": "PAPY",
+  "text": "Le roi Louis XVI avait une passion : il fabriquait des serrures et des clés !",
+  "voice": "fr-CH-FabriceNeural",
+  "rate": "+6%",
+  "pitch": "+0Hz",
+  "say": "Tu sais que le roi Louis XVI avait une passion ? Il fabriquait des serrures… et des clés !"
+ },
+ {
+  "id": "h1",
+  "who": "MALIK",
+  "text": "Papy ! La pie a volé ta clé… et elle s'envole dans le livre !",
+  "voice": "fr-FR-EloiseNeural",
+  "rate": "+14%",
+  "pitch": "+0Hz"
+ },
+ {
+  "id": "h2",
+  "who": "PAPY",
+  "text": "Vite, on la rattrape ! Sans clé, comment j'ouvre la porte ?",
+  "voice": "fr-CH-FabriceNeural",
+  "rate": "+6%",
+  "pitch": "+0Hz",
+  "say": "Vite, on la rattrape ! Sans ma clé, comment j'ouvre la porte, moi ?"
+ },
+ {
+  "id": "a1",
+  "who": "PAPY",
+  "text": "Au Moyen Âge, les villes ferment leurs portes la nuit, avec une énorme clé.",
+  "voice": "fr-CH-FabriceNeural",
+  "rate": "+6%",
+  "pitch": "+0Hz",
+  "say": "Au Moyen Âge, les villes ferment leurs grandes portes la nuit… avec une énorme clé !"
+ },
+ {
+  "id": "a2",
+  "who": "LE GARDIEN DES PORTES",
+  "text": "Qui tient les clés tient la ville ! … Hé, qu'est-ce que cet oiseau fait sur ma porte ?",
+  "voice": "fr-BE-GerardNeural",
+  "rate": "+4%",
+  "pitch": "+0Hz"
+ },
+ {
+  "id": "a3",
+  "who": "MALIK",
+  "text": "Je saute… Raté ! La pie s'envole avec la clé !",
+  "voice": "fr-FR-EloiseNeural",
+  "rate": "+14%",
+  "pitch": "+0Hz"
+ },
+ {
+  "id": "a4",
+  "who": "PAPY",
+  "text": "Moi, j'essaie d'ouvrir avec mon peigne… Non ?",
+  "voice": "fr-CH-FabriceNeural",
+  "rate": "+6%",
+  "pitch": "+0Hz",
+  "say": "Bon, moi, j'essaie d'ouvrir avec mon peigne… Non ? Ça ne marche pas ?"
+ },
+ {
+  "id": "b1",
+  "who": "PAPY",
+  "text": "Versailles, vers 1780 : le roi Louis XVI fabrique des serrures dans son atelier.",
+  "voice": "fr-CH-FabriceNeural",
+  "rate": "+6%",
+  "pitch": "+0Hz",
+  "say": "Versailles, vers 1780 : le roi Louis XVI fabrique des serrures, dans son propre atelier !"
+ },
+ {
+  "id": "b2",
+  "who": "LE SERRURIER DU ROI",
+  "text": "Sa Majesté lime les clés elle-même ! Mais laquelle est la bonne ?",
+  "voice": "fr-FR-HenriNeural",
+  "rate": "+5%",
+  "pitch": "+0Hz"
+ },
+ {
+  "id": "b3",
+  "who": "MALIK",
+  "text": "Plein de clés sur l'établi… et la pie a pris la bonne ! Raté !",
+  "voice": "fr-FR-EloiseNeural",
+  "rate": "+14%",
+  "pitch": "+0Hz"
+ },
+ {
+  "id": "b4",
+  "who": "PAPY",
+  "text": "Avec mes lunettes, peut-être ? … Toujours pas.",
+  "voice": "fr-CH-FabriceNeural",
+  "rate": "+6%",
+  "pitch": "+0Hz",
+  "say": "Avec mes lunettes, peut-être ? … Toujours pas."
+ },
+ {
+  "id": "c1",
+  "who": "PAPY",
+  "text": "États-Unis, vers 1865 : voici la petite clé plate, avec des dents. Elle tient dans la poche !",
+  "voice": "fr-CH-FabriceNeural",
+  "rate": "+6%",
+  "pitch": "+0Hz",
+  "say": "États-Unis, vers 1865 : voici la petite clé plate, avec ses dents. Elle tient dans la poche !"
+ },
+ {
+  "id": "c2",
+  "who": "LA QUINCAILLIÈRE",
+  "text": "Chaque clé a ses dents à elle : une seule ouvre ta serrure !",
+  "voice": "fr-FR-DeniseNeural",
+  "rate": "+5%",
+  "pitch": "+0Hz"
+ },
+ {
+  "id": "c3",
+  "who": "MALIK",
+  "text": "Elle est dans le tiroir à clés… Elle s'envole encore ! Raté !",
+  "voice": "fr-FR-EloiseNeural",
+  "rate": "+14%",
+  "pitch": "+0Hz"
+ },
+ {
+  "id": "c4",
+  "who": "PAPY",
+  "text": "Et avec une cuillère ? … Non plus.",
+  "voice": "fr-CH-FabriceNeural",
+  "rate": "+6%",
+  "pitch": "+0Hz",
+  "say": "Et si j'essayais avec une cuillère ? … Non plus."
+ },
+ {
+  "id": "e1",
+  "who": "PAPY",
+  "text": "Aujourd'hui, beaucoup de portes s'ouvrent avec un badge. Pas besoin de clé : bip !",
+  "voice": "fr-CH-FabriceNeural",
+  "rate": "+6%",
+  "pitch": "+0Hz",
+  "say": "Aujourd'hui, beaucoup de portes s'ouvrent avec un badge. Pas besoin de clé : bip !"
+ },
+ {
+  "id": "e2",
+  "who": "LE GARDIEN D’IMMEUBLE",
+  "text": "Bip, la porte s'ouvre ! Mais attention, l'oiseau est entré avec vous !",
+  "voice": "fr-CA-AntoineNeural",
+  "rate": "+5%",
+  "pitch": "+0Hz"
+ },
+ {
+  "id": "e3",
+  "who": "MALIK",
+  "text": "Bip ! La pie file dans le couloir… Raté !",
+  "voice": "fr-FR-EloiseNeural",
+  "rate": "+14%",
+  "pitch": "+0Hz"
+ },
+ {
+  "id": "e4",
+  "who": "PAPY",
+  "text": "Une carotte ? … Bon, d'accord, ce n'était pas une bonne idée.",
+  "voice": "fr-CH-FabriceNeural",
+  "rate": "+6%",
+  "pitch": "+0Hz",
+  "say": "Une carotte ? … Bon, d'accord. Ce n'était pas une très bonne idée."
+ },
+ {
+  "id": "z1",
+  "who": "PAPY",
+  "text": "Aujourd'hui encore, des villes offrent une clé géante à leurs invités d'honneur. C'est un symbole !",
+  "voice": "fr-CH-FabriceNeural",
+  "rate": "+6%",
+  "pitch": "+0Hz",
+  "say": "Aujourd'hui encore, des villes offrent une clé géante à leurs invités d'honneur. C'est un symbole !"
+ },
+ {
+  "id": "z2",
+  "who": "MALIK",
+  "text": "Attrapée ! La pie rend la clé. Elle voulait juste jouer !",
+  "voice": "fr-FR-EloiseNeural",
+  "rate": "+14%",
+  "pitch": "+0Hz"
+ },
+ {
+  "id": "z3",
+  "who": "PAPY",
+  "text": "Enfin ! Je vais pouvoir ouvrir la porte.",
+  "voice": "fr-CH-FabriceNeural",
+  "rate": "+6%",
+  "pitch": "+0Hz",
+  "say": "Ah, enfin ! Je vais pouvoir ouvrir la porte."
+ },
+ {
+  "id": "z4",
+  "who": "MALIK",
+  "text": "Papy… la porte n'était même pas fermée à clé !",
+  "voice": "fr-FR-EloiseNeural",
+  "rate": "+14%",
+  "pitch": "+0Hz"
+ },
+ {
+  "id": "o1",
+  "who": "PAPY",
+  "text": "C'était Le Livre de Papy. Abonne-toi, et à demain pour un nouvel objet.",
+  "voice": "fr-CH-FabriceNeural",
+  "rate": "+6%",
+  "pitch": "+0Hz",
+  "say": "C'était Le Livre de Papy ! Abonne-toi, et à demain pour un nouvel objet."
+ }
+]
